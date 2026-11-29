@@ -44,13 +44,12 @@ def main():
   state.update(status="BLOCKED_BAD_SCHEMA",missing=sorted(missing));save(state);return
  ledger=state.setdefault("race_usage",{})
  # Preserve rejected source IDs across runs; never erase prior exposure.
- for r in rows:
-  rid=r["race_id"].strip()
-  if rid and r["data_status"] not in ("PASS","RESOLVED_CONSENSUS"):
-   ledger.setdefault(rid,{"purpose":"QUARANTINE","result_access":True})
+ rejected={r["race_id"].strip() for r in rows if r["data_status"] not in ("PASS","RESOLVED_CONSENSUS")}
+ for rid in rejected:
+  if rid:ledger.setdefault(rid,{"purpose":"QUARANTINE","result_access":True})
  for r in rows:r["race_id"]=r["race_id"].strip()
  # Only rows produced from fully validated source data may enter evaluation.
- rows=[r for r in rows if r["data_status"] in ("PASS","RESOLVED_CONSENSUS")]
+ rows=[r for r in rows if r["race_id"] not in rejected and r["data_status"] in ("PASS","RESOLVED_CONSENSUS")]
  # Missing settlement is not a loss; quarantine the entire race.
  invalid={r["race_id"] for r in rows if not r["race_id"].strip()
           or num(r["stake_yen"]) is None or num(r["stake_yen"])==0
@@ -62,7 +61,7 @@ def main():
  race_weeks=defaultdict(set)
  for r in rows:race_weeks[r["race_id"]].add(r["week"])
  conflicts={rid for rid,w in race_weeks.items() if len(w)!=1}
- state["data_quality_race_ids"]=sorted(invalid|conflicts)
+ state["data_quality_race_ids"]=sorted(invalid|conflicts|rejected)
  rows=[r for r in rows if r["race_id"] not in conflicts]
  for rid in invalid|conflicts:
   if rid:ledger.setdefault(rid,{"purpose":"QUARANTINE","result_access":True})
