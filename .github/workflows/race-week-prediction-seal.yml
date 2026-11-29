@@ -193,11 +193,19 @@ jobs:
           for r in sorted((x for x in p.get('races') or [] if x.get('date')==today),key=lambda x:(x.get('track') or '',int(x.get('race_no') or 0))):
               ranked=r.get('ranked_snapshot') or []
               a=r.get('analysis') or {}
-              horses=[{'n':h.get('n'),'name':h.get('name'),'score':h.get('score'),'final_rank':(h.get('simulation') or {}).get('final_rank')} for h in ranked]
+              horses=[{'n':h.get('n'),'name':h.get('name'),'score':h.get('score'),'final_rank':(h.get('simulation') or {}).get('final_rank'),'win_rate':(h.get('simulation') or {}).get('win_rate'),'place_rate':(h.get('simulation') or {}).get('place_rate'),'top3_rate':(h.get('simulation') or {}).get('top3_rate'),'scenario_top3':(h.get('simulation') or {}).get('scenario_top3'),'scenario_stability':(h.get('simulation') or {}).get('scenario_stability')} for h in ranked]
               if r.get('date')==today and r.get('track')=='東京' and int(r.get('race_no') or 0)==4:
                   print('JRA_TOKYO4_AUDIT '+json.dumps({'race':r,'seal_status':p.get('status'),'generated_at':p.get('generated_at'),'pre_race_feature_cutoff':p.get('pre_race_feature_cutoff'),'odds_popularity_used':p.get('odds_popularity_used'),'results_used':p.get('results_used')},ensure_ascii=False,separators=(',',':')))
-              print('JRA_RACE_OUTPUT '+json.dumps({'date':r.get('date'),'track':r.get('track'),'race_no':r.get('race_no'),'race_name':r.get('race_name'),'model':a.get('model_version'),'horses':horses,'trio_tickets':a.get('trio_tickets'),'axis':a.get('axis'),'decision':a.get('decision')},ensure_ascii=False,separators=(',',':')))
+              print('JRA_RACE_OUTPUT '+json.dumps({'date':r.get('date'),'track':r.get('track'),'race_no':r.get('race_no'),'race_name':r.get('race_name'),'model':a.get('model_version'),'horses':horses,'trio_tickets':a.get('trio_tickets'),'axis':a.get('axis'),'decision':a.get('pre_market_decision') or a.get('decision'),'scenario_weights':(r.get('simulation_finalizer') or {}).get('scenario_weights'),'simulation_runs':(r.get('simulation_finalizer') or {}).get('runs'),'generated_at':p.get('generated_at'),'formation_columns':a.get('formation_columns')},ensure_ascii=False,separators=(',',':')))
           PY
+      - name: Preserve independent prediction output before publication
+        uses: actions/upload-artifact@v4
+        with:
+          name: core-prediction-seal
+          path: |
+            docs/data/live_predictions_sealed.json
+            status/live_prediction_seal.json
+          if-no-files-found: error
       - name: Gate publication on a real sealed meeting
         id: publication_gate
         run: |
