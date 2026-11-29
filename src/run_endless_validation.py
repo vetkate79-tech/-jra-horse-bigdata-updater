@@ -70,14 +70,26 @@ def main():
  legacy={x["week"] for x in state.get("evaluated_weeks",[])}
  for r in rows:
   if r["week"] in legacy:ledger.setdefault(r["race_id"],{"purpose":"LEGACY_DIAGNOSTIC","week":r["week"],"result_access":True})
- weeks=sorted(set(r["week"] for r in rows))
+ # Persist individual diagnostic training observations, not just aggregates.
+ # Existing legacy aggregates cannot safely reconstruct per-race observations.
+ observations=state.setdefault("diagnostic_training_observations",{})
+ for r in rows:
+  rid=r["race_id"]
+  if ledger.get(rid,{}).get("purpose")=="DIAGNOSTIC_TRAIN":
+   observations.setdefault(rid,{}).setdefault(r["model_version"],dict(r))
+ for rid in invalid|conflicts|rejected:
+  observations.pop(rid,None)
+ weeks=sorted(set(r["week"] for r in rows)|{r["week"] for models in observations.values() for r in models.values()})
  done=set(x["week"] for x in state.get("evaluated_weeks",[]))
  for test_index in range(MIN_TRAIN_WEEKS,len(weeks)):
   test_week=weeks[test_index]
   if test_week in done:continue
   train_weeks=set(weeks[:test_index]);stats=defaultdict(lambda:{"stake":0.0,"payout":0.0,"bets":0})
-  for r in rows:
-   if r["week"] in train_weeks and (r["race_id"] not in ledger or ledger[r["race_id"]].get("purpose")=="DIAGNOSTIC_TRAIN"):
+  training={(r["race_id"],r["model_version"]):r for r in rows if r["race_id"] not in ledger or ledger[r["race_id"]].get("purpose")=="DIAGNOSTIC_TRAIN"}
+  for rid,models in observations.items():
+   for model,r in models.items():training[(rid,model)]=r
+  for r in training.values():
+   if r["week"] in train_weeks:
     s=stats[r["model_version"]];s["stake"]+=num(r["stake_yen"]);s["payout"]+=num(r["payout_yen"]);s["bets"]+=1
   eligible=[]
   for model,s in stats.items():
@@ -88,6 +100,8 @@ def main():
   for r in rows:
    if r["week"] in train_weeks:
     ledger.setdefault(r["race_id"],{"purpose":"DIAGNOSTIC_TRAIN","week":r["week"],"result_access":True})
+    if ledger[r["race_id"]]["purpose"]=="DIAGNOSTIC_TRAIN":
+     observations.setdefault(r["race_id"],{}).setdefault(r["model_version"],dict(r))
   state["diagnostic_training_stats"]={model:dict(values) for model,values in stats.items()}
   state["diagnostic_training_as_of_week"]=test_week
   save(state)
