@@ -246,14 +246,11 @@ def simulate_race(race: dict[str, Any], horses: list[dict[str, Any]]) -> dict[st
         range(n),
         key=lambda i: (-final_index[i], -top3_p[i], -win_p[i], int(horses[i]["n"]) if str(horses[i].get("n") or "").isdigit() else 999),
     )
-    rank_map = {str(horses[i].get("n") or ""): rank for rank, i in enumerate(order, start=1)}
-    rows_by_no = {r["horse_no"]: r for r in horse_rows}
-
+    rank_map = {i: rank for rank, i in enumerate(order, start=1)}
     finalized = []
-    for horse in horses:
+    for i, horse in enumerate(horses):
         h = dict(horse)
-        no = str(h.get("n") or "")
-        h["simulation"] = {**rows_by_no[no], "final_rank": rank_map[no]}
+        h["simulation"] = {**horse_rows[i], "final_rank": rank_map[i]}
         finalized.append(h)
     finalized.sort(key=lambda h: h["simulation"]["final_rank"])
 
@@ -262,20 +259,25 @@ def simulate_race(race: dict[str, Any], horses: list[dict[str, Any]]) -> dict[st
 
     # Horse numbers are used in stable, machine-readable outcome keys.
     # No odds or result data are involved; each count is from the same simulated race.
+    numbers = [str(h.get("n") or "") for h in horses]
+    numbered = all(x.isdigit() and int(x) > 0 for x in numbers) and len(set(numbers)) == n
+    keys = numbers if numbered else [f"runner_{i+1}" for i in range(n)]
     joint_top3_counter = Counter()
     for idx, count in sorted(ordered_top3_counts.items()):
-        key = "-".join(str(horses[i].get("n") or "") for i in idx)
+        key = "-".join(keys[i] for i in idx)
         joint_top3_counter[key] += count
     joint_top3 = dict(joint_top3_counter)
     if sum(joint_top3.values()) != runs:
         raise AssertionError("joint top-three distribution must sum to simulation runs")
 
     return {
-        "joint_top3_ordered_counts": joint_top3,
+        "joint_top3_ordered_counts": joint_top3 if numbered else {},
+        "runner_identity_top3_counts": joint_top3 if not numbered else {},
+        "ticket_identity_ready": numbered,
         "joint_top3_runs": runs,
         "model_version": EXPERIMENT_VERSION if experiment else MODEL_VERSION,
         "experiment_enabled": experiment,
-        "evidence_reliability": {str(h.get("n") or ""): round(float(evidence_reliability[i]),6) for i,h in enumerate(horses)},
+        "evidence_reliability": {keys[i]: round(float(evidence_reliability[i]),6) for i,h in enumerate(horses)},
         "runs": runs,
         "seed": seed,
         "market_isolation": "NO_ODDS_OR_POPULARITY_OR_RESULTS_USED",
