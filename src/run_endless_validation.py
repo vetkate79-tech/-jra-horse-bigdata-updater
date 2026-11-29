@@ -78,7 +78,7 @@ def main():
   if test_week in done:continue
   train_weeks=set(weeks[:test_index]);stats=defaultdict(lambda:{"stake":0.0,"payout":0.0,"bets":0})
   for r in rows:
-   if r["week"] in train_weeks and r["race_id"] not in ledger:
+   if r["week"] in train_weeks and (r["race_id"] not in ledger or ledger[r["race_id"]].get("purpose")=="DIAGNOSTIC_TRAIN"):
     s=stats[r["model_version"]];s["stake"]+=num(r["stake_yen"]);s["payout"]+=num(r["payout_yen"]);s["bets"]+=1
   eligible=[]
   for model,s in stats.items():
@@ -89,6 +89,8 @@ def main():
   for r in rows:
    if r["week"] in train_weeks:
     ledger.setdefault(r["race_id"],{"purpose":"DIAGNOSTIC_TRAIN","week":r["week"],"result_access":True})
+  state["diagnostic_training_stats"]={model:dict(values) for model,values in stats.items()}
+  state["diagnostic_training_as_of_week"]=test_week
   save(state)
   if not eligible:continue
   _,chosen=max(eligible)
