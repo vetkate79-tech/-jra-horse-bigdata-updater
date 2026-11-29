@@ -46,7 +46,7 @@ def main():
  # Preserve rejected source IDs across runs; never erase prior exposure.
  rejected={r["race_id"].strip() for r in rows if r["data_status"] not in ("PASS","RESOLVED_CONSENSUS")}
  for rid in rejected:
-  if rid:ledger.setdefault(rid,{"purpose":"QUARANTINE","result_access":True})
+  if rid:ledger[rid]={**ledger.get(rid,{}),"purpose":"QUARANTINE","result_access":True}
  for r in rows:r["race_id"]=r["race_id"].strip()
  # Only rows produced from fully validated source data may enter evaluation.
  rows=[r for r in rows if r["race_id"] not in rejected and r["data_status"] in ("PASS","RESOLVED_CONSENSUS")]
@@ -61,10 +61,18 @@ def main():
  race_weeks=defaultdict(set)
  for r in rows:race_weeks[r["race_id"]].add(r["week"])
  conflicts={rid for rid,w in race_weeks.items() if len(w)!=1}
+ # A model/race must have exactly one settlement row; never silently overwrite.
+ seen_pairs=set()
+ for r in rows:
+  pair=(r["race_id"],r["model_version"])
+  if pair in seen_pairs:conflicts.add(r["race_id"])
+  seen_pairs.add(pair)
+ # Quarantine is permanent, including previously rejected training races.
+ conflicts.update(r["race_id"] for r in rows if ledger.get(r["race_id"],{}).get("purpose")=="QUARANTINE")
  state["data_quality_race_ids"]=sorted(invalid|conflicts|rejected)
  rows=[r for r in rows if r["race_id"] not in conflicts]
  for rid in invalid|conflicts:
-  if rid:ledger.setdefault(rid,{"purpose":"QUARANTINE","result_access":True})
+  if rid:ledger[rid]={**ledger.get(rid,{}),"purpose":"QUARANTINE","result_access":True}
  save(state)
  # Legacy weeks are conservatively marked as previously exposed.
  legacy={x["week"] for x in state.get("evaluated_weeks",[])}
