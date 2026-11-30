@@ -40,6 +40,15 @@ def save(state):
   Path(name).unlink(missing_ok=True)
 
 def main():
+ # Serialize the entire read/reserve/evaluate/write transaction on POSIX.
+ # Never silently run unlocked on unsupported platforms.
+ import fcntl
+ STATE.parent.mkdir(parents=True,exist_ok=True)
+ with STATE.with_name(STATE.name+".lock").open("a") as lock:
+  fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+  return _main_locked()
+
+def _main_locked():
  state=load_state()
  state["completed"]=False
  state["evaluation_scope"]="DIAGNOSTIC_ONLY"
