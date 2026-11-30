@@ -81,10 +81,9 @@ def main():
  # Persist individual diagnostic training observations, not just aggregates.
  # Existing legacy aggregates cannot safely reconstruct per-race observations.
  observations=state.setdefault("diagnostic_training_observations",{})
- for r in rows:
-  rid=r["race_id"]
-  if ledger.get(rid,{}).get("purpose")=="DIAGNOSTIC_TRAIN":
-   observations.setdefault(rid,{}).setdefault(r["model_version"],dict(r))
+ # Previously exposed races are immutable: never admit later model rows.
+ # Restore only observations actually recorded at first exposure.
+ rows=[r for r in rows if r["race_id"] not in ledger]
  for rid in invalid|conflicts|rejected:
   observations.pop(rid,None)
  weeks=sorted(set(r["week"] for r in rows)|{r["week"] for models in observations.values() for r in models.values()})
