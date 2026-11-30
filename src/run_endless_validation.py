@@ -48,6 +48,14 @@ def main():
  for rid in rejected:
   if rid:ledger[rid]={**ledger.get(rid,{}),"purpose":"QUARANTINE","result_access":True}
  for r in rows:r["race_id"]=r["race_id"].strip()
+ # Reserve every newly imported ID before evaluating any settlement.
+ # A crash leaves these IDs consumed, never eligible on restart.
+ exposure=state.setdefault("diagnostic_exposure_ids",{})
+ for rid in exposure:
+  ledger.setdefault(rid,{"purpose":"DIAGNOSTIC_RESERVED","result_access":True})
+ for r in rows:
+  if r["race_id"]:exposure.setdefault(r["race_id"],True)
+ save(state)
  # Only rows produced from fully validated source data may enter evaluation.
  rows=[r for r in rows if r["race_id"] not in rejected and r["data_status"] in ("PASS","RESOLVED_CONSENSUS")]
  # Missing settlement is not a loss; quarantine the entire race.
