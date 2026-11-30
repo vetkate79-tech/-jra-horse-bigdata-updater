@@ -128,6 +128,10 @@ def main():
   save(state)
   if state["current_streak"]>=TARGET_STREAK:
    state.update(milestone_three_weeks=True,winning_model=chosen)
+ # Every remaining result-bearing row has been exposed by this diagnostic run.
+ # Reserve even unselected models and weeks without eligible training.
+ for r in rows:
+  ledger.setdefault(r["race_id"],{"purpose":"DIAGNOSTIC_EXPOSED","week":r["week"],"result_access":True})
  state["status"]="RUNNING_WAITING_NEXT_UNSEEN_WEEK" if weeks else "BLOCKED_NO_CONFIRMED_ROWS"
  save(state);print(json.dumps(state,ensure_ascii=False))
 
