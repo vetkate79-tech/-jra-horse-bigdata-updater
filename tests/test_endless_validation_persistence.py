@@ -54,5 +54,16 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(state["race_usage"][r["race_id"]]["purpose"], "QUARANTINE")
         self.assertFalse(state["evaluated_weeks"])
 
+    def test_late_model_cannot_enter_training(self):
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        first = self.run_rows(rows)
+        rid = rows[0]["race_id"]
+        self.assertEqual(set(first["diagnostic_training_observations"][rid]), {"A"})
+        late = dict(rows[0], model_version="B", payout_yen="99999")
+        second = self.run_rows([late] + [self.row(6, i) for i in range(5)])
+        self.assertEqual(set(second["diagnostic_training_observations"][rid]), {"A"})
+        self.assertNotIn("B", second["diagnostic_training_stats"])
+        self.assertEqual(second["diagnostic_training_stats"]["A"]["bets"], 20)
+
 if __name__ == "__main__":
     unittest.main()
