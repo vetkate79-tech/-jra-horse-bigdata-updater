@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Leakage-safe walk-forward model selection. Continues after every milestone; historical CSV evaluation is diagnostic only."""
-import csv, json, math
+import csv, json, math, os, tempfile
 from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
@@ -25,9 +25,19 @@ def load_state():
 def save(state):
  STATE.parent.mkdir(parents=True,exist_ok=True)
  state["updated_at"]=datetime.utcnow().isoformat()+"Z"
- tmp=STATE.with_suffix(".tmp")
- tmp.write_text(json.dumps(state,ensure_ascii=False,indent=2),encoding="utf-8")
- tmp.replace(STATE)
+ fd,name=tempfile.mkstemp(prefix=STATE.name+".",dir=STATE.parent)
+ try:
+  with os.fdopen(fd,"w",encoding="utf-8") as f:
+   json.dump(state,f,ensure_ascii=False,indent=2)
+   f.flush()
+   os.fsync(f.fileno())
+  os.replace(name,STATE)
+  if os.name=="posix":
+   directory=os.open(STATE.parent,os.O_RDONLY)
+   try:os.fsync(directory)
+   finally:os.close(directory)
+ finally:
+  Path(name).unlink(missing_ok=True)
 
 def main():
  state=load_state()
