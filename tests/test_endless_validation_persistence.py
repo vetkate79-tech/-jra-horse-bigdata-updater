@@ -65,5 +65,27 @@ class PersistenceTests(unittest.TestCase):
         self.assertNotIn("B", second["diagnostic_training_stats"])
         self.assertEqual(second["diagnostic_training_stats"]["A"]["bets"], 20)
 
+    def test_crash_after_reservation_consumes_ids(self):
+        from unittest.mock import patch
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        with patch.object(m, "num", side_effect=RuntimeError("simulated crash")):
+            with self.assertRaisesRegex(RuntimeError, "simulated crash"):
+                self.run_rows(rows)
+        reserved = m.load_state()
+        self.assertEqual(set(reserved["diagnostic_exposure_ids"]),
+                         {r["race_id"] for r in rows})
+        restarted = self.run_rows(rows)
+        self.assertFalse(restarted["evaluated_weeks"])
+        self.assertTrue(all(r["race_id"] in restarted["race_usage"] for r in rows))
+
+    def test_unselected_model_is_consumed(self):
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        other = dict(self.row(5, 99), model_version="B")
+        first = self.run_rows(rows + [other])
+        self.assertEqual(first["race_usage"][other["race_id"]]["purpose"],
+                         "DIAGNOSTIC_EXPOSED")
+        second = self.run_rows([dict(other, model_version="A", week="6")])
+        self.assertEqual(len(second["evaluated_weeks"]), 1)
+
 if __name__ == "__main__":
     unittest.main()
