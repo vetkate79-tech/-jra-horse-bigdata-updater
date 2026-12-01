@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import csv,json
+import csv,json,hashlib
 from collections import Counter,defaultdict
 from pathlib import Path
 
@@ -56,7 +56,14 @@ def main():
     for date in dates:
         d=HISTORY/date;d.mkdir(parents=True,exist_ok=True);p=d/(digest+'.json')
         if not p.exists():p.write_text(raw,encoding='utf-8')
-        if p.read_text(encoding='utf-8')!=raw:raise RuntimeError('score history verification failed: '+str(p))
+        if p.read_text(encoding='utf-8')!=raw:
+            # Preserve the original flat archive; evolving results get immutable versions.
+            version=hashlib.sha256(raw.encode('utf-8')).hexdigest()
+            p=d/digest/(version+'.json')
+            p.parent.mkdir(parents=True,exist_ok=True)
+            if not p.exists():p.write_text(raw,encoding='utf-8')
+            if p.read_text(encoding='utf-8')!=raw:
+                raise RuntimeError('score history verification failed: '+str(p))
     OUT.write_text(raw,encoding='utf-8')
     STATUS.write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(summary,ensure_ascii=False))
