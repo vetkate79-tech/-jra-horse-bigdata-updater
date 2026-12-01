@@ -87,5 +87,41 @@ class PersistenceTests(unittest.TestCase):
         second = self.run_rows([dict(other, model_version="A", week="6")])
         self.assertEqual(len(second["evaluated_weeks"]), 1)
 
+    @unittest.skipUnless(__import__("os").name == "posix", "POSIX lock required")
+    def test_parallel_processes_consume_once(self):
+        import multiprocessing
+        import contextlib
+        import io
+        ctx = multiprocessing.get_context("fork")
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        with m.SOURCE.open("w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+        gate = ctx.Event()
+        def worker():
+            gate.wait(10)
+            with contextlib.redirect_stdout(io.StringIO()):
+                m.main()
+        processes = [ctx.Process(target=worker) for _ in range(4)]
+        try:
+            for p in processes:
+                p.start()
+            gate.set()
+            for p in processes:
+                p.join(15)
+                self.assertEqual(p.exitcode, 0)
+            state = m.load_state()
+            self.assertEqual(len(state["evaluated_weeks"]), 1)
+            self.assertEqual(len(state["race_usage"]), 25)
+            self.assertEqual(state["diagnostic_training_stats"]["A"]["bets"], 20)
+            self.assertEqual(len(state["diagnostic_exposure_ids"]), 25)
+        finally:
+            for p in processes:
+                if p.is_alive():
+                    p.terminate()
+                if p.pid is not None:
+                    p.join(5)
+
 if __name__ == "__main__":
     unittest.main()
