@@ -68,8 +68,31 @@ def _main_locked():
  if not SOURCE.exists():
   state.update(status="BLOCKED_NO_CONFIRMED_PREDICTIONS",message="No fabricated backtest was run")
   save(state);print(json.dumps(state,ensure_ascii=False));return
+ # Reserve IDs from the index projection before materializing settlement rows.
+ # A CSV already contains outcomes, so this is diagnostic only, not a blind seal.
+ # Keep the same open descriptor for both passes; reject concurrent source edits.
  with SOURCE.open(encoding="utf-8-sig",newline="") as f:
+  before=os.fstat(f.fileno())
+  reader=csv.reader(f)
+  header=next(reader,[])
+  if header.count("race_id")!=1:
+   state.update(status="BLOCKED_BAD_SCHEMA",missing=["race_id"]);save(state);return
+  index=header.index("race_id")
+  ledger=state.setdefault("race_usage",{})
+  exposure=state.setdefault("diagnostic_exposure_ids",{})
+  prior=set(exposure)
+  for record in reader:
+   if len(record)>index:
+    rid=record[index].strip()
+    if rid:exposure.setdefault(rid,True)
+  for rid in prior:
+   ledger.setdefault(rid,{"purpose":"DIAGNOSTIC_RESERVED","result_access":True})
+  save(state)
+  f.seek(0)
   rows=list(csv.DictReader(f))
+  after=os.fstat(f.fileno())
+  if (before.st_size,before.st_mtime_ns)!=(after.st_size,after.st_mtime_ns) or any((r.get("race_id") or "").strip() not in exposure for r in rows):
+   state.update(status="BLOCKED_SOURCE_CHANGED");save(state);return
  required={"week","race_id","model_version","stake_yen","payout_yen","is_hit","data_status"}
  missing=required-set(rows[0] if rows else [])
  if missing:
@@ -83,7 +106,7 @@ def _main_locked():
  # Reserve every newly imported ID before evaluating any settlement.
  # A crash leaves these IDs consumed, never eligible on restart.
  exposure=state.setdefault("diagnostic_exposure_ids",{})
- for rid in exposure:
+ for rid in prior:
   ledger.setdefault(rid,{"purpose":"DIAGNOSTIC_RESERVED","result_access":True})
  for r in rows:
   if r["race_id"]:exposure.setdefault(r["race_id"],True)
