@@ -18,6 +18,19 @@ def num(x):
   return v if math.isfinite(v) and v>=0 else None
  except (TypeError,ValueError):return None
 
+def settlement_valid(r):
+ # payout_yen is total returned cash, including explicitly declared refunds.
+ # Legacy rows without refund_yen retain the original conservative check.
+ payout=num(r.get("payout_yen"))
+ stake=num(r.get("stake_yen"))
+ refund=num(r.get("refund_yen",0))
+ if payout is None or stake is None or refund is None:
+  return False
+ if refund>stake or refund>payout:
+  return False
+ hit=str(r.get("is_hit")).lower() in ("1","true","yes")
+ return (payout-refund>0)==hit
+
 def load_state():
  if STATE.exists():return json.loads(STATE.read_text(encoding="utf-8"))
  return {"status":"WAITING_DATA","evaluated_weeks":[],"current_streak":0,"completed":False}
@@ -82,8 +95,7 @@ def _main_locked():
           or num(r["stake_yen"]) is None or num(r["stake_yen"])==0
           or num(r["payout_yen"]) is None
           or str(r["is_hit"]).lower() not in ("0","1","true","false","yes","no")
-          or (num(r["payout_yen"]) is not None and
-              (num(r["payout_yen"])>0) != (str(r["is_hit"]).lower() in ("1","true","yes")))}
+          or not settlement_valid(r)}
  state["data_quality_race_ids"]=sorted(invalid)
  rows=[r for r in rows if r["race_id"] not in invalid]
  # Reject races assigned to multiple weeks, and reserve all diagnostic inputs.
