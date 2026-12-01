@@ -81,7 +81,9 @@ def _main_locked():
  invalid={r["race_id"] for r in rows if not r["race_id"].strip()
           or num(r["stake_yen"]) is None or num(r["stake_yen"])==0
           or num(r["payout_yen"]) is None
-          or str(r["is_hit"]).lower() not in ("0","1","true","false","yes","no")}
+          or str(r["is_hit"]).lower() not in ("0","1","true","false","yes","no")
+          or (num(r["payout_yen"]) is not None and
+              (num(r["payout_yen"])>0) != (str(r["is_hit"]).lower() in ("1","true","yes")))}
  state["data_quality_race_ids"]=sorted(invalid)
  rows=[r for r in rows if r["race_id"] not in invalid]
  # Reject races assigned to multiple weeks, and reserve all diagnostic inputs.
