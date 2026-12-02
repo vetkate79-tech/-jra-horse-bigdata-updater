@@ -149,7 +149,7 @@ def _main_locked():
  observations=state.setdefault("diagnostic_training_observations",{})
  # Previously exposed races are immutable: never admit later model rows.
  # Restore only observations actually recorded at first exposure.
- rows=[r for r in rows if r["race_id"] not in ledger]
+ rows=[r for r in rows if r["race_id"] not in ledger and r["race_id"] not in prior]
  for rid in invalid|conflicts|rejected:
   observations.pop(rid,None)
  weeks=sorted(set(r["week"] for r in rows)|{r["week"] for models in observations.values() for r in models.values()})
