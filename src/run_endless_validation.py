@@ -80,13 +80,15 @@ def _main_locked():
   index=header.index("race_id")
   ledger=state.setdefault("race_usage",{})
   exposure=state.setdefault("diagnostic_exposure_ids",{})
-  prior=set(exposure)
+  prior=set(exposure)|set(ledger)
   for record in reader:
    if len(record)>index:
     rid=record[index].strip()
     if rid:exposure.setdefault(rid,True)
   for rid in prior:
    ledger.setdefault(rid,{"purpose":"DIAGNOSTIC_RESERVED","result_access":True})
+  # Preserve all prior ledger IDs in the exposure index, including migrated state.
+  for rid in prior:exposure.setdefault(rid,True)
   save(state)
   f.seek(0)
   rows=list(csv.DictReader(f))
