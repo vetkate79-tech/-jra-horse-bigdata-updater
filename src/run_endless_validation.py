@@ -103,7 +103,9 @@ def _main_locked():
  # Preserve rejected source IDs across runs; never erase prior exposure.
  rejected={r["race_id"].strip() for r in rows if r["data_status"] not in ("PASS","RESOLVED_CONSENSUS")}
  for rid in rejected:
-  if rid:ledger[rid]={**ledger.get(rid,{}),"purpose":"QUARANTINE","result_access":True}
+  if rid and rid not in prior:ledger[rid]={**ledger.get(rid,{}),"purpose":"QUARANTINE","result_access":True}
+ # Previously consumed IDs must not be revalidated against mutable CSV rows.
+ rows=[r for r in rows if r["race_id"].strip() not in prior]
  for r in rows:r["race_id"]=r["race_id"].strip()
  # Reserve every newly imported ID before evaluating any settlement.
  # A crash leaves these IDs consumed, never eligible on restart.
@@ -150,7 +152,7 @@ def _main_locked():
  # Previously exposed races are immutable: never admit later model rows.
  # Restore only observations actually recorded at first exposure.
  rows=[r for r in rows if r["race_id"] not in ledger and r["race_id"] not in prior]
- for rid in invalid|conflicts|rejected:
+ for rid in invalid|conflicts|(rejected-prior):
   observations.pop(rid,None)
  weeks=sorted(set(r["week"] for r in rows)|{r["week"] for models in observations.values() for r in models.values()})
  done=set(x["week"] for x in state.get("evaluated_weeks",[]))
