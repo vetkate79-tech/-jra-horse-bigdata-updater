@@ -159,7 +159,10 @@ def _main_locked():
  for test_index in range(MIN_TRAIN_WEEKS,len(weeks)):
   test_week=weeks[test_index]
   if test_week in done:continue
-  train_weeks=set(weeks[:test_index]);stats=defaultdict(lambda:{"stake":0.0,"payout":0.0,"bets":0})
+  # Select the latest fresh training weeks; consumed weeks cannot block later cohorts.
+  fresh_weeks=sorted({r["week"] for r in rows if r["week"]<test_week and r["race_id"] not in ledger and r["race_id"] not in observations})
+  if len(fresh_weeks)<MIN_TRAIN_WEEKS:continue
+  train_weeks=set(fresh_weeks[-MIN_TRAIN_WEEKS:]);stats=defaultdict(lambda:{"stake":0.0,"payout":0.0,"bets":0})
   # Archived observations are audit evidence only, never fresh training inputs.
   training={(r["race_id"],r["model_version"]):r for r in rows if r["race_id"] not in ledger and r["race_id"] not in observations}
   if len({r["week"] for r in training.values() if r["week"] in train_weeks})<MIN_TRAIN_WEEKS:continue
@@ -172,11 +175,12 @@ def _main_locked():
     roi=s["payout"]/s["stake"]*100
     # ROI is primary; hit rate is never used to inflate stake or leak test outcomes.
     eligible.append((roi,model))
-  for r in rows:
-   if r["week"] in train_weeks and r["race_id"] not in ledger and r["race_id"] not in observations:
+  # Freeze the eligible model/race pairs before mutating the race ledger.
+  # All models for one race belong to the same single training exposure.
+  for r in training.values():
+   if r["week"] in train_weeks:
     ledger.setdefault(r["race_id"],{"purpose":"DIAGNOSTIC_TRAIN","week":r["week"],"result_access":True})
-    if ledger[r["race_id"]]["purpose"]=="DIAGNOSTIC_TRAIN":
-     observations.setdefault(r["race_id"],{}).setdefault(r["model_version"],dict(r))
+    observations.setdefault(r["race_id"],{}).setdefault(r["model_version"],dict(r))
   state["diagnostic_training_stats"]={model:dict(values) for model,values in stats.items()}
   state["diagnostic_training_as_of_week"]=test_week
   save(state)
