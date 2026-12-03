@@ -2,7 +2,7 @@
 """Leakage-safe walk-forward model selection. Continues after every milestone; historical CSV evaluation is diagnostic only."""
 import csv, json, math, os, tempfile
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 SOURCE=Path("data/candidate_predictions.csv")
@@ -37,7 +37,7 @@ def load_state():
 
 def save(state):
  STATE.parent.mkdir(parents=True,exist_ok=True)
- state["updated_at"]=datetime.utcnow().isoformat()+"Z"
+ state["updated_at"]=datetime.now(timezone.utc).isoformat().replace("+00:00","Z")
  fd,name=tempfile.mkstemp(prefix=STATE.name+".",dir=STATE.parent)
  try:
   with os.fdopen(fd,"w",encoding="utf-8") as f:
@@ -96,8 +96,8 @@ def _main_locked():
   if (before.st_size,before.st_mtime_ns)!=(after.st_size,after.st_mtime_ns) or any((r.get("race_id") or "").strip() not in exposure for r in rows):
    state.update(status="BLOCKED_SOURCE_CHANGED");save(state);return
  required={"week","race_id","model_version","stake_yen","payout_yen","is_hit","data_status"}
- missing=required-set(rows[0] if rows else [])
- if missing:
+ missing=required-set(header)
+ if missing or len(header)!=len(set(header)) or any(None in r or any(v is None for v in r.values()) for r in rows):
   state.update(status="BLOCKED_BAD_SCHEMA",missing=sorted(missing));save(state);return
  ledger=state.setdefault("race_usage",{})
  # Preserve rejected source IDs across runs; never erase prior exposure.
