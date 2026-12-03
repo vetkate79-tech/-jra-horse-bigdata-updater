@@ -154,15 +154,15 @@ def _main_locked():
  rows=[r for r in rows if r["race_id"] not in ledger and r["race_id"] not in prior]
  for rid in invalid|conflicts|(rejected-prior):
   observations.pop(rid,None)
- weeks=sorted(set(r["week"] for r in rows)|{r["week"] for models in observations.values() for r in models.values()})
+ weeks=sorted(set(r["week"] for r in rows))
  done=set(x["week"] for x in state.get("evaluated_weeks",[]))
  for test_index in range(MIN_TRAIN_WEEKS,len(weeks)):
   test_week=weeks[test_index]
   if test_week in done:continue
   train_weeks=set(weeks[:test_index]);stats=defaultdict(lambda:{"stake":0.0,"payout":0.0,"bets":0})
-  training={(r["race_id"],r["model_version"]):r for r in rows if r["race_id"] not in ledger or ledger[r["race_id"]].get("purpose")=="DIAGNOSTIC_TRAIN"}
-  for rid,models in observations.items():
-   for model,r in models.items():training[(rid,model)]=r
+  # Archived observations are audit evidence only, never fresh training inputs.
+  training={(r["race_id"],r["model_version"]):r for r in rows if r["race_id"] not in ledger and r["race_id"] not in observations}
+  if len({r["week"] for r in training.values() if r["week"] in train_weeks})<MIN_TRAIN_WEEKS:continue
   for r in training.values():
    if r["week"] in train_weeks:
     s=stats[r["model_version"]];s["stake"]+=num(r["stake_yen"]);s["payout"]+=num(r["payout_yen"]);s["bets"]+=1
@@ -173,7 +173,7 @@ def _main_locked():
     # ROI is primary; hit rate is never used to inflate stake or leak test outcomes.
     eligible.append((roi,model))
   for r in rows:
-   if r["week"] in train_weeks:
+   if r["week"] in train_weeks and r["race_id"] not in ledger and r["race_id"] not in observations:
     ledger.setdefault(r["race_id"],{"purpose":"DIAGNOSTIC_TRAIN","week":r["week"],"result_access":True})
     if ledger[r["race_id"]]["purpose"]=="DIAGNOSTIC_TRAIN":
      observations.setdefault(r["race_id"],{}).setdefault(r["model_version"],dict(r))
