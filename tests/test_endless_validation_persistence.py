@@ -149,5 +149,19 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(replay["race_usage"], state["race_usage"])
         self.assertEqual(replay["evaluated_weeks"], state["evaluated_weeks"])
 
+
+    def test_recovery_with_fresh_cohort_after_crash(self):
+        from unittest.mock import patch
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        with patch.object(m, "num", side_effect=RuntimeError("simulated crash")):
+            with self.assertRaises(RuntimeError):
+                self.run_rows(rows)
+        fresh = [self.row(w, i) for w in range(6, 11) for i in range(5)]
+        state = self.run_rows(rows + fresh)
+        self.assertEqual(len(state["evaluated_weeks"]), 1)
+        self.assertEqual(state["evaluated_weeks"][0]["week"], "10")
+        self.assertEqual(len(state["race_usage"]), 50)
+        self.assertTrue(all(state["race_usage"][r["race_id"]]["purpose"] == "DIAGNOSTIC_RESERVED" for r in rows))
+
 if __name__ == "__main__":
     unittest.main()
