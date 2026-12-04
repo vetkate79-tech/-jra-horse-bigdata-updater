@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
-  "status": "PASS",
-  "active_workflow_count": 12,
+  "status": "BLOCKED",
+  "active_workflow_count": 13,
   "required_workflow_count": 12,
   "active_workflows": [
     "all-bet-types-shadow.yml",
     "audit-oral-v6-certification.yml",
     "build-word-dictionary.yml",
     "deploy-management-erp.yml",
+    "governance-evidence-tests.yml",
     "horse-master-maintenance.yml",
     "jra-market-timing.yml",
     "post-jra-meeting-update.yml",
@@ -32,7 +33,9 @@
     "validate-jra-model.yml"
   ],
   "missing_required": [],
-  "unexpected_active_workflows": [],
+  "unexpected_active_workflows": [
+    "governance-evidence-tests.yml"
+  ],
   "checks": {
     "canonical_flow_complete": true,
     "horse_writer_serialized": true,
@@ -98,6 +101,7 @@
       "build_replay_page.py",
       "inject_global_word_links.py"
     ],
+    "governance-evidence-tests.yml": [],
     "horse-master-maintenance.yml": [
       "build_horse_base_catalog.py",
       "check_horse_master_completion.py",
@@ -159,7 +163,9 @@
     ]
   },
   "script_policy_mismatches": {},
-  "blockers": [],
+  "blockers": [
+    "unexpected active workflows remain; archive or explicitly authorize them"
+  ],
   "independent_subsystems": {
     "market": {
       "workflow": "jra-market-timing.yml",
