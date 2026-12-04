@@ -212,4 +212,20 @@ def _main_locked():
  state["status"]="RUNNING_WAITING_NEXT_UNSEEN_WEEK" if weeks else "BLOCKED_NO_CONFIRMED_ROWS"
  save(state);print(json.dumps(state,ensure_ascii=False))
 
-if __name__=="__main__":main()
+def cli():
+ # A successful process must have produced a new evaluated cohort.
+ # State timestamps and quarantined rows alone are not progress.
+ import fcntl
+ STATE.parent.mkdir(parents=True,exist_ok=True)
+ with STATE.with_name(STATE.name+".lock").open("a") as lock:
+  fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
+  before=len(load_state().get("evaluated_weeks",[]))
+  _main_locked()
+  state=load_state()
+  delta=len(state.get("evaluated_weeks",[]))-before
+  state["last_run_new_evaluated_weeks"]=delta
+  state["last_run_outcome"]="PROGRESS" if delta>0 else "NO_PROGRESS"
+  save(state)
+  return 0 if delta>0 else 2
+
+if __name__=="__main__":raise SystemExit(cli())
