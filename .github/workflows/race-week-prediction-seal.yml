@@ -220,6 +220,14 @@ jobs:
               raise RuntimeError('refusing stale seal at publication gate')
           state=status.get('status')
           if state == 'SEALED':
+              weekly=json.loads(Path('docs/data/horses/weekly_runner_details.json').read_text(encoding='utf-8'))
+              payload=json.loads(Path('docs/data/live_predictions_sealed.json').read_text(encoding='utf-8'))
+              def key(r):
+                  return (str(r.get('track') or ''), int(r.get('race_no') or 0))
+              expected={key(x.get('race') or {}) for x in weekly.get('runners') or [] if (x.get('race') or {}).get('date')==today}
+              actual=[key(r) for r in payload.get('races') or [] if r.get('date')==today]
+              if not expected or len(actual)!=len(set(actual)) or set(actual)!=expected:
+                  raise RuntimeError(f'CURRENT_DAY_NOT_VERIFIED: expected={len(expected)} sealed={len(actual)}; official calendar confirmation required before nonmeeting skip')
               decision='true'
           elif state == 'NO_UPCOMING_RACES':
               weekly=json.loads(Path('docs/data/horses/weekly_runner_details.json').read_text(encoding='utf-8'))
