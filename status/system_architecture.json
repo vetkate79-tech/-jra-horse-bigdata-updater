@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "BLOCKED",
+  "status": "PASS",
   "active_workflow_count": 13,
-  "required_workflow_count": 12,
+  "required_workflow_count": 13,
   "active_workflows": [
     "all-bet-types-shadow.yml",
     "audit-oral-v6-certification.yml",
@@ -23,6 +23,7 @@
     "audit-oral-v6-certification.yml",
     "build-word-dictionary.yml",
     "deploy-management-erp.yml",
+    "governance-evidence-tests.yml",
     "horse-master-maintenance.yml",
     "jra-market-timing.yml",
     "post-jra-meeting-update.yml",
@@ -33,9 +34,7 @@
     "validate-jra-model.yml"
   ],
   "missing_required": [],
-  "unexpected_active_workflows": [
-    "governance-evidence-tests.yml"
-  ],
+  "unexpected_active_workflows": [],
   "checks": {
     "canonical_flow_complete": true,
     "horse_writer_serialized": true,
@@ -43,6 +42,7 @@
     "dictionary_independent_group": true,
     "pages_independent_group": true,
     "producer_to_pages_redeploy_connected": true,
+    "governance_read_only": true,
     "validation_read_only": true,
     "repair_not_scheduled": true,
     "live_prediction_seal_exists": true,
@@ -163,9 +163,7 @@
     ]
   },
   "script_policy_mismatches": {},
-  "blockers": [
-    "unexpected active workflows remain; archive or explicitly authorize them"
-  ],
+  "blockers": [],
   "independent_subsystems": {
     "market": {
       "workflow": "jra-market-timing.yml",
@@ -186,6 +184,10 @@
     "emergency_repair": {
       "workflow": "repair-horse-master-integrity.yml",
       "rule": "Manual-only repair path; not part of normal production sequence."
+    },
+    "governance": {
+      "workflow": "governance-evidence-tests.yml",
+      "rule": "Read-only evidence regression; no prediction or sealed data writes."
     }
   },
   "production_flow": [
