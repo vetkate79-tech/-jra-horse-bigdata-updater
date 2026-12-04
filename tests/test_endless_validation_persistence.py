@@ -178,5 +178,17 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(m.load_state()["last_run_new_evaluated_weeks"], 0)
         self.assertEqual(len(m.load_state()["evaluated_weeks"]), 1)
 
+
+    def test_thousand_unique_rows_across_forty_cycles(self):
+        for cycle in range(40):
+            rows = [self.row(w, i) for w in range(1+cycle*5, 6+cycle*5) for i in range(5)]
+            state = self.run_rows(rows)
+            self.assertEqual(len(state["evaluated_weeks"]), cycle+1)
+            self.assertEqual(len(state["race_usage"]), (cycle+1)*25)
+            self.assertFalse(state["completed"])
+        self.assertEqual(len(state["diagnostic_exposure_ids"]), 1000)
+        self.assertEqual(sum(w["bets"] for w in state["evaluated_weeks"]), 200)
+        self.assertEqual(self.run_rows(rows)["race_usage"], state["race_usage"])
+
 if __name__ == "__main__":
     unittest.main()
