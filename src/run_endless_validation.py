@@ -24,6 +24,11 @@ def settlement_valid(r):
  payout=num(r.get("payout_yen"))
  stake=num(r.get("stake_yen"))
  refund=num(r.get("refund_yen",0))
+ # Unknown hit flags must never be interpreted as confirmed losses.
+ if str(r.get("is_hit")).lower() not in ("0","1","true","false","yes","no"):
+  return False
+ if stake is None or stake<=0:
+  return False
  if payout is None or stake is None or refund is None:
   return False
  if refund>stake or refund>payout:
