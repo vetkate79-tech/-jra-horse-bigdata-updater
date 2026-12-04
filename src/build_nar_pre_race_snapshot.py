@@ -15,12 +15,16 @@ from build_race_week_pre_race_features import (
     feature_for, people_rates, draw_priors, merge_history, dt, integer
 )
 
+import re
+
 FORBIDDEN_FIELDS = {"odds", "popularity", "market_rank", "payout", "return_amount", "result", "results", "race_result", "finish_after_target"}
 
 def reject_forbidden(value, location="source"):
     if isinstance(value, dict):
         for key, child in value.items():
-            if str(key).lower() in FORBIDDEN_FIELDS:
+            normalized = re.sub(r"[^a-z0-9]", "", str(key).lower())
+            blocked = {re.sub(r"[^a-z0-9]", "", k) for k in FORBIDDEN_FIELDS}
+            if normalized in blocked or normalized.startswith(("odds", "popularity", "marketrank", "payout", "returnamount", "raceresult", "finishaftertarget")):
                 raise ValueError(f"market/result leakage at {location}.{key}")
             reject_forbidden(child, f"{location}.{key}")
     elif isinstance(value, list):
