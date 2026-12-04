@@ -12,7 +12,7 @@ REQUIRED={
  'post-jra-meeting-update.yml','register-upcoming-new-horses.yml','horse-master-maintenance.yml',
  'race-week-prediction-seal.yml','jra-market-timing.yml','validate-jra-model.yml',
  'audit-oral-v6-certification.yml','build-word-dictionary.yml','deploy-management-erp.yml',
- 'repair-horse-master-integrity.yml','system-architecture-audit.yml','all-bet-types-shadow.yml'
+ 'repair-horse-master-integrity.yml','system-architecture-audit.yml','all-bet-types-shadow.yml','governance-evidence-tests.yml'
 }
 
 def text(name):
@@ -46,6 +46,7 @@ def main():
    and 'Build word dictionary and global links' in deploy
    and "ref: main" in deploy
  )
+ checks['governance_read_only']='contents: read' in text('governance-evidence-tests.yml') and 'contents: write' not in text('governance-evidence-tests.yml') and 'python -m unittest discover -s governance' in text('governance-evidence-tests.yml')
  checks['validation_read_only']='contents: read' in text('validate-jra-model.yml') and 'contents: write' not in text('validate-jra-model.yml')
  checks['repair_not_scheduled']=('schedule:' not in text('repair-horse-master-integrity.yml') and 'push:' not in text('repair-horse-master-integrity.yml') and 'workflow_dispatch:' in text('repair-horse-master-integrity.yml'))
  seal=text('race-week-prediction-seal.yml')
