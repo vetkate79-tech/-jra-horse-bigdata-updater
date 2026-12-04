@@ -24,6 +24,14 @@ on:
       - '.github/workflows/nar-card-audit.yml'
   workflow_dispatch:
     inputs:
+      race_request:
+        description: Venue and race number
+        type: string
+        default: ''
+      race_date:
+        description: Optional YYYY-MM-DD (default today JST)
+        type: string
+        default: ''
       legacy_case:
         description: Optional fixed-race diagnostic (not a generic acceptance gate)
         type: choice
@@ -51,28 +59,25 @@ jobs:
       - name: Run isolated NAR regression tests
         run: python -m unittest discover -s tests -p 'test_nar_isolated.py' -v
   official_capture_acceptance:
+    if: github.event_name == 'workflow_dispatch' && inputs.race_request != ''
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - request: 高知11R
-            day: '2026-11-21'
-          - request: 佐賀11R
-            day: '2026-11-21'
-          - request: 浦和10R
-            day: '2026-02-27'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Fetch and audit official card
-        run: python src/nar_capture_audit_runner.py "${{ matrix.request }}" --date "${{ matrix.day }}" --output /tmp/nar-capture
+      - name: Fetch and audit requested official card
+        env:
+          RACE_REQUEST: ${{ inputs.race_request }}
+          RACE_DATE: ${{ inputs.race_date }}
+        run: |
+          args=()
+          if [ -n "$RACE_DATE" ]; then args+=(--date "$RACE_DATE"); fi
+          python src/nar_capture_audit_runner.py "$RACE_REQUEST" "${args[@]}" --output /tmp/nar-capture
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: official-card-${{ strategy.job-index }}
+          name: requested-official-card
           path: /tmp/nar-capture
           if-no-files-found: warn
           retention-days: 14
