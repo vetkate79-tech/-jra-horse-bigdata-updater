@@ -50,6 +50,32 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_nar_any_race.py' -v
       - name: Run isolated NAR regression tests
         run: python -m unittest discover -s tests -p 'test_nar_isolated.py' -v
+  official_capture_acceptance:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - request: 高知11R
+            day: '2026-11-21'
+          - request: 佐賀11R
+            day: '2026-11-21'
+          - request: 浦和10R
+            day: '2026-02-27'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch and audit official card
+        run: python src/nar_capture_audit_runner.py "${{ matrix.request }}" --date "${{ matrix.day }}" --output /tmp/nar-capture
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-card-${{ strategy.job-index }}
+          path: /tmp/nar-capture
+          if-no-files-found: warn
+          retention-days: 14
   kochi11:
     if: github.event_name == 'workflow_dispatch' && inputs.legacy_case == 'kochi11'
     runs-on: ubuntu-latest
