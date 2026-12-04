@@ -37,6 +37,11 @@ def execute(source, expected_track=None, expected_race_no=None, expected_date=No
     if expected_date is not None and str(race.get("date")) != str(expected_date):
         raise ValueError("requested date differs from verified source")
     track = str(race.get("track") or "")
+    if not track.strip():
+        raise ValueError("verified track required")
+    race_no = race.get("race_no")
+    if isinstance(race_no, bool) or re.fullmatch(r"(?:[1-9]|1[0-2])", str(race_no)) is None:
+        raise ValueError("verified race number 1-12 required")
     if any(x in track for x in ("帯広", "ばんえい", "BANEI")):
         raise ValueError("BANEI_REQUIRES_SEPARATE_MODEL")
     cutoff = parse_canonical_date(race.get("date"), "target race date")
