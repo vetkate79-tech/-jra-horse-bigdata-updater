@@ -129,5 +129,25 @@ class PersistenceTests(unittest.TestCase):
                 if p.pid is not None:
                     p.join(5)
 
+    def test_settlement_boundary_rejects_unknown_and_zero_stake(self):
+        for flag in ("", None, "unknown", "pending"):
+            with self.subTest(flag=flag):
+                self.assertFalse(m.settlement_valid(dict(stake_yen="100", payout_yen="0", is_hit=flag)))
+        self.assertFalse(m.settlement_valid(dict(stake_yen="0", payout_yen="0", is_hit="0")))
+        self.assertTrue(m.settlement_valid(dict(stake_yen="100", payout_yen="0", is_hit="0")))
+
+    def test_four_cycles_continue_after_milestone(self):
+        for cycle in range(4):
+            rows = [self.row(w, i) for w in range(1+cycle*5, 6+cycle*5) for i in range(5)]
+            state = self.run_rows(rows)
+            self.assertEqual(len(state["evaluated_weeks"]), cycle+1)
+            self.assertEqual(len(state["race_usage"]), (cycle+1)*25)
+            self.assertFalse(state["completed"])
+        self.assertTrue(state["milestone_three_weeks"])
+        self.assertEqual(state["current_streak"], 4)
+        replay = self.run_rows(rows)
+        self.assertEqual(replay["race_usage"], state["race_usage"])
+        self.assertEqual(replay["evaluated_weeks"], state["evaluated_weeks"])
+
 if __name__ == "__main__":
     unittest.main()
