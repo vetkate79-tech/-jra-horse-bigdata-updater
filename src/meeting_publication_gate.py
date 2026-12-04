@@ -9,6 +9,8 @@ def decide(today, status, weekly, payload, official_tracks=None):
         return track, no
     expected = {key(x["race"]) for x in weekly.get("runners", []) if x.get("race", {}).get("date") == today}
     actual = [key(r) for r in payload.get("races", []) if r.get("date") == today]
+    if official_tracks is None:
+        raise ValueError("independent official coverage required")
     if official_tracks is not None:
         official = {(track, no) for track in official_tracks for no in range(1, 13)}
         if expected != official or set(actual) != official:
