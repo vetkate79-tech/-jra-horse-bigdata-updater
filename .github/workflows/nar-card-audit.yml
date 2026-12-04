@@ -3,6 +3,11 @@ on:
   push:
     branches: [feature/nar-isolated-prediction-runner-20261121]
     paths:
+      - 'src/nar_race_request.py'
+      - 'src/nar_capture_official_card.py'
+      - 'src/nar_audit_capture.py'
+      - 'src/nar_capture_audit_runner.py'
+      - 'tests/test_nar_race_request.py'
       - 'src/run_nar_any_race.py'
       - 'src/build_nar_pre_race_snapshot.py'
       - 'src/run_nar_isolated.py'
@@ -39,6 +44,8 @@ jobs:
           python-version: '3.11'
       - name: Install generic NAR model dependencies
         run: python -m pip install 'numpy>=1.26,<3' 'beautifulsoup4>=4.12,<5' 'lxml>=5,<7'
+      - name: Verify venue and race request resolution
+        run: python -m unittest discover -s tests -p 'test_nar_race_request.py' -v
       - name: Run generic NAR fail-closed regression tests
         run: python -m unittest discover -s tests -p 'test_nar_any_race.py' -v
       - name: Run isolated NAR regression tests
