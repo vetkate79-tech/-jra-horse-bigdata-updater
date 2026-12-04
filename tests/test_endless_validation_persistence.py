@@ -163,5 +163,20 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(len(state["race_usage"]), 50)
         self.assertTrue(all(state["race_usage"][r["race_id"]]["purpose"] == "DIAGNOSTIC_RESERVED" for r in rows))
 
+
+    def test_cli_no_progress_is_failure_then_fresh_data_recovers(self):
+        self.assertEqual(m.cli(), 2)
+        self.assertEqual(m.load_state()["last_run_outcome"], "NO_PROGRESS")
+        rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        with m.SOURCE.open("w", newline="") as f:
+            writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+        self.assertEqual(m.cli(), 0)
+        self.assertEqual(m.load_state()["last_run_new_evaluated_weeks"], 1)
+        self.assertEqual(m.cli(), 2)
+        self.assertEqual(m.load_state()["last_run_new_evaluated_weeks"], 0)
+        self.assertEqual(len(m.load_state()["evaluated_weeks"]), 1)
+
 if __name__ == "__main__":
     unittest.main()
