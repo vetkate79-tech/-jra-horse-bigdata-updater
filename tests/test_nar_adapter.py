@@ -38,6 +38,11 @@ class AdapterTests(unittest.TestCase):
     def test_odds_leakage_rejected(self):
         d=fixture();d["runners"][0]["odds"]=1.2
         with self.assertRaisesRegex(ValueError,"market/result leakage"):build(d)
+    def test_market_aliases_rejected(self):
+        for key in ("odds_value", "popularityRank", "market-rank", "raceResult"):
+            with self.subTest(key=key):
+                d=fixture();d["runners"][0]["recent_starts"][0][key]=1
+                with self.assertRaisesRegex(ValueError,"market/result leakage"):build(d)
     def test_target_results_rejected(self):
         d=fixture();d["results"]={"winner":"1"}
         with self.assertRaisesRegex(ValueError,"market/result leakage"):build(d)
