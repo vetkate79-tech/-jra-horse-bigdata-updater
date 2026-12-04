@@ -48,6 +48,10 @@
     "emergency_repair": {
       "workflow": "repair-horse-master-integrity.yml",
       "rule": "Manual-only repair path; not part of normal production sequence."
+    },
+    "governance": {
+      "workflow": "governance-evidence-tests.yml",
+      "rule": "Read-only evidence regression; no prediction or sealed data writes."
     }
   },
   "single_writer_groups": {
@@ -138,7 +142,8 @@
       "build_all_bet_types_shadow_report.py",
       "collect_all_bet_types_external_shadow.py",
       "compare_all_bet_types_market_shadow.py"
-    ]
+    ],
+    "governance-evidence-tests.yml": []
   },
   "retired_workflow_policy": "Historical experiments, one-off diagnostics, backfills and V2-V14 replay calibration workflows live in .github/workflow-archive and cannot trigger automatically.",
   "no_mix_rules": [
