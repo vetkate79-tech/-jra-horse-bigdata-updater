@@ -17,7 +17,9 @@ def official_tracks(today):
                 seeds[m.group("course")]=link
     if not seeds:
         raise ValueError("official racecard discovery empty; nonmeeting not established: "+str(errors))
-    for course, seed in seeds.items():
+    from concurrent.futures import ThreadPoolExecutor
+    def verify(item):
+        course, seed = item
         numbers=set()
         for link in extract_links(fetch(cname_url(seed)))+[seed]:
             m=META.search(link)
@@ -25,4 +27,6 @@ def official_tracks(today):
                 numbers.add(int(m.group("race")))
         if numbers!=set(range(1,13)):
             raise ValueError("official race list incomplete: "+course)
-    return {COURSE[c] for c in seeds}
+        return COURSE[course]
+    with ThreadPoolExecutor(max_workers=min(4,len(seeds))) as pool:
+        return set(pool.map(verify,seeds.items()))
