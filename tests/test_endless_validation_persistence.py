@@ -19,7 +19,7 @@ class PersistenceTests(unittest.TestCase):
         m.STATE = Path(self.tmp.name) / "state.json"
 
     def row(self, week, i):
-        return dict(week=str(week), race_id=f"{week}-{i}", model_version="A",
+        return dict(week=f"{week:02d}", race_id=f"{week}-{i}", model_version="A",
                     stake_yen="100", payout_yen="150", is_hit="1", data_status="PASS")
 
     def run_rows(self, rows):
@@ -34,10 +34,16 @@ class PersistenceTests(unittest.TestCase):
         rows = [self.row(w, i) for w in range(1, 6) for i in range(5)]
         first = self.run_rows(rows)
         self.assertEqual(len(first["evaluated_weeks"]), 1)
-        second = self.run_rows([self.row(6, i) for i in range(5)])
+        blocked = self.run_rows([self.row(6, i) for i in range(5)])
+        self.assertEqual(len(blocked["evaluated_weeks"]), 1)
+        fresh = [self.row(w, i) for w in range(7, 12) for i in range(5)]
+        second = self.run_rows(rows + fresh)
         self.assertEqual(len(second["evaluated_weeks"]), 2)
+        self.assertEqual(second["evaluated_weeks"][-1]["week"], "11")
+        self.assertEqual(second["race_usage"]["6-0"]["purpose"], "DIAGNOSTIC_EXPOSED")
         self.assertEqual(second["diagnostic_training_stats"]["A"]["bets"], 20)
-        third = self.run_rows([self.row(6, i) for i in range(5)])
+        third = self.run_rows(rows + fresh)
+        self.assertEqual(second["race_usage"], third["race_usage"])
         self.assertEqual(len(third["evaluated_weeks"]), 2)
 
     def test_duplicate_quarantine_persists(self):
