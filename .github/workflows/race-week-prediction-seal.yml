@@ -222,7 +222,8 @@ jobs:
           weekly=json.loads(Path('docs/data/horses/weekly_runner_details.json').read_text(encoding='utf-8'))
           payload=json.loads(Path('docs/data/live_predictions_sealed.json').read_text(encoding='utf-8'))
           from src.meeting_publication_gate import decide
-          decision='true' if decide(today,status,weekly,payload) else 'false'
+          from src.official_meeting_discovery import official_tracks
+          decision='true' if decide(today,status,weekly,payload,official_tracks(today)) else 'false'
           with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as out:
               out.write(f'publish={decision}\n')
           PY
