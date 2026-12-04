@@ -15,6 +15,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_nar_pre_race_snapshot import build
 from run_nar_isolated import run
+from nar_race_request import resolve
 
 
 def parse_canonical_date(value, label):
@@ -45,6 +46,9 @@ def execute(source, expected_track=None, expected_race_no=None, expected_date=No
     if any(x in track for x in ("帯広", "ばんえい", "BANEI")):
         raise ValueError("BANEI_REQUIRES_SEPARATE_MODEL")
     cutoff = parse_canonical_date(race.get("date"), "target race date")
+    identity = resolve(track + str(race_no), cutoff.isoformat())
+    if identity["model"] != "nar_flat":
+        raise ValueError("BANEI_REQUIRES_SEPARATE_MODEL")
     runners = source.get("runners") or []
     if len(runners) < 3:
         raise ValueError("at least 3 verified runners required")
