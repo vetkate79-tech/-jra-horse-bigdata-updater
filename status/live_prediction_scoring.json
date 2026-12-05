@@ -1,19 +1,15 @@
 {
-  "source_prediction_hash_sha256": "2d4ed56ebcc0cb9103b11162d33ea3cf589a879e057d2bbf4d118f0e77a29e0c",
+  "source_prediction_hash_sha256": "019b868997235e50b4fd051fce1d6daf3b63e097559710549738b628debddc55",
   "sealed_predictions_immutable": true,
-  "scored_race_count": 24,
-  "pending_race_count": 36,
-  "axis_1st": 6,
-  "axis_2nd_3rd": 4,
-  "axis_outside_top3": 14,
-  "axis_top3_rate_pct": 41.67,
-  "decision_counts": {
-    "CAUTION": 10,
-    "PASS": 4,
-    "BUY": 10
-  },
-  "trio_bought_races": 20,
-  "trio_hits": 1,
-  "trio_hit_rate_pct": 5.0,
+  "scored_race_count": 0,
+  "pending_race_count": 12,
+  "axis_1st": 0,
+  "axis_2nd_3rd": 0,
+  "axis_outside_top3": 0,
+  "axis_top3_rate_pct": null,
+  "decision_counts": {},
+  "trio_bought_races": 0,
+  "trio_hits": 0,
+  "trio_hit_rate_pct": null,
   "result_fields_used_only_after_seal": true
 }
