@@ -1,13 +1,12 @@
 {
   "summary": {
     "horse_count": 7762,
-    "complete_horse_count": 5783,
-    "incomplete_horse_count": 1979,
+    "complete_horse_count": 5788,
+    "incomplete_horse_count": 1974,
     "missing_field_counts": {
-      "new_sire": 1969,
-      "new_damsire": 1969,
-      "race_history": 10,
-      "open_evidence": 1
+      "new_sire": 1965,
+      "new_damsire": 1965,
+      "race_history": 10
     },
     "category_counts": {
       "GRADED": 182,
@@ -19,10 +18,10 @@
       "NEW": 1233,
       "UNKNOWN": 0
     },
-    "base_open_count": 678,
+    "base_open_count": 679,
     "base_graded_count": 182,
     "base_unbeaten_count": 0,
-    "active_elite_count": 761,
+    "active_elite_count": 762,
     "structural_issues": [],
     "status": "IN_PROGRESS",
     "definition": "complete within discovered JRA horse master; categories and elite evidence must also pass structural integrity checks; future debut/meeting runners append automatically"
@@ -3650,13 +3649,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102020101303/99",
-      "horse_name": "グランフォーブル",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103159/47",
       "horse_name": "グランレーヴ",
       "missing": [
@@ -6527,14 +6519,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024102040/0C",
-      "horse_name": "スーサンコルティナ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024105589/19",
       "horse_name": "セイウンアンバー",
       "missing": [
@@ -8256,14 +8240,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024106413/B5",
-      "horse_name": "トップレイアー",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024107031/1A",
       "horse_name": "トナリティ",
       "missing": [
@@ -9298,14 +9274,6 @@
     {
       "horse_id": "pw01dud102023107143/B5",
       "horse_name": "ノチェセラーダ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024100464/DE",
-      "horse_name": "ノドゥス",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -13001,14 +12969,6 @@
     {
       "horse_id": "pw01dud102024102301/D2",
       "horse_name": "メイショウシガニー",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024102272/84",
-      "horse_name": "メイショウセイクウ",
       "missing": [
         "new_sire",
         "new_damsire"
