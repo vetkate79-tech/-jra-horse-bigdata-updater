@@ -1,0 +1,42 @@
+name: PDCA persistence regression
+on:
+  push:
+    branches: ['pdca/endless-continuation-20261127']
+  pull_request:
+    paths:
+      - 'src/run_endless_validation.py'
+      - 'tests/test_endless_validation*.py'
+      - '.github/workflows/pdca-persistence-regression.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run regression and retain evidence
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p evidence
+          python -m unittest discover -s tests -p 'test_endless_validation*.py' -v 2>&1 | tee evidence/regression.log
+          grep -Eq '^Ran [1-9][0-9]* tests? in ' evidence/regression.log
+          grep -qx 'OK' evidence/regression.log
+          printf '{"scope":"SYNTHETIC_REGRESSION","formal_races":0,"commit":"%s"}\n' "$GITHUB_SHA" > evidence/scope.json
+      - name: Upload evidence even on failure
+        id: evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdca-regression-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/
+          if-no-files-found: error
+      - name: Require artifact ID
+        if: always()
+        env:
+          ARTIFACT_ID: ${{ steps.evidence.outputs.artifact-id }}
+        run: test -n "$ARTIFACT_ID"
