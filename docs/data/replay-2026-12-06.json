@@ -1,0 +1,1832 @@
+{
+  "schema_version": 1,
+  "mode": "CANONICAL_REPLAY_DATE",
+  "date": "2026-12-06",
+  "summary": {
+    "races": 36,
+    "sealed": 36,
+    "results": 36
+  },
+  "races": [
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "プリメラエストレラ",
+        "decision": "PASS",
+        "candidate": [
+          "3 カフジカニステル",
+          "2 エルゴスフィア",
+          "5 キフクマル",
+          "6 テムスターオー",
+          "8 ロードメガロポリス"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "6",
+            "horse_name": "テムスターオー"
+          },
+          {
+            "finish": 2,
+            "horse_no": "5",
+            "horse_name": "キフクマル"
+          },
+          {
+            "finish": 3,
+            "horse_no": "3",
+            "horse_name": "カフジカニステル"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "15,100円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020120261206%2F12"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 2,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "10",
+        "axis_name": "ランスオブキング",
+        "decision": "BUY",
+        "candidate": [
+          "5 タイセイドゥマーニ",
+          "2 メイショウイブキ",
+          "3 グレイトソン",
+          "4 カネコメファミリー",
+          "11 ヒッグスボソン"
+        ],
+        "tickets": [
+          "3-5-10",
+          "2-4-10",
+          "5-9-10",
+          "2-10-11",
+          "2-3-10",
+          "4-5-10",
+          "3-9-10",
+          "2-9-10",
+          "3-4-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "11",
+            "horse_name": "ヒッグスボソン"
+          },
+          {
+            "finish": 2,
+            "horse_no": "3",
+            "horse_name": "グレイトソン"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "タイセイドゥマーニ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "24,240円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020220261206%2FC7"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 3,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "1",
+        "axis_name": "ギンケイ",
+        "decision": "BUY",
+        "candidate": [
+          "10 ブラックドレス",
+          "8 ナムラヒナギク",
+          "7 テクノピーチ",
+          "11 ミティリーニ",
+          "9 アルビオン"
+        ],
+        "tickets": [
+          "1-7-10",
+          "1-8-9",
+          "1-10-11",
+          "1-3-8",
+          "1-7-8",
+          "1-9-10",
+          "1-7-11",
+          "1-8-11",
+          "1-7-9"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "10",
+            "horse_name": "ブラックドレス"
+          },
+          {
+            "finish": 2,
+            "horse_no": "1",
+            "horse_name": "ギンケイ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "グランコネクシオン"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "22,820円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020320261206%2F7C"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "18",
+        "axis_name": "コルベータ",
+        "decision": "PASS",
+        "candidate": [
+          "3 メジェグレイス",
+          "9 レディシャンス",
+          "17 フォルトゥナロッサ",
+          "6 イルドボーテ",
+          "8 スターオブザイヤー"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "2",
+            "horse_name": "ベルジャンブ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "3",
+            "horse_name": "メジェグレイス"
+          },
+          {
+            "finish": 3,
+            "horse_no": "8",
+            "horse_name": "スターオブザイヤー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "38,960円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020420261206%2F31"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 5,
+      "race_name": "メイクデビュー中京",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "2",
+        "axis_name": "テーオーマカロン",
+        "decision": "CAUTION",
+        "candidate": [
+          "7 ナムラファントム",
+          "6 モンシャルム",
+          "3 ベルクラージュ",
+          "5 リアライズビリーヴ",
+          "1 マーガライト"
+        ],
+        "tickets": [
+          "2-6-7",
+          "2-3-7",
+          "2-5-7",
+          "1-2-7",
+          "2-3-6",
+          "3-6-7",
+          "2-5-6",
+          "5-6-7",
+          "3-5-7"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "7",
+            "horse_name": "ナムラファントム"
+          },
+          {
+            "finish": 2,
+            "horse_no": "9",
+            "horse_name": "ワイドジーガー"
+          },
+          {
+            "finish": 3,
+            "horse_no": "6",
+            "horse_name": "モンシャルム"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "1,110円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020520261206%2FE6"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 6,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "オリビアサンライズ",
+        "decision": "BUY",
+        "candidate": [
+          "11 メイショウナナユキ",
+          "5 フィデリス",
+          "2 ピョイットハレルヤ",
+          "8 グディンナ",
+          "9 ツァレヴナ"
+        ],
+        "tickets": [
+          "2-4-11",
+          "4-5-6",
+          "4-11-12",
+          "4-5-8",
+          "2-4-5",
+          "4-6-11",
+          "2-4-12",
+          "4-5-12",
+          "2-4-6"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "7",
+            "horse_name": "ナムラティアラ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "11",
+            "horse_name": "メイショウナナユキ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "1",
+            "horse_name": "ショウナンラウール"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "4,840円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020620261206%2F9B"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "16",
+        "axis_name": "ムーンライトダイヤ",
+        "decision": "BUY",
+        "candidate": [
+          "2 サンプレクス",
+          "13 ダーリンダーリン",
+          "15 ダーコ",
+          "7 コウギョク",
+          "3 ラヴィニール"
+        ],
+        "tickets": [
+          "2-13-16",
+          "3-15-16",
+          "2-14-16",
+          "6-13-16",
+          "14-15-16",
+          "2-3-16",
+          "6-15-16",
+          "3-13-16",
+          "2-6-16"
+        ]
+      },
+      "result": {
+        "axis_finish": 1,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "16",
+            "horse_name": "ムーンライトダイヤ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "4",
+            "horse_name": "シャオママル"
+          },
+          {
+            "finish": 3,
+            "horse_no": "15",
+            "horse_name": "ダーコ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "7,690円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020720261206%2F50"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 8,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "ココロヅヨサ",
+        "decision": "BUY",
+        "candidate": [
+          "3 ホールオブミラーズ",
+          "7 サイン",
+          "9 トーアケルキラ",
+          "4 マチウマフローラ",
+          "6 キタノエピックアン"
+        ],
+        "tickets": [
+          "3-5-9",
+          "4-5-7",
+          "3-5-6",
+          "1-5-7",
+          "5-7-9",
+          "3-4-5",
+          "4-5-9",
+          "3-5-7",
+          "5-6-9"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "3",
+            "horse_name": "ホールオブミラーズ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "5",
+            "horse_name": "ココロヅヨサ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "7",
+            "horse_name": "サイン"
+          }
+        ],
+        "trio_hit": true,
+        "trio_payout": "250円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020820261206%2F05"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 9,
+      "race_name": "栄特別",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "15",
+        "axis_name": "レッドレグルス",
+        "decision": "CAUTION",
+        "candidate": [
+          "8 エイシンイグニース",
+          "2 オプレントジュエル",
+          "5 マジックファイヤー",
+          "16 ベルシュヴァル",
+          "4 テンダーワーズ"
+        ],
+        "tickets": [
+          "5-8-15",
+          "2-4-15",
+          "8-12-15",
+          "2-15-16",
+          "4-5-12",
+          "4-5-8",
+          "2-5-12",
+          "4-12-16"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "8",
+            "horse_name": "エイシンイグニース"
+          },
+          {
+            "finish": 2,
+            "horse_no": "2",
+            "horse_name": "オプレントジュエル"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "マジックファイヤー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "29,900円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604020920261206%2FBA"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 10,
+      "race_name": "志摩特別",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "アンダーザライト",
+        "decision": "CAUTION",
+        "candidate": [
+          "11 ストップザタイム",
+          "5 デイジー",
+          "10 ミッキースターダム",
+          "8 ランドプリメーロ",
+          "9 イージーライダー"
+        ],
+        "tickets": [
+          "4-10-11",
+          "4-5-7",
+          "4-8-11",
+          "4-5-9",
+          "7-8-10",
+          "7-10-11",
+          "5-8-10",
+          "7-8-9"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "3",
+            "horse_name": "クールデイトナ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "1",
+            "horse_name": "オーシャントライブ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "9",
+            "horse_name": "イージーライダー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "7,600円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604021020261206%2FAF"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 11,
+      "race_name": "第27回 チャンピオンズカップ",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "12",
+        "axis_name": "ウィルソンテソーロ",
+        "decision": "CAUTION",
+        "candidate": [
+          "11 ミッキーファイト",
+          "10 ロードクロンヌ",
+          "13 ダブルハートボンド",
+          "15 ルヴァレドクール",
+          "4 パイロマンサー"
+        ],
+        "tickets": [
+          "11-12-13",
+          "5-10-12",
+          "4-11-12",
+          "10-12-15",
+          "4-5-13",
+          "5-11-13",
+          "4-10-13",
+          "4-5-15"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "11",
+            "horse_name": "ミッキーファイト"
+          },
+          {
+            "finish": 2,
+            "horse_no": "12",
+            "horse_name": "ウィルソンテソーロ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "4",
+            "horse_name": "パイロマンサー"
+          }
+        ],
+        "trio_hit": true,
+        "trio_payout": "4,820円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604021120261206%2F64"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 12,
+      "race_name": "鳴海特別",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "12",
+        "axis_name": "ルビドゥソレイユ",
+        "decision": "BUY",
+        "candidate": [
+          "16 メイショウカクウチ",
+          "8 ジャックナダル",
+          "3 マーゴットサンズ",
+          "7 ジャスティンルマン",
+          "11 ミルミナーヴァ"
+        ],
+        "tickets": [
+          "8-12-16",
+          "3-12-14",
+          "7-12-16",
+          "8-11-12",
+          "3-7-12",
+          "12-14-16",
+          "3-8-12",
+          "8-12-14",
+          "3-12-16"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "3",
+            "horse_name": "マーゴットサンズ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "12",
+            "horse_name": "ルビドゥソレイユ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "ワイズギャング"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "4,670円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1007202604021220261206%2F19"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "10",
+        "axis_name": "ギムナシオン",
+        "decision": "PASS",
+        "candidate": [
+          "5 クロスペンダント",
+          "3 アーバーバイティ",
+          "6 エマーソンズ",
+          "16 モリノヤマセミ",
+          "12 ブルドッグドン"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "12",
+            "horse_name": "ブルドッグドン"
+          },
+          {
+            "finish": 2,
+            "horse_no": "16",
+            "horse_name": "モリノヤマセミ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "7",
+            "horse_name": "メテオテソーロ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "180,670円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020120261206%2FF9"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "14",
+        "axis_name": "スーパーユタカ",
+        "decision": "PASS",
+        "candidate": [
+          "13 イチロケンソウ",
+          "9 ビクトリーコン",
+          "3 ニシノツムジカゼ",
+          "8 ルバート",
+          "10 ジーティーカグラ"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "10",
+            "horse_name": "ジーティーカグラ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "6",
+            "horse_name": "インヴィディア"
+          },
+          {
+            "finish": 3,
+            "horse_no": "12",
+            "horse_name": "ポッドレーヴ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "4,390円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020220261206%2FAE"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "2",
+        "axis_name": "ペントザリス",
+        "decision": "PASS",
+        "candidate": [
+          "9 マジックパール",
+          "5 ブンブクチャガマ",
+          "1 マイネルカピラリス",
+          "12 リボンロード",
+          "3 セレスタイト"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 3,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "12",
+            "horse_name": "リボンロード"
+          },
+          {
+            "finish": 2,
+            "horse_no": "6",
+            "horse_name": "シダモフレイバー"
+          },
+          {
+            "finish": 3,
+            "horse_no": "2",
+            "horse_name": "ペントザリス"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "700円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020320261206%2F63"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 4,
+      "race_name": "障害3歳以上未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "ガストン",
+        "decision": "BUY",
+        "candidate": [
+          "2 グランナヴィール",
+          "10 ゴールデンルーキー",
+          "3 シュバルツマサムネ",
+          "1 コトブキヘスペラス",
+          "6 メイショウフウドウ"
+        ],
+        "tickets": [
+          "2-3-5",
+          "1-5-10",
+          "2-5-6",
+          "5-9-10",
+          "3-5-10",
+          "1-2-5",
+          "3-5-6",
+          "5-6-10",
+          "1-3-5"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "2",
+            "horse_name": "グランナヴィール"
+          },
+          {
+            "finish": 2,
+            "horse_no": "5",
+            "horse_name": "ガストン"
+          },
+          {
+            "finish": 3,
+            "horse_no": "3",
+            "horse_name": "シュバルツマサムネ"
+          }
+        ],
+        "trio_hit": true,
+        "trio_payout": "670円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020420261206%2F18"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 5,
+      "race_name": "メイクデビュー中山",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "7",
+        "axis_name": "カリーナネビュラ",
+        "decision": "CAUTION",
+        "candidate": [
+          "11 エリーオブロンドン",
+          "12 ヴァインフェスト",
+          "4 グランシュシュ",
+          "1 ショウユーブライト",
+          "3 キャリングユー"
+        ],
+        "tickets": [
+          "7-11-12",
+          "4-7-11",
+          "1-7-11",
+          "3-7-11",
+          "4-7-12",
+          "4-11-12",
+          "1-7-12",
+          "1-11-12",
+          "1-4-11"
+        ]
+      },
+      "result": {
+        "axis_finish": 1,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "7",
+            "horse_name": "カリーナネビュラ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "10",
+            "horse_name": "ソーンブッシュ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "9",
+            "horse_name": "オーナイロマンシー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "18,000円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020520261206%2FCD"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 6,
+      "race_name": "メイクデビュー中山",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "6",
+        "axis_name": "ソメデイストワール",
+        "decision": "CAUTION",
+        "candidate": [
+          "7 メビウスノワ",
+          "8 マザーバタフライ",
+          "9 コテパン",
+          "10 イチザハッピー",
+          "1 キングボーイ"
+        ],
+        "tickets": [
+          "6-7-8",
+          "6-7-9",
+          "6-7-10",
+          "1-6-7",
+          "6-8-9",
+          "7-8-9",
+          "6-8-10",
+          "7-8-10",
+          "7-9-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "8",
+            "horse_name": "マザーバタフライ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "4",
+            "horse_name": "ヴェルデノヴァ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "10",
+            "horse_name": "イチザハッピー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "1,260円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020620261206%2F82"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 7,
+      "race_name": "3歳以上2勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "キングズトゥルー",
+        "decision": "CAUTION",
+        "candidate": [
+          "6 ダノンハドソン",
+          "2 ラーシャローム",
+          "3 ヴァイザーバルコ",
+          "1 アスクデッドヒート",
+          "8 ビップチェイス"
+        ],
+        "tickets": [
+          "3-5-6",
+          "2-5-7",
+          "4-5-6",
+          "1-2-5",
+          "3-4-7",
+          "3-6-7",
+          "2-3-4",
+          "1-4-7"
+        ]
+      },
+      "result": {
+        "axis_finish": 1,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "5",
+            "horse_name": "キングズトゥルー"
+          },
+          {
+            "finish": 2,
+            "horse_no": "3",
+            "horse_name": "ヴァイザーバルコ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "6",
+            "horse_name": "ダノンハドソン"
+          }
+        ],
+        "trio_hit": true,
+        "trio_payout": "2,020円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020720261206%2F37"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 8,
+      "race_name": "3歳以上2勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "7",
+        "axis_name": "ショウナンタハティ",
+        "decision": "BUY",
+        "candidate": [
+          "13 エリカマユーリ",
+          "11 クラシオン",
+          "3 マサノピンクレディ",
+          "12 ヒットミー",
+          "9 ヒナノムサシ"
+        ],
+        "tickets": [
+          "3-7-13",
+          "7-11-12",
+          "7-9-13",
+          "5-7-11",
+          "3-7-11",
+          "7-12-13",
+          "3-7-9",
+          "7-9-11",
+          "3-7-12"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "8",
+            "horse_name": "ケンキョ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "7",
+            "horse_name": "ショウナンタハティ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "4",
+            "horse_name": "ホウオウプレミア"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "126,180円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020820261206%2FEC"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 9,
+      "race_name": "南総ステークス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "9",
+        "axis_name": "サトノワーグナー",
+        "decision": "BUY",
+        "candidate": [
+          "7 カーヌスティ",
+          "11 アサクサグレース",
+          "6 カウンターセブン",
+          "8 ミニョンマルーン",
+          "14 ハッピーエンジェル"
+        ],
+        "tickets": [
+          "6-7-9",
+          "9-11-14",
+          "7-8-9",
+          "9-10-11",
+          "6-9-11",
+          "7-9-14",
+          "6-8-9",
+          "8-9-11",
+          "6-9-14"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "7",
+            "horse_name": "カーヌスティ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "9",
+            "horse_name": "サトノワーグナー"
+          },
+          {
+            "finish": 3,
+            "horse_no": "3",
+            "horse_name": "クリエープキー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "7,580円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605020920261206%2FA1"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 10,
+      "race_name": "市川ステークス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "9",
+        "axis_name": "エアトベーレ",
+        "decision": "CAUTION",
+        "candidate": [
+          "7 ブルータス",
+          "3 リフレックス",
+          "16 チャーリー",
+          "10 リアライズグリント",
+          "8 タマモキャリコ"
+        ],
+        "tickets": [
+          "7-9-16",
+          "3-8-9",
+          "7-9-10",
+          "2-3-9",
+          "8-10-16",
+          "7-8-16",
+          "3-10-16",
+          "2-8-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "4",
+            "horse_name": "ハッスルダンク"
+          },
+          {
+            "finish": 2,
+            "horse_no": "10",
+            "horse_name": "リアライズグリント"
+          },
+          {
+            "finish": 3,
+            "horse_no": "16",
+            "horse_name": "チャーリー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "7,100円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605021020261206%2F96"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 11,
+      "race_name": "ラピスラズリステークス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "レッドエヴァンス",
+        "decision": "BUY",
+        "candidate": [
+          "7 カウスリップ",
+          "5 ヒシアイラ",
+          "10 ロジケープ",
+          "15 エコロレジーナ",
+          "9 ブラックチャリス"
+        ],
+        "tickets": [
+          "4-7-10",
+          "4-5-9",
+          "4-7-15",
+          "4-5-12",
+          "4-5-10",
+          "4-7-9",
+          "4-10-15",
+          "4-5-15",
+          "4-9-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "1",
+            "horse_name": "ロードフォアエース"
+          },
+          {
+            "finish": 2,
+            "horse_no": "2",
+            "horse_name": "カンシン"
+          },
+          {
+            "finish": 3,
+            "horse_no": "10",
+            "horse_name": "ロジケープ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "3,980円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605021120261206%2F4B"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 12,
+      "race_name": "3歳以上1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "3",
+        "axis_name": "モンスターラッシュ",
+        "decision": "BUY",
+        "candidate": [
+          "11 レボルシオン",
+          "5 サラサチャチャチャ",
+          "9 ロードフロリゼル",
+          "7 ワンダーブリッツ",
+          "10 オートカリテ"
+        ],
+        "tickets": [
+          "3-9-11",
+          "3-5-7",
+          "3-10-11",
+          "3-5-15",
+          "3-5-9",
+          "3-7-11",
+          "3-9-10",
+          "3-5-10",
+          "3-7-9"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "1",
+            "horse_name": "ルシャルムール"
+          },
+          {
+            "finish": 2,
+            "horse_no": "11",
+            "horse_name": "レボルシオン"
+          },
+          {
+            "finish": 3,
+            "horse_no": "9",
+            "horse_name": "ロードフロリゼル"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "4,110円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1006202605021220261206%2F00"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "6",
+        "axis_name": "エイントノーウェイ",
+        "decision": "PASS",
+        "candidate": [
+          "7 マンノアルテミス",
+          "8 アディエル",
+          "2 ヒガンバナ",
+          "10 メイショウタマヨ",
+          "11 スノーグロウ"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "3",
+            "horse_name": "バケットリズム"
+          },
+          {
+            "finish": 2,
+            "horse_no": "2",
+            "horse_name": "ヒガンバナ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "7",
+            "horse_name": "マンノアルテミス"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "7,070円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020120261206%2FD7"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "10",
+        "axis_name": "ライフイズアソング",
+        "decision": "PASS",
+        "candidate": [
+          "8 ポッドハンター",
+          "7 レグルスロウ",
+          "5 コパノハーバード",
+          "4 モズデキマリ",
+          "2 リキサンステラ"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 1,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "10",
+            "horse_name": "ライフイズアソング"
+          },
+          {
+            "finish": 2,
+            "horse_no": "6",
+            "horse_name": "ジョリープリュム"
+          },
+          {
+            "finish": 3,
+            "horse_no": "7",
+            "horse_name": "レグルスロウ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "1,440円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020220261206%2F8C"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "14",
+        "axis_name": "アルジャンレオ",
+        "decision": "CAUTION",
+        "candidate": [
+          "15 シュプレヒコール",
+          "16 ジャストワナフライ",
+          "3 ベルセルク",
+          "10 タントスペランツァ",
+          "9 コジアン"
+        ],
+        "tickets": [
+          "3-14-15",
+          "9-14-16",
+          "6-14-15",
+          "10-14-16",
+          "3-6-9",
+          "3-9-15",
+          "3-6-16",
+          "6-9-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 2,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "10",
+            "horse_name": "タントスペランツァ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "14",
+            "horse_name": "アルジャンレオ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "15",
+            "horse_name": "シュプレヒコール"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "5,020円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020320261206%2F41"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "6",
+        "axis_name": "ロードラムセス",
+        "decision": "PASS",
+        "candidate": [
+          "7 サンティエリュール",
+          "3 ルーモマカーリ",
+          "10 ホウオウビースト",
+          "9 トップランキング",
+          "5 テールルージュ"
+        ],
+        "tickets": []
+      },
+      "result": {
+        "axis_finish": 1,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "6",
+            "horse_name": "ロードラムセス"
+          },
+          {
+            "finish": 2,
+            "horse_no": "10",
+            "horse_name": "ホウオウビースト"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "テールルージュ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "2,690円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020420261206%2FF6"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 5,
+      "race_name": "メイクデビュー阪神",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "セレニティマリン",
+        "decision": "CAUTION",
+        "candidate": [
+          "11 シャンスノワール",
+          "4 ラフミエル",
+          "10 フィエラヴィータ",
+          "7 ノーブルウインズ",
+          "1 レイナキティ"
+        ],
+        "tickets": [
+          "4-5-11",
+          "5-10-11",
+          "5-7-11",
+          "1-5-11",
+          "4-5-10",
+          "4-10-11",
+          "4-5-7",
+          "4-7-11",
+          "7-10-11"
+        ]
+      },
+      "result": {
+        "axis_finish": 3,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "11",
+            "horse_name": "シャンスノワール"
+          },
+          {
+            "finish": 2,
+            "horse_no": "2",
+            "horse_name": "ベラジオフェリス"
+          },
+          {
+            "finish": 3,
+            "horse_no": "5",
+            "horse_name": "セレニティマリン"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "1,810円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020520261206%2FAB"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 6,
+      "race_name": "メイクデビュー阪神",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "9",
+        "axis_name": "ヴァルキリーソア",
+        "decision": "CAUTION",
+        "candidate": [
+          "10 サンライズレガシー",
+          "7 キタノタピット",
+          "1 キタノライコウ",
+          "2 ライブリキョウエイ",
+          "6 リシャールジュエル"
+        ],
+        "tickets": [
+          "7-9-10",
+          "1-9-10",
+          "2-9-10",
+          "6-9-10",
+          "1-7-9",
+          "1-7-10",
+          "2-7-9",
+          "2-7-10",
+          "1-2-10"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "10",
+            "horse_name": "サンライズレガシー"
+          },
+          {
+            "finish": 2,
+            "horse_no": "3",
+            "horse_name": "ラッシャー"
+          },
+          {
+            "finish": 3,
+            "horse_no": "1",
+            "horse_name": "キタノライコウ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "9,660円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020620261206%2F60"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 7,
+      "race_name": "2歳1勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "ロングテールテット",
+        "decision": "BUY",
+        "candidate": [
+          "7 モーモーコネクト",
+          "1 アワードリームス",
+          "4 ノリヤンモーニン",
+          "6 ジゼルアリーナ",
+          "3 フィリップヴィル"
+        ],
+        "tickets": [
+          "4-5-7",
+          "1-3-5",
+          "2-5-7",
+          "1-5-6",
+          "1-4-5",
+          "3-5-7",
+          "2-4-5",
+          "1-2-5",
+          "3-4-5"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "4",
+            "horse_name": "ノリヤンモーニン"
+          },
+          {
+            "finish": 2,
+            "horse_no": "2",
+            "horse_name": "スクワミッシュ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "6",
+            "horse_name": "ジゼルアリーナ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "5,840円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020720261206%2F15"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 8,
+      "race_name": "3歳以上2勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "5",
+        "axis_name": "キープシャイニング",
+        "decision": "BUY",
+        "candidate": [
+          "1 ケンタッキーホーム",
+          "9 スリーケイ",
+          "11 エアニゲラ",
+          "12 チュウワカーネギー",
+          "10 ロードアマルフィ"
+        ],
+        "tickets": [
+          "1-5-11",
+          "5-9-12",
+          "1-5-10",
+          "4-5-9",
+          "5-9-11",
+          "1-5-12",
+          "5-10-11",
+          "5-9-10",
+          "5-11-12"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "4",
+            "horse_name": "シーミハットク"
+          },
+          {
+            "finish": 2,
+            "horse_no": "12",
+            "horse_name": "チュウワカーネギー"
+          },
+          {
+            "finish": 3,
+            "horse_no": "10",
+            "horse_name": "ロードアマルフィ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "1,960円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020820261206%2FCA"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 9,
+      "race_name": "豊中特別",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "2",
+        "axis_name": "アンジュドジョワ",
+        "decision": "CAUTION",
+        "candidate": [
+          "6 グレーヌドジョワ",
+          "1 ユメハハテシナク",
+          "4 スナークピカソ",
+          "5 ウインリベラシオン",
+          "8 シャドウマスター"
+        ],
+        "tickets": [
+          "2-4-6",
+          "1-2-7",
+          "2-5-6",
+          "1-2-8",
+          "4-6-7",
+          "1-4-7",
+          "4-5-7",
+          "4-7-8"
+        ]
+      },
+      "result": {
+        "axis_finish": 3,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "6",
+            "horse_name": "グレーヌドジョワ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "1",
+            "horse_name": "ユメハハテシナク"
+          },
+          {
+            "finish": 3,
+            "horse_no": "2",
+            "horse_name": "アンジュドジョワ"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "750円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605020920261206%2F7F"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 10,
+      "race_name": "元町ステークス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "フェアリーライク",
+        "decision": "CAUTION",
+        "candidate": [
+          "6 アクセス",
+          "10 シャハザマーン",
+          "5 サタデーサンライズ",
+          "8 スウィートハピネス",
+          "2 ガジュノリ"
+        ],
+        "tickets": [
+          "4-5-6",
+          "4-8-10",
+          "2-4-6",
+          "1-4-10",
+          "2-5-8",
+          "5-6-8",
+          "2-5-10",
+          "1-2-8"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "6",
+            "horse_name": "アクセス"
+          },
+          {
+            "finish": 2,
+            "horse_no": "10",
+            "horse_name": "シャハザマーン"
+          },
+          {
+            "finish": 3,
+            "horse_no": "1",
+            "horse_name": "ダノンジャイアン"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "3,720円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605021020261206%2F74"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 11,
+      "race_name": "りんくうステークス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "4",
+        "axis_name": "ドンレパルス",
+        "decision": "BUY",
+        "candidate": [
+          "6 ファムエレガンテ",
+          "7 エコロエイト",
+          "8 エンヤラヴフェイス",
+          "9 ジョーメッドヴィン",
+          "5 プレゼンティーア"
+        ],
+        "tickets": [
+          "4-6-8",
+          "4-7-15",
+          "4-6-9",
+          "4-5-7",
+          "4-7-8",
+          "4-6-15",
+          "4-8-9",
+          "4-7-9",
+          "4-8-15"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "9",
+            "horse_name": "ジョーメッドヴィン"
+          },
+          {
+            "finish": 2,
+            "horse_no": "6",
+            "horse_name": "ファムエレガンテ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "12",
+            "horse_name": "ポールセン"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "4,460円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605021120261206%2F29"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "prediction": {
+        "sealed": true,
+        "axis_no": "17",
+        "axis_name": "チムグクル",
+        "decision": "BUY",
+        "candidate": [
+          "3 サディーク",
+          "10 リアライズブラーヴ",
+          "2 マーゴットラヴミー",
+          "11 ネッタイヤライ",
+          "1 アムールリーベ"
+        ],
+        "tickets": [
+          "2-3-17",
+          "10-11-17",
+          "3-6-17",
+          "1-10-17",
+          "2-10-17",
+          "3-11-17",
+          "2-6-17",
+          "6-10-17",
+          "2-11-17"
+        ]
+      },
+      "result": {
+        "axis_finish": 4,
+        "top3": [
+          {
+            "finish": 1,
+            "horse_no": "5",
+            "horse_name": "トウカイエルデ"
+          },
+          {
+            "finish": 2,
+            "horse_no": "16",
+            "horse_name": "タナスーペルノーバ"
+          },
+          {
+            "finish": 3,
+            "horse_no": "6",
+            "horse_name": "ワインクーラー"
+          }
+        ],
+        "trio_hit": false,
+        "trio_payout": "94,550円",
+        "source": "https://www.jra.go.jp/JRADB/accessS.html?CNAME=pw01sde1009202605021220261206%2FDE"
+      }
+    }
+  ]
+}

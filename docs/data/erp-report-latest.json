@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "COMPLETED",
-  "title": "2026-10-03 新型・旧型 結果比較",
-  "generated_at": "2026-10-03T23:48:27.056253+09:00",
+  "title": "2026-12-06 新型・旧型 結果比較",
+  "generated_at": "2026-12-07T01:36:54.867640+09:00",
   "trigger": {
     "owner": "ERP_WORKFLOW",
     "condition": "JRA公式36レースの1〜3着確定",
@@ -11,29 +11,29 @@
   },
   "report_content": {
     "request": "9/6全レース終了時に、新型と旧型の結果を同じ公式結果で詳細比較し、ERPへ依頼内容・結果・考察を掲載する。",
-    "result": "旧型の軸3着内率62.5%、新型62.5%（差+0.00pt）。三連複的中は旧型4件、新型4件（差+0件）。ROI差は+0.00pt。",
+    "result": "旧型の軸3着内率44.44%、新型44.44%（差+0.00pt）。三連複的中は旧型4件、新型4件（差+0件）。ROI差は+0.00pt。",
     "consideration": "単開催だけでは昇格させない。軸残存、三連複変換、ROIのどこで差が出たかをレース別明細で確認し、次の独立開催へ継続する。"
   },
   "comparison": {
     "old": {
-      "scored_races": 24,
-      "axis_top3": 15,
-      "axis_top3_rate_pct": 62.5,
+      "scored_races": 36,
+      "axis_top3": 16,
+      "axis_top3_rate_pct": 44.44,
       "trio_hits": 4,
-      "stake_yen": 19400,
-      "return_yen": 11510,
-      "profit_yen": -7890,
-      "roi_pct": 59.33
+      "stake_yen": 24400,
+      "return_yen": 7760,
+      "profit_yen": -16640,
+      "roi_pct": 31.8
     },
     "new": {
-      "scored_races": 24,
-      "axis_top3": 15,
-      "axis_top3_rate_pct": 62.5,
+      "scored_races": 36,
+      "axis_top3": 16,
+      "axis_top3_rate_pct": 44.44,
       "trio_hits": 4,
-      "stake_yen": 19400,
-      "return_yen": 11510,
-      "profit_yen": -7890,
-      "roi_pct": 59.33
+      "stake_yen": 24400,
+      "return_yen": 7760,
+      "profit_yen": -16640,
+      "roi_pct": 31.8
     },
     "delta": {
       "axis_top3_rate_pt": 0.0,
@@ -43,77 +43,9 @@
   },
   "race_details": [
     {
-      "track": "京都",
+      "track": "中京",
       "race_no": 1,
       "race_name": "2歳未勝利",
-      "old_axis": "13",
-      "new_axis": "13",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "5",
-        "15",
-        "13"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 2,
-      "race_name": "2歳未勝利",
-      "old_axis": "3",
-      "new_axis": "3",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "1",
-        "7",
-        "3"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 3,
-      "race_name": "3歳以上1勝クラス",
-      "old_axis": "1",
-      "new_axis": "1",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "2",
-        "13",
-        "6"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 4,
-      "race_name": "メイクデビュー京都",
-      "old_axis": "13",
-      "new_axis": "13",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "8",
-        "13",
-        "12"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 5,
-      "race_name": "メイクデビュー京都",
       "old_axis": "4",
       "new_axis": "4",
       "axis_changed": false,
@@ -122,14 +54,31 @@
       "old_trio_hit": false,
       "new_trio_hit": false,
       "actual_top3": [
-        "11",
-        "9",
-        "15"
+        "6",
+        "5",
+        "3"
       ]
     },
     {
-      "track": "京都",
-      "race_no": 6,
+      "track": "中京",
+      "race_no": 2,
+      "race_name": "3歳以上1勝クラス",
+      "old_axis": "10",
+      "new_axis": "10",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "11",
+        "3",
+        "5"
+      ]
+    },
+    {
+      "track": "中京",
+      "race_no": 3,
       "race_name": "3歳以上1勝クラス",
       "old_axis": "1",
       "new_axis": "1",
@@ -141,30 +90,81 @@
       "actual_top3": [
         "10",
         "1",
-        "12"
+        "5"
       ]
     },
     {
-      "track": "京都",
-      "race_no": 7,
-      "race_name": "3歳以上1勝クラス",
-      "old_axis": "14",
-      "new_axis": "14",
+      "track": "中京",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "old_axis": "18",
+      "new_axis": "18",
       "axis_changed": false,
       "old_axis_top3": false,
       "new_axis_top3": false,
       "old_trio_hit": false,
       "new_trio_hit": false,
       "actual_top3": [
-        "5",
-        "4",
-        "7"
+        "2",
+        "3",
+        "8"
       ]
     },
     {
-      "track": "京都",
+      "track": "中京",
+      "race_no": 5,
+      "race_name": "メイクデビュー中京",
+      "old_axis": "2",
+      "new_axis": "2",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "7",
+        "9",
+        "6"
+      ]
+    },
+    {
+      "track": "中京",
+      "race_no": 6,
+      "race_name": "3歳以上1勝クラス",
+      "old_axis": "4",
+      "new_axis": "4",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "7",
+        "11",
+        "1"
+      ]
+    },
+    {
+      "track": "中京",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "old_axis": "16",
+      "new_axis": "16",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "16",
+        "4",
+        "15"
+      ]
+    },
+    {
+      "track": "中京",
       "race_no": 8,
-      "race_name": "3歳以上2勝クラス",
+      "race_name": "3歳以上1勝クラス",
       "old_axis": "5",
       "new_axis": "5",
       "axis_changed": false,
@@ -173,153 +173,68 @@
       "old_trio_hit": true,
       "new_trio_hit": true,
       "actual_top3": [
+        "3",
         "5",
-        "9",
-        "4"
+        "7"
       ]
     },
     {
-      "track": "京都",
+      "track": "中京",
       "race_no": 9,
-      "race_name": "りんどう賞",
-      "old_axis": "6",
-      "new_axis": "6",
+      "race_name": "栄特別",
+      "old_axis": "15",
+      "new_axis": "15",
       "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "7",
-        "6",
-        "4"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 10,
-      "race_name": "大山崎ステークス",
-      "old_axis": "14",
-      "new_axis": "14",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
       "old_trio_hit": false,
       "new_trio_hit": false,
       "actual_top3": [
         "8",
-        "14",
-        "6"
+        "2",
+        "5"
       ]
     },
     {
-      "track": "京都",
+      "track": "中京",
+      "race_no": 10,
+      "race_name": "志摩特別",
+      "old_axis": "4",
+      "new_axis": "4",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "3",
+        "1",
+        "9"
+      ]
+    },
+    {
+      "track": "中京",
       "race_no": 11,
-      "race_name": "オパールステークス",
-      "old_axis": "8",
-      "new_axis": "8",
+      "race_name": "第27回 チャンピオンズカップ",
+      "old_axis": "12",
+      "new_axis": "12",
       "axis_changed": false,
       "old_axis_top3": true,
       "new_axis_top3": true,
       "old_trio_hit": true,
       "new_trio_hit": true,
       "actual_top3": [
-        "6",
-        "18",
-        "8"
-      ]
-    },
-    {
-      "track": "京都",
-      "race_no": 12,
-      "race_name": "3歳以上2勝クラス",
-      "old_axis": "14",
-      "new_axis": "14",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "14",
-        "4",
-        "10"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 1,
-      "race_name": "2歳未勝利",
-      "old_axis": "13",
-      "new_axis": "13",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "5",
-        "13",
-        "1"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 2,
-      "race_name": "2歳未勝利",
-      "old_axis": "6",
-      "new_axis": "6",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "4",
-        "8",
-        "10"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 3,
-      "race_name": "メイクデビュー東京",
-      "old_axis": "12",
-      "new_axis": "12",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "2",
-        "7",
-        "1"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 4,
-      "race_name": "障害3歳以上オープン",
-      "old_axis": "11",
-      "new_axis": "11",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "3",
-        "7",
+        "11",
+        "12",
         "4"
       ]
     },
     {
-      "track": "東京",
-      "race_no": 5,
-      "race_name": "メイクデビュー東京",
-      "old_axis": "3",
-      "new_axis": "3",
+      "track": "中京",
+      "race_no": 12,
+      "race_name": "鳴海特別",
+      "old_axis": "12",
+      "new_axis": "12",
       "axis_changed": false,
       "old_axis_top3": true,
       "new_axis_top3": true,
@@ -327,82 +242,320 @@
       "new_trio_hit": false,
       "actual_top3": [
         "3",
-        "8",
-        "1"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 6,
-      "race_name": "3歳以上1勝クラス",
-      "old_axis": "1",
-      "new_axis": "1",
-      "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "7",
-        "1",
-        "15"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 7,
-      "race_name": "3歳以上1勝クラス",
-      "old_axis": "7",
-      "new_axis": "7",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "2",
-        "14",
-        "16"
-      ]
-    },
-    {
-      "track": "東京",
-      "race_no": 8,
-      "race_name": "3歳以上1勝クラス",
-      "old_axis": "3",
-      "new_axis": "3",
-      "axis_changed": false,
-      "old_axis_top3": false,
-      "new_axis_top3": false,
-      "old_trio_hit": false,
-      "new_trio_hit": false,
-      "actual_top3": [
-        "15",
         "12",
         "5"
       ]
     },
     {
-      "track": "東京",
-      "race_no": 9,
-      "race_name": "八ヶ岳特別",
-      "old_axis": "8",
-      "new_axis": "8",
+      "track": "中山",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "old_axis": "10",
+      "new_axis": "10",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "12",
+        "16",
+        "7"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "old_axis": "14",
+      "new_axis": "14",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "10",
+        "6",
+        "12"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "old_axis": "2",
+      "new_axis": "2",
       "axis_changed": false,
       "old_axis_top3": true,
       "new_axis_top3": true,
       "old_trio_hit": false,
       "new_trio_hit": false,
       "actual_top3": [
-        "9",
+        "12",
+        "6",
+        "2"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 4,
+      "race_name": "障害3歳以上未勝利",
+      "old_axis": "5",
+      "new_axis": "5",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": true,
+      "new_trio_hit": true,
+      "actual_top3": [
+        "2",
+        "5",
+        "3"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 5,
+      "race_name": "メイクデビュー中山",
+      "old_axis": "7",
+      "new_axis": "7",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "7",
+        "10",
+        "9"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 6,
+      "race_name": "メイクデビュー中山",
+      "old_axis": "6",
+      "new_axis": "6",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
         "8",
+        "4",
+        "10"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 7,
+      "race_name": "3歳以上2勝クラス",
+      "old_axis": "5",
+      "new_axis": "5",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": true,
+      "new_trio_hit": true,
+      "actual_top3": [
+        "5",
+        "3",
+        "6"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 8,
+      "race_name": "3歳以上2勝クラス",
+      "old_axis": "7",
+      "new_axis": "7",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "8",
+        "7",
         "4"
       ]
     },
     {
-      "track": "東京",
+      "track": "中山",
+      "race_no": 9,
+      "race_name": "南総ステークス",
+      "old_axis": "9",
+      "new_axis": "9",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "7",
+        "9",
+        "3"
+      ]
+    },
+    {
+      "track": "中山",
       "race_no": 10,
-      "race_name": "白秋ステークス",
+      "race_name": "市川ステークス",
+      "old_axis": "9",
+      "new_axis": "9",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "4",
+        "10",
+        "16"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 11,
+      "race_name": "ラピスラズリステークス",
+      "old_axis": "4",
+      "new_axis": "4",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "1",
+        "2",
+        "10"
+      ]
+    },
+    {
+      "track": "中山",
+      "race_no": 12,
+      "race_name": "3歳以上1勝クラス",
+      "old_axis": "3",
+      "new_axis": "3",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "1",
+        "11",
+        "9"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "old_axis": "6",
+      "new_axis": "6",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "3",
+        "2",
+        "7"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "old_axis": "10",
+      "new_axis": "10",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "10",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "old_axis": "14",
+      "new_axis": "14",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "10",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "old_axis": "6",
+      "new_axis": "6",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "6",
+        "10",
+        "5"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 5,
+      "race_name": "メイクデビュー阪神",
+      "old_axis": "5",
+      "new_axis": "5",
+      "axis_changed": false,
+      "old_axis_top3": true,
+      "new_axis_top3": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "11",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 6,
+      "race_name": "メイクデビュー阪神",
+      "old_axis": "9",
+      "new_axis": "9",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "10",
+        "3",
+        "1"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 7,
+      "race_name": "2歳1勝クラス",
       "old_axis": "5",
       "new_axis": "5",
       "axis_changed": false,
@@ -411,49 +564,100 @@
       "old_trio_hit": false,
       "new_trio_hit": false,
       "actual_top3": [
-        "12",
-        "3",
+        "4",
+        "2",
         "6"
       ]
     },
     {
-      "track": "東京",
-      "race_no": 11,
-      "race_name": "グリーンチャンネルカップ",
-      "old_axis": "1",
-      "new_axis": "1",
+      "track": "阪神",
+      "race_no": 8,
+      "race_name": "3歳以上2勝クラス",
+      "old_axis": "5",
+      "new_axis": "5",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "4",
+        "12",
+        "10"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 9,
+      "race_name": "豊中特別",
+      "old_axis": "2",
+      "new_axis": "2",
       "axis_changed": false,
       "old_axis_top3": true,
       "new_axis_top3": true,
-      "old_trio_hit": true,
-      "new_trio_hit": true,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
       "actual_top3": [
-        "5",
-        "4",
+        "6",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 10,
+      "race_name": "元町ステークス",
+      "old_axis": "4",
+      "new_axis": "4",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "6",
+        "10",
         "1"
       ]
     },
     {
-      "track": "東京",
-      "race_no": 12,
-      "race_name": "3歳以上2勝クラス",
-      "old_axis": "6",
-      "new_axis": "6",
+      "track": "阪神",
+      "race_no": 11,
+      "race_name": "りんくうステークス",
+      "old_axis": "4",
+      "new_axis": "4",
       "axis_changed": false,
-      "old_axis_top3": true,
-      "new_axis_top3": true,
-      "old_trio_hit": true,
-      "new_trio_hit": true,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
       "actual_top3": [
-        "8",
+        "9",
         "6",
         "12"
+      ]
+    },
+    {
+      "track": "阪神",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "old_axis": "17",
+      "new_axis": "17",
+      "axis_changed": false,
+      "old_axis_top3": false,
+      "new_axis_top3": false,
+      "old_trio_hit": false,
+      "new_trio_hit": false,
+      "actual_top3": [
+        "5",
+        "16",
+        "6"
       ]
     }
   ],
   "sources": {
-    "old_prediction": "docs/data/live_predictions_champion_2026-10-03.json",
-    "new_prediction": "docs/data/prediction-archive-2026-10-03.json",
+    "old_prediction": "docs/data/live_predictions_champion_2026-12-06.json",
+    "new_prediction": "docs/data/prediction-archive-2026-12-06.json",
     "results": "JRA_OFFICIAL_RESULTS_DB",
     "erp_and_public_same_prediction_source": true
   }

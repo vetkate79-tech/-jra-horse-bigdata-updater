@@ -1,28 +1,1719 @@
 {
   "mode": "POST_RESULT_PDCA_ONLY",
-  "source_prediction_hash_sha256": "019b868997235e50b4fd051fce1d6daf3b63e097559710549738b628debddc55",
+  "source_prediction_hash_sha256": "3b6d7c2a3c7c9e7298d743a1403a89f03ec7527bcd42711533c5c58c845c0cf9",
   "sealed_predictions_mutated": false,
-  "scored_race_count": 0,
-  "pending_race_count": 12,
+  "scored_race_count": 36,
+  "pending_race_count": 0,
   "failure_counts": {
-    "axis_outside_top3": 0,
-    "axis_survived_but_trio_missed": 0,
-    "axis_and_trio_hit": 0
+    "axis_outside_top3": 20,
+    "axis_survived_but_trio_missed": 9,
+    "axis_and_trio_hit": 4
   },
-  "by_decision": {},
+  "by_decision": {
+    "BUY": {
+      "races": 15,
+      "axis_1st": 1,
+      "axis_2nd_3rd": 6,
+      "axis_out": 8,
+      "axis_top3_rate_pct": 46.67
+    },
+    "CAUTION": {
+      "races": 13,
+      "axis_1st": 2,
+      "axis_2nd_3rd": 4,
+      "axis_out": 7,
+      "axis_top3_rate_pct": 46.15
+    },
+    "PASS": {
+      "races": 8,
+      "axis_1st": 2,
+      "axis_2nd_3rd": 1,
+      "axis_out": 5,
+      "axis_top3_rate_pct": 37.5
+    }
+  },
   "recommended_actions": [
-    "結果接続待ち。予想ロジックを結果なしで変更しない"
+    "優先課題: 買い目拡張より軸選定・軸耐久性の改善を優先",
+    "相手役割分散・3着侵入・相手内完結の取りこぼしを個別監査"
   ],
   "axis_learning_objective": "TOP3_SURVIVAL_FIRST",
   "failure_taxonomy": {
-    "AXIS_MISS": 0,
-    "AXIS_OK_OPPONENT_MISS": 0,
-    "FULL_SUCCESS": 0
+    "AXIS_MISS": 20,
+    "AXIS_OK_OPPONENT_MISS": 9,
+    "FULL_SUCCESS": 4
   },
-  "detailed_failure_counts": {},
+  "detailed_failure_counts": {
+    "AXIS_MISS": 20,
+    "OPPONENT_CANDIDATE_MISS": 12,
+    "FULL_SUCCESS": 4
+  },
   "missed_opponent_position_counts": {},
-  "detailed_failure_audits": [],
-  "axis_scenario_audits": [],
-  "axis_scenario_quality_counts": {},
+  "detailed_failure_audits": [
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 1,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '6', 'horse_name': 'テムスターオー', 'finish': 1}",
+        "{'horse_no': '5', 'horse_name': 'キフクマル', 'finish': 2}",
+        "{'horse_no': '3', 'horse_name': 'カフジカニステル', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 2,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '11', 'horse_name': 'ヒッグスボソン', 'finish': 1}",
+        "{'horse_no': '3', 'horse_name': 'グレイトソン', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'タイセイドゥマーニ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 3,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '10', 'horse_name': 'ブラックドレス', 'finish': 1}",
+        "{'horse_no': '1', 'horse_name': 'ギンケイ', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'グランコネクシオン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 4,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '2', 'horse_name': 'ベルジャンブ', 'finish': 1}",
+        "{'horse_no': '3', 'horse_name': 'メジェグレイス', 'finish': 2}",
+        "{'horse_no': '8', 'horse_name': 'スターオブザイヤー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 5,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '7', 'horse_name': 'ナムラファントム', 'finish': 1}",
+        "{'horse_no': '9', 'horse_name': 'ワイドジーガー', 'finish': 2}",
+        "{'horse_no': '6', 'horse_name': 'モンシャルム', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 6,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '7', 'horse_name': 'ナムラティアラ', 'finish': 1}",
+        "{'horse_no': '11', 'horse_name': 'メイショウナナユキ', 'finish': 2}",
+        "{'horse_no': '1', 'horse_name': 'ショウナンラウール', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 7,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '16', 'horse_name': 'ムーンライトダイヤ', 'finish': 1}",
+        "{'horse_no': '4', 'horse_name': 'シャオママル', 'finish': 2}",
+        "{'horse_no': '15', 'horse_name': 'ダーコ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 8,
+      "failure_type": "FULL_SUCCESS",
+      "axis_top3": true,
+      "trio_hit": true,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '3', 'horse_name': 'ホールオブミラーズ', 'finish': 1}",
+        "{'horse_no': '5', 'horse_name': 'ココロヅヨサ', 'finish': 2}",
+        "{'horse_no': '7', 'horse_name': 'サイン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 9,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '8', 'horse_name': 'エイシンイグニース', 'finish': 1}",
+        "{'horse_no': '2', 'horse_name': 'オプレントジュエル', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'マジックファイヤー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 10,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '3', 'horse_name': 'クールデイトナ', 'finish': 1}",
+        "{'horse_no': '1', 'horse_name': 'オーシャントライブ', 'finish': 2}",
+        "{'horse_no': '9', 'horse_name': 'イージーライダー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 11,
+      "failure_type": "FULL_SUCCESS",
+      "axis_top3": true,
+      "trio_hit": true,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '11', 'horse_name': 'ミッキーファイト', 'finish': 1}",
+        "{'horse_no': '12', 'horse_name': 'ウィルソンテソーロ', 'finish': 2}",
+        "{'horse_no': '4', 'horse_name': 'パイロマンサー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 12,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '3', 'horse_name': 'マーゴットサンズ', 'finish': 1}",
+        "{'horse_no': '12', 'horse_name': 'ルビドゥソレイユ', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'ワイズギャング', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 1,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '12', 'horse_name': 'ブルドッグドン', 'finish': 1}",
+        "{'horse_no': '16', 'horse_name': 'モリノヤマセミ', 'finish': 2}",
+        "{'horse_no': '7', 'horse_name': 'メテオテソーロ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 2,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '10', 'horse_name': 'ジーティーカグラ', 'finish': 1}",
+        "{'horse_no': '6', 'horse_name': 'インヴィディア', 'finish': 2}",
+        "{'horse_no': '12', 'horse_name': 'ポッドレーヴ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 3,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '12', 'horse_name': 'リボンロード', 'finish': 1}",
+        "{'horse_no': '6', 'horse_name': 'シダモフレイバー', 'finish': 2}",
+        "{'horse_no': '2', 'horse_name': 'ペントザリス', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 4,
+      "failure_type": "FULL_SUCCESS",
+      "axis_top3": true,
+      "trio_hit": true,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '2', 'horse_name': 'グランナヴィール', 'finish': 1}",
+        "{'horse_no': '5', 'horse_name': 'ガストン', 'finish': 2}",
+        "{'horse_no': '3', 'horse_name': 'シュバルツマサムネ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 5,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '7', 'horse_name': 'カリーナネビュラ', 'finish': 1}",
+        "{'horse_no': '10', 'horse_name': 'ソーンブッシュ', 'finish': 2}",
+        "{'horse_no': '9', 'horse_name': 'オーナイロマンシー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 6,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '8', 'horse_name': 'マザーバタフライ', 'finish': 1}",
+        "{'horse_no': '4', 'horse_name': 'ヴェルデノヴァ', 'finish': 2}",
+        "{'horse_no': '10', 'horse_name': 'イチザハッピー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 7,
+      "failure_type": "FULL_SUCCESS",
+      "axis_top3": true,
+      "trio_hit": true,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '5', 'horse_name': 'キングズトゥルー', 'finish': 1}",
+        "{'horse_no': '3', 'horse_name': 'ヴァイザーバルコ', 'finish': 2}",
+        "{'horse_no': '6', 'horse_name': 'ダノンハドソン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 8,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '8', 'horse_name': 'ケンキョ', 'finish': 1}",
+        "{'horse_no': '7', 'horse_name': 'ショウナンタハティ', 'finish': 2}",
+        "{'horse_no': '4', 'horse_name': 'ホウオウプレミア', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 9,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '7', 'horse_name': 'カーヌスティ', 'finish': 1}",
+        "{'horse_no': '9', 'horse_name': 'サトノワーグナー', 'finish': 2}",
+        "{'horse_no': '3', 'horse_name': 'クリエープキー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 10,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '4', 'horse_name': 'ハッスルダンク', 'finish': 1}",
+        "{'horse_no': '10', 'horse_name': 'リアライズグリント', 'finish': 2}",
+        "{'horse_no': '16', 'horse_name': 'チャーリー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 11,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '1', 'horse_name': 'ロードフォアエース', 'finish': 1}",
+        "{'horse_no': '2', 'horse_name': 'カンシン', 'finish': 2}",
+        "{'horse_no': '10', 'horse_name': 'ロジケープ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 12,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '1', 'horse_name': 'ルシャルムール', 'finish': 1}",
+        "{'horse_no': '11', 'horse_name': 'レボルシオン', 'finish': 2}",
+        "{'horse_no': '9', 'horse_name': 'ロードフロリゼル', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 1,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '3', 'horse_name': 'バケットリズム', 'finish': 1}",
+        "{'horse_no': '2', 'horse_name': 'ヒガンバナ', 'finish': 2}",
+        "{'horse_no': '7', 'horse_name': 'マンノアルテミス', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 2,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '10', 'horse_name': 'ライフイズアソング', 'finish': 1}",
+        "{'horse_no': '6', 'horse_name': 'ジョリープリュム', 'finish': 2}",
+        "{'horse_no': '7', 'horse_name': 'レグルスロウ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 3,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '10', 'horse_name': 'タントスペランツァ', 'finish': 1}",
+        "{'horse_no': '14', 'horse_name': 'アルジャンレオ', 'finish': 2}",
+        "{'horse_no': '15', 'horse_name': 'シュプレヒコール', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 4,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '6', 'horse_name': 'ロードラムセス', 'finish': 1}",
+        "{'horse_no': '10', 'horse_name': 'ホウオウビースト', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'テールルージュ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 5,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '11', 'horse_name': 'シャンスノワール', 'finish': 1}",
+        "{'horse_no': '2', 'horse_name': 'ベラジオフェリス', 'finish': 2}",
+        "{'horse_no': '5', 'horse_name': 'セレニティマリン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 6,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '10', 'horse_name': 'サンライズレガシー', 'finish': 1}",
+        "{'horse_no': '3', 'horse_name': 'ラッシャー', 'finish': 2}",
+        "{'horse_no': '1', 'horse_name': 'キタノライコウ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 7,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '4', 'horse_name': 'ノリヤンモーニン', 'finish': 1}",
+        "{'horse_no': '2', 'horse_name': 'スクワミッシュ', 'finish': 2}",
+        "{'horse_no': '6', 'horse_name': 'ジゼルアリーナ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 8,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '4', 'horse_name': 'シーミハットク', 'finish': 1}",
+        "{'horse_no': '12', 'horse_name': 'チュウワカーネギー', 'finish': 2}",
+        "{'horse_no': '10', 'horse_name': 'ロードアマルフィ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 9,
+      "failure_type": "OPPONENT_CANDIDATE_MISS",
+      "axis_top3": true,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '6', 'horse_name': 'グレーヌドジョワ', 'finish': 1}",
+        "{'horse_no': '1', 'horse_name': 'ユメハハテシナク', 'finish': 2}",
+        "{'horse_no': '2', 'horse_name': 'アンジュドジョワ', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 10,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '6', 'horse_name': 'アクセス', 'finish': 1}",
+        "{'horse_no': '10', 'horse_name': 'シャハザマーン', 'finish': 2}",
+        "{'horse_no': '1', 'horse_name': 'ダノンジャイアン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 11,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '9', 'horse_name': 'ジョーメッドヴィン', 'finish': 1}",
+        "{'horse_no': '6', 'horse_name': 'ファムエレガンテ', 'finish': 2}",
+        "{'horse_no': '12', 'horse_name': 'ポールセン', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 12,
+      "failure_type": "AXIS_MISS",
+      "axis_top3": false,
+      "trio_hit": false,
+      "candidate_complete": false,
+      "missed_actual_horses": [
+        "{'horse_no': '5', 'horse_name': 'トウカイエルデ', 'finish': 1}",
+        "{'horse_no': '16', 'horse_name': 'タナスーペルノーバ', 'finish': 2}",
+        "{'horse_no': '6', 'horse_name': 'ワインクーラー', 'finish': 3}"
+      ],
+      "missed_position_buckets": []
+    }
+  ],
+  "axis_scenario_audits": [
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 1,
+      "axis": {
+        "rank": 1,
+        "horse_no": "4",
+        "horse_name": "プリメラエストレラ",
+        "survival_score": 98.083,
+        "show_rate_prior": 0.45,
+        "recent_form": 1.0,
+        "condition_fit": 0.6,
+        "uncertainty": 0.0,
+        "starts_before": 5.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 55.938
+      },
+      "corner_positions": "1  1  1  1",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 5,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "average": 1.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "FAILURE_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 2,
+      "axis": {
+        "rank": 1,
+        "horse_no": "10",
+        "horse_name": "ランスオブキング",
+        "survival_score": 100.683,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5455,
+        "uncertainty": 0.0,
+        "starts_before": 8.0,
+        "running_style": "FRONT",
+        "ability_score": 55.664
+      },
+      "corner_positions": "3  3",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 10,
+        "expected_position": "FRONT",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            3,
+            3
+          ],
+          "average": 3.0
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 3,
+      "axis": {
+        "rank": 1,
+        "horse_no": "1",
+        "horse_name": "ギンケイ",
+        "survival_score": 96.583,
+        "show_rate_prior": 0.45,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.0,
+        "starts_before": 5.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 52.048
+      },
+      "corner_positions": "10  10  9  9",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            10,
+            10,
+            9,
+            9
+          ],
+          "average": 9.4
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 4,
+      "axis": {
+        "rank": 1,
+        "horse_no": "17",
+        "horse_name": "フォルトゥナロッサ",
+        "survival_score": 91.738,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "FRONT",
+        "ability_score": 58.287
+      },
+      "corner_positions": "15  14",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 8,
+        "expected_position": "FRONT",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            15,
+            14
+          ],
+          "average": 14.33
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "SCENARIO_AND_DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 6,
+      "axis": {
+        "rank": 1,
+        "horse_no": "4",
+        "horse_name": "オリビアサンライズ",
+        "survival_score": 104.464,
+        "show_rate_prior": 0.5357,
+        "recent_form": 1.0,
+        "condition_fit": 0.7143,
+        "uncertainty": 0.0,
+        "starts_before": 9.0,
+        "running_style": "STALK",
+        "ability_score": 59.587
+      },
+      "corner_positions": "3  3",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 4,
+        "expected_position": "STALK",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            3,
+            3
+          ],
+          "average": 3.0
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "SCENARIO_AND_DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 7,
+      "axis": {
+        "rank": 1,
+        "horse_no": "16",
+        "horse_name": "ムーンライトダイヤ",
+        "survival_score": 91.738,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "CLOSER",
+        "ability_score": 56.025
+      },
+      "corner_positions": "13  15  13",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 1,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            13,
+            15,
+            13
+          ],
+          "average": 13.5
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "REPRODUCIBLE_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 8,
+      "axis": {
+        "rank": 1,
+        "horse_no": "5",
+        "horse_name": "ココロヅヨサ",
+        "survival_score": 91.738,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "CLOSER",
+        "ability_score": 56.777
+      },
+      "corner_positions": "9  9  2  2",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            9,
+            9,
+            2,
+            2
+          ],
+          "average": 4.8
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "UNEXPECTED_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 9,
+      "axis": {
+        "rank": 1,
+        "horse_no": "8",
+        "horse_name": "エイシンイグニース",
+        "survival_score": 85.707,
+        "show_rate_prior": 0.3889,
+        "recent_form": 1.0,
+        "condition_fit": 0.4286,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 49.312
+      },
+      "corner_positions": "10  10  9  9",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 1,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            10,
+            10,
+            9,
+            9
+          ],
+          "average": 9.4
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 10,
+      "axis": {
+        "rank": 1,
+        "horse_no": "4",
+        "horse_name": "アンダーザライト",
+        "survival_score": 103.834,
+        "show_rate_prior": 0.5667,
+        "recent_form": 1.0,
+        "condition_fit": 0.6,
+        "uncertainty": 0.0,
+        "starts_before": 10.0,
+        "running_style": "CLOSER",
+        "ability_score": 62.671
+      },
+      "corner_positions": "9  9  8",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 5,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            9,
+            9,
+            8
+          ],
+          "average": 8.5
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 11,
+      "axis": {
+        "rank": 1,
+        "horse_no": "11",
+        "horse_name": "ミッキーファイト",
+        "survival_score": 110.53,
+        "show_rate_prior": 0.6818,
+        "recent_form": 1.0,
+        "condition_fit": 0.7778,
+        "uncertainty": 0.0,
+        "starts_before": 6.0,
+        "running_style": "FRONT",
+        "ability_score": 67.084
+      },
+      "corner_positions": "5  3  3  6",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 1,
+        "expected_position": "FRONT",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            5,
+            3,
+            3,
+            6
+          ],
+          "average": 4.6
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "UNEXPECTED_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中京",
+      "race_no": 12,
+      "axis": {
+        "rank": 1,
+        "horse_no": "12",
+        "horse_name": "ルビドゥソレイユ",
+        "survival_score": 97.77,
+        "show_rate_prior": 0.6111,
+        "recent_form": 1.0,
+        "condition_fit": 0.7143,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 63.363
+      },
+      "corner_positions": "5  5",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            5,
+            5
+          ],
+          "average": 5.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 1,
+      "axis": {
+        "rank": 1,
+        "horse_no": "10",
+        "horse_name": "ギムナシオン",
+        "survival_score": 68.832,
+        "show_rate_prior": 0.3571,
+        "recent_form": 1.0,
+        "condition_fit": 0.4,
+        "uncertainty": 0.6,
+        "starts_before": 2.0,
+        "running_style": "CLOSER",
+        "ability_score": 41.477
+      },
+      "corner_positions": "4  6",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 16,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            4,
+            6
+          ],
+          "average": 5.33
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "SCENARIO_AND_DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 2,
+      "axis": {
+        "rank": 1,
+        "horse_no": "14",
+        "horse_name": "スーパーユタカ",
+        "survival_score": 86.778,
+        "show_rate_prior": 0.3889,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "STALK",
+        "ability_score": 50.785
+      },
+      "corner_positions": "6  6  7  7",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 10,
+        "expected_position": "STALK",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            6,
+            6,
+            7,
+            7
+          ],
+          "average": 6.6
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 3,
+      "axis": {
+        "rank": 1,
+        "horse_no": "2",
+        "horse_name": "ペントザリス",
+        "survival_score": 76.833,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.6,
+        "uncertainty": 0.6,
+        "starts_before": 2.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 56.025
+      },
+      "corner_positions": "10  10  10  11",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 3,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            10,
+            10,
+            10,
+            11
+          ],
+          "average": 10.4
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 4,
+      "axis": {
+        "rank": 1,
+        "horse_no": "5",
+        "horse_name": "ガストン",
+        "survival_score": 91.738,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 55.071
+      },
+      "corner_positions": "1  1  1  1",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "average": 1.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 7,
+      "axis": {
+        "rank": 1,
+        "horse_no": "5",
+        "horse_name": "キングズトゥルー",
+        "survival_score": 94.688,
+        "show_rate_prior": 0.375,
+        "recent_form": 1.0,
+        "condition_fit": 0.4375,
+        "uncertainty": 0.0,
+        "starts_before": 15.0,
+        "running_style": "CLOSER",
+        "ability_score": 48.483
+      },
+      "corner_positions": "7  3  3  2",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 1,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            7,
+            3,
+            3,
+            2
+          ],
+          "average": 3.4
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "UNEXPECTED_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 8,
+      "axis": {
+        "rank": 1,
+        "horse_no": "7",
+        "horse_name": "ショウナンタハティ",
+        "survival_score": 87.688,
+        "show_rate_prior": 0.5625,
+        "recent_form": 1.0,
+        "condition_fit": 0.6667,
+        "uncertainty": 0.4,
+        "starts_before": 3.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 59.227
+      },
+      "corner_positions": "7  7",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            7,
+            7
+          ],
+          "average": 7.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 9,
+      "axis": {
+        "rank": 1,
+        "horse_no": "9",
+        "horse_name": "サトノワーグナー",
+        "survival_score": 97.056,
+        "show_rate_prior": 0.6111,
+        "recent_form": 1.0,
+        "condition_fit": 0.6667,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 64.89
+      },
+      "corner_positions": "5  5",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            5,
+            5
+          ],
+          "average": 5.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 10,
+      "axis": {
+        "rank": 1,
+        "horse_no": "9",
+        "horse_name": "エアトベーレ",
+        "survival_score": 97.77,
+        "show_rate_prior": 0.6111,
+        "recent_form": 1.0,
+        "condition_fit": 0.7143,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 62.056
+      },
+      "corner_positions": "5  5  6  9",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 9,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            5,
+            5,
+            6,
+            9
+          ],
+          "average": 6.8
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "FAILURE_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 11,
+      "axis": {
+        "rank": 1,
+        "horse_no": "4",
+        "horse_name": "レッドエヴァンス",
+        "survival_score": 97.77,
+        "show_rate_prior": 0.6111,
+        "recent_form": 1.0,
+        "condition_fit": 0.7143,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 66.561
+      },
+      "corner_positions": "6  5",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 4,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            6,
+            5
+          ],
+          "average": 5.33
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "FAILURE_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "中山",
+      "race_no": 12,
+      "axis": {
+        "rank": 1,
+        "horse_no": "3",
+        "horse_name": "モンスターラッシュ",
+        "survival_score": 97.77,
+        "show_rate_prior": 0.6111,
+        "recent_form": 1.0,
+        "condition_fit": 0.7143,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "ESCAPE",
+        "ability_score": 63.409
+      },
+      "corner_positions": "6  6  7  9",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 5,
+        "expected_position": "FRONT",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            6,
+            6,
+            7,
+            9
+          ],
+          "average": 7.4
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "SCENARIO_AND_DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 1,
+      "axis": {
+        "rank": 1,
+        "horse_no": "7",
+        "horse_name": "マンノアルテミス",
+        "survival_score": 64.751,
+        "show_rate_prior": 0.4167,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.8,
+        "starts_before": 1.0,
+        "running_style": "FRONT",
+        "ability_score": 42.978
+      },
+      "corner_positions": "2  2  2  2",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 3,
+        "expected_position": "FRONT",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "average": 2.0
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "REPRODUCIBLE_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 2,
+      "axis": {
+        "rank": 1,
+        "horse_no": "7",
+        "horse_name": "レグルスロウ",
+        "survival_score": 76.924,
+        "show_rate_prior": 0.4375,
+        "recent_form": 0.8889,
+        "condition_fit": 0.5,
+        "uncertainty": 0.4,
+        "starts_before": 3.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 47.171
+      },
+      "corner_positions": "5  4",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 3,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            5,
+            4
+          ],
+          "average": 4.33
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 3,
+      "axis": {
+        "rank": 1,
+        "horse_no": "14",
+        "horse_name": "アルジャンレオ",
+        "survival_score": 76.833,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.6,
+        "uncertainty": 0.6,
+        "starts_before": 2.0,
+        "running_style": "STALK",
+        "ability_score": 53.91
+      },
+      "corner_positions": "4  4",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "STALK",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            4,
+            4
+          ],
+          "average": 4.0
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "REPRODUCIBLE_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 4,
+      "axis": {
+        "rank": 1,
+        "horse_no": "10",
+        "horse_name": "ホウオウビースト",
+        "survival_score": 80.812,
+        "show_rate_prior": 0.4375,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.4,
+        "starts_before": 3.0,
+        "running_style": "STALK",
+        "ability_score": 51.215
+      },
+      "corner_positions": "2  2  2  2",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 2,
+        "expected_position": "STALK",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "average": 2.0
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "UNEXPECTED_SUCCESS",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 7,
+      "axis": {
+        "rank": 1,
+        "horse_no": "5",
+        "horse_name": "ロングテールテット",
+        "survival_score": 91.738,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 54.078
+      },
+      "corner_positions": "6  7",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 5,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            6,
+            7
+          ],
+          "average": 6.67
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "FAILURE_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 8,
+      "axis": {
+        "rank": 1,
+        "horse_no": "5",
+        "horse_name": "キープシャイニング",
+        "survival_score": 87.688,
+        "show_rate_prior": 0.5625,
+        "recent_form": 1.0,
+        "condition_fit": 0.6667,
+        "uncertainty": 0.4,
+        "starts_before": 3.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 56.841
+      },
+      "corner_positions": "9  7  6  5",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 7,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            9,
+            7,
+            6,
+            5
+          ],
+          "average": 6.4
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "FAILURE_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 9,
+      "axis": {
+        "rank": 1,
+        "horse_no": "2",
+        "horse_name": "アンジュドジョワ",
+        "survival_score": 86.778,
+        "show_rate_prior": 0.3889,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 50.782
+      },
+      "corner_positions": "4  4",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 3,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            4,
+            4
+          ],
+          "average": 4.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 10,
+      "axis": {
+        "rank": 1,
+        "horse_no": "6",
+        "horse_name": "アクセス",
+        "survival_score": 93.167,
+        "show_rate_prior": 0.5,
+        "recent_form": 1.0,
+        "condition_fit": 0.6667,
+        "uncertainty": 0.2,
+        "starts_before": 4.0,
+        "running_style": "UNKNOWN",
+        "ability_score": 59.808
+      },
+      "corner_positions": "1  1",
+      "audit": {
+        "axis_top3_survived": true,
+        "finish_position": 1,
+        "expected_position": "UNKNOWN",
+        "actual_position": {
+          "bucket": "FRONT",
+          "positions": [
+            1,
+            1
+          ],
+          "average": 1.0
+        },
+        "scenario_match": "UNSCORABLE",
+        "prediction_quality": "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 11,
+      "axis": {
+        "rank": 1,
+        "horse_no": "4",
+        "horse_name": "ドンレパルス",
+        "survival_score": 98.908,
+        "show_rate_prior": 0.4688,
+        "recent_form": 1.0,
+        "condition_fit": 0.5,
+        "uncertainty": 0.0,
+        "starts_before": 11.0,
+        "running_style": "CLOSER",
+        "ability_score": 53.95
+      },
+      "corner_positions": "9  8",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 7,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "CLOSER",
+          "positions": [
+            9,
+            8
+          ],
+          "average": 8.33
+        },
+        "scenario_match": "MATCH",
+        "prediction_quality": "DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "track": "阪神",
+      "race_no": 12,
+      "axis": {
+        "rank": 1,
+        "horse_no": "17",
+        "horse_name": "チムグクル",
+        "survival_score": 102.163,
+        "show_rate_prior": 0.5312,
+        "recent_form": 1.0,
+        "condition_fit": 0.5714,
+        "uncertainty": 0.0,
+        "starts_before": 11.0,
+        "running_style": "CLOSER",
+        "ability_score": 59.269
+      },
+      "corner_positions": "7  5",
+      "audit": {
+        "axis_top3_survived": false,
+        "finish_position": 7,
+        "expected_position": "CLOSER",
+        "actual_position": {
+          "bucket": "STALK",
+          "positions": [
+            7,
+            5
+          ],
+          "average": 5.67
+        },
+        "scenario_match": "MISMATCH",
+        "prediction_quality": "SCENARIO_AND_DURABILITY_FAILURE",
+        "learning_rule": "結果は軸3着内を最優先。展開一致成功と想定外成功を分離して学習する。"
+      }
+    }
+  ],
+  "axis_scenario_quality_counts": {
+    "FAILURE_SCENARIO_UNKNOWN": 5,
+    "DURABILITY_FAILURE": 4,
+    "SURVIVAL_SUCCESS_SCENARIO_UNKNOWN": 10,
+    "SCENARIO_AND_DURABILITY_FAILURE": 5,
+    "REPRODUCIBLE_SUCCESS": 3,
+    "UNEXPECTED_SUCCESS": 4
+  },
   "governance": "PDCA output is diagnostic only; it does not automatically rewrite the certified production model."
 }
