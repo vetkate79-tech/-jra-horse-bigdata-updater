@@ -1,0 +1,35 @@
+"""Fail closed if a regression process exits without fresh evidence."""
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+import sys
+
+def run_with_evidence(command, directory):
+    directory = Path(directory)
+    for attempt in range(2):
+        evidence = directory / ("attempt-%d.log" % attempt)
+        if evidence.exists():
+            raise FileExistsError(evidence)
+        result = subprocess.run(command + [str(evidence)], capture_output=True, timeout=30)
+        (directory / ("attempt-%d.exit" % attempt)).write_text(str(result.returncode))
+        if result.returncode == 0 and evidence.is_file() and evidence.stat().st_size:
+            return evidence
+    raise RuntimeError("no fresh evidence after bounded retry")
+
+class EvidenceRecoveryTests(unittest.TestCase):
+    def test_missing_evidence_then_recovery(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            command = [sys.executable, "-c", "import pathlib,sys; p=pathlib.Path(sys.argv[1]); p.write_text('synthetic evidence') if p.name == 'attempt-1.log' else None"]
+            self.assertEqual(run_with_evidence(command,tmp).name,"attempt-1.log")
+            self.assertFalse((Path(tmp)/"attempt-0.log").exists())
+    def test_missing_evidence_twice_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(RuntimeError):
+                run_with_evidence([sys.executable,"-c","pass"],tmp)
+            self.assertEqual(len(list(Path(tmp).glob("*.exit"))),2)
+    def test_stale_evidence_rejected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp)/"attempt-0.log").write_text("stale")
+            with self.assertRaises(FileExistsError):
+                run_with_evidence([sys.executable,"-c","pass"],tmp)
