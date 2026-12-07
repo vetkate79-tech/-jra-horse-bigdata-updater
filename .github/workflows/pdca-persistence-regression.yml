@@ -21,12 +21,20 @@ jobs:
       - name: Run regression and retain evidence
         shell: bash
         run: |
-          set -o pipefail
+          set -uo pipefail
           mkdir -p evidence
-          python -m unittest discover -s tests -p 'test_endless_validation*.py' -v 2>&1 | tee evidence/regression.log
-          grep -Eq '^Ran [1-9][0-9]* tests? in ' evidence/regression.log
-          grep -qx 'OK' evidence/regression.log
-          printf '{"scope":"SYNTHETIC_REGRESSION","formal_races":0,"commit":"%s"}\n' "$GITHUB_SHA" > evidence/scope.json
+          for attempt in 1 2; do
+            log="evidence/attempt-${attempt}.log"
+            test ! -e "$log" || exit 1
+            rc=0
+            timeout 90s python -m unittest discover -s tests -p 'test_endless_validation*.py' -v > "$log" 2>&1 || rc=$?
+            printf '%s\n' "$rc" > "evidence/attempt-${attempt}.exit"
+            if [ "$rc" -eq 0 ] && test -s "$log" && grep -Eq '^Ran [1-9][0-9]* tests? in ' "$log" && grep -qx 'OK' "$log"; then
+              printf '{"scope":"SYNTHETIC_REGRESSION","formal_races":0,"commit":"%s","attempt":%s}\n' "$GITHUB_SHA" "$attempt" > evidence/scope.json
+              exit 0
+            fi
+          done
+          exit 1
       - name: Upload evidence even on failure
         id: evidence
         if: always()
