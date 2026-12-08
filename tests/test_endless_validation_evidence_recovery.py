@@ -33,3 +33,21 @@ class EvidenceRecoveryTests(unittest.TestCase):
             (Path(tmp)/"attempt-0.log").write_text("stale")
             with self.assertRaises(FileExistsError):
                 run_with_evidence([sys.executable,"-c","pass"],tmp)
+
+    def test_runtime_no_progress_retries_without_reset(self):
+        from unittest.mock import patch
+        from src import run_endless_validation as runner
+        with tempfile.TemporaryDirectory() as tmp:
+            state_path = Path(tmp) / "state.json"
+            with patch.object(runner, "STATE", state_path):
+                def no_progress():
+                    state = runner.load_state()
+                    state.setdefault("diagnostic_exposure_ids", {})["synthetic-id"] = True
+                    runner.save(state)
+                with patch.object(runner, "_main_locked", side_effect=no_progress) as run:
+                    self.assertEqual(runner.cli(), 2)
+                    self.assertEqual(run.call_count, 2)
+                state = runner.load_state()
+                self.assertEqual(len(state["last_run_attempts"]), 2)
+                self.assertIn("synthetic-id", state["diagnostic_exposure_ids"])
+                self.assertEqual(state["last_run_outcome"], "NO_PROGRESS")
