@@ -220,9 +220,17 @@ def cli():
  with STATE.with_name(STATE.name+".lock").open("a") as lock:
   fcntl.flock(lock.fileno(),fcntl.LOCK_EX)
   before=len(load_state().get("evaluated_weeks",[]))
-  _main_locked()
-  state=load_state()
-  delta=len(state.get("evaluated_weeks",[]))-before
+  # Retry only a missing-progress outcome, never clear the durable exposure ledger.
+  # Each attempt reloads state; already exposed IDs remain ineligible.
+  attempts=[]
+  for attempt in range(1,3):
+   _main_locked()
+   state=load_state()
+   delta=len(state.get("evaluated_weeks",[]))-before
+   attempts.append({"attempt":attempt,"new_evaluated_weeks":delta,"status":state.get("status")})
+   state["last_run_attempts"]=attempts
+   save(state)
+   if delta>0:break
   state["last_run_new_evaluated_weeks"]=delta
   state["last_run_outcome"]="PROGRESS" if delta>0 else "NO_PROGRESS"
   save(state)
