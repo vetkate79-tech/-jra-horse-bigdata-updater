@@ -47,5 +47,25 @@ class DiagnosticRegression(unittest.TestCase):
             finally:
                 m.SOURCE, m.STATE = old_source, old_state
 
+    def test_cli_io_exception_preserves_exposure(self):
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(m, "STATE", Path(directory) / "state.json"):
+                def fail_after_reservation():
+                    m.save({"diagnostic_exposure_ids": {"reserved": True}, "evaluated_weeks": []})
+                    raise OSError("transient")
+                def recover():
+                    state = m.load_state()
+                    self.assertTrue(state["diagnostic_exposure_ids"]["reserved"])
+                    state["evaluated_weeks"].append({"week": "new"})
+                    m.save(state)
+                with patch.object(m, "_main_locked", side_effect=[None]) as runner:
+                    runner.side_effect = lambda: fail_after_reservation() if runner.call_count == 1 else recover()
+                    self.assertEqual(m.cli(), 0)
+                    self.assertEqual(runner.call_count, 2)
+                state = m.load_state()
+                self.assertEqual(state["last_run_attempts"][0]["error"], "OSError")
+                self.assertEqual(state["last_run_outcome"], "PROGRESS")
+
 if __name__ == "__main__":
     unittest.main()
