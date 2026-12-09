@@ -224,16 +224,21 @@ def cli():
   # Each attempt reloads state; already exposed IDs remain ineligible.
   attempts=[]
   for attempt in range(1,3):
-   _main_locked()
+   error=None
+   try:
+    _main_locked()
+   except OSError as exc:
+    # Recover transient I/O failures only; corrupt state and programming errors fail closed.
+    error=type(exc).__name__
    state=load_state()
    delta=len(state.get("evaluated_weeks",[]))-before
-   attempts.append({"attempt":attempt,"new_evaluated_weeks":delta,"status":state.get("status")})
+   attempts.append({"attempt":attempt,"new_evaluated_weeks":delta,"status":state.get("status"),"error":error})
    state["last_run_attempts"]=attempts
    save(state)
-   if delta>0:break
+   if delta>0 and error is None:break
   state["last_run_new_evaluated_weeks"]=delta
-  state["last_run_outcome"]="PROGRESS" if delta>0 else "NO_PROGRESS"
+  state["last_run_outcome"]="PROGRESS" if delta>0 and error is None else "NO_PROGRESS"
   save(state)
-  return 0 if delta>0 else 2
+  return 0 if delta>0 and error is None else 2
 
 if __name__=="__main__":raise SystemExit(cli())
