@@ -51,3 +51,24 @@ class EvidenceRecoveryTests(unittest.TestCase):
                 self.assertEqual(len(state["last_run_attempts"]), 2)
                 self.assertIn("synthetic-id", state["diagnostic_exposure_ids"])
                 self.assertEqual(state["last_run_outcome"], "NO_PROGRESS")
+
+    def test_partial_commit_then_empty_retry_is_not_success(self):
+        from unittest.mock import patch
+        from src import run_endless_validation as runner
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(runner, "STATE", Path(tmp) / "state.json"):
+                def partial():
+                    state = runner.load_state()
+                    state.setdefault("evaluated_weeks", []).append({"week": "synthetic"})
+                    state.setdefault("diagnostic_exposure_ids", {})["synthetic-id"] = True
+                    runner.save(state)
+                    raise OSError("synthetic partial failure")
+                with patch.object(runner, "_main_locked", side_effect=[None, None]) as run:
+                    run.side_effect = lambda: partial() if run.call_count == 1 else None
+                    self.assertEqual(runner.cli(), 2)
+                    self.assertEqual(run.call_count, 2)
+                state = runner.load_state()
+                self.assertEqual([a["new_evaluated_weeks"] for a in state["last_run_attempts"]], [1, 0])
+                self.assertEqual([a["cumulative_new_evaluated_weeks"] for a in state["last_run_attempts"]], [1, 1])
+                self.assertEqual(state["last_run_outcome"], "NO_PROGRESS")
+                self.assertIn("synthetic-id", state["diagnostic_exposure_ids"])
