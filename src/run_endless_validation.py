@@ -224,6 +224,7 @@ def cli():
   # Each attempt reloads state; already exposed IDs remain ineligible.
   attempts=[]
   for attempt in range(1,3):
+   attempt_before=len(load_state().get("evaluated_weeks",[]))
    error=None
    try:
     _main_locked()
@@ -232,12 +233,13 @@ def cli():
     error=type(exc).__name__
    state=load_state()
    delta=len(state.get("evaluated_weeks",[]))-before
-   attempts.append({"attempt":attempt,"new_evaluated_weeks":delta,"status":state.get("status"),"error":error})
+   attempt_delta=len(state.get("evaluated_weeks",[]))-attempt_before
+   attempts.append({"attempt":attempt,"new_evaluated_weeks":attempt_delta,"cumulative_new_evaluated_weeks":delta,"status":state.get("status"),"error":error})
    state["last_run_attempts"]=attempts
    save(state)
-   if delta>0 and error is None:break
+   if attempt_delta>0 and error is None:break
   state["last_run_new_evaluated_weeks"]=delta
-  state["last_run_outcome"]="PROGRESS" if delta>0 and error is None else "NO_PROGRESS"
+  state["last_run_outcome"]="PROGRESS" if attempt_delta>0 and error is None else "NO_PROGRESS"
   save(state)
   return 0 if delta>0 and error is None else 2
 
