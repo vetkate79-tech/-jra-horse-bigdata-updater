@@ -58,6 +58,23 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_nar_any_race.py' -v
       - name: Run isolated NAR regression tests
         run: python -m unittest discover -s tests -p 'test_nar_isolated.py' -v
+  official_capture_push_probe:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Capture historical official card (raw integrity only)
+        run: python src/nar_capture_audit_runner.py '佐賀11R' --date 2026-11-21 --output /tmp/nar-push-probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-push-raw-probe
+          path: /tmp/nar-push-probe
+          if-no-files-found: warn
+          retention-days: 14
   official_capture_acceptance:
     if: github.event_name == 'workflow_dispatch' && inputs.race_request != ''
     runs-on: ubuntu-latest
