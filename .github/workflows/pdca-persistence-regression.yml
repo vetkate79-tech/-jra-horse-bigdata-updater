@@ -43,6 +43,8 @@ jobs:
               timeout 90s python -m unittest discover -s tests -p 'test_endless_validation*.py' -v > "$log" 2>&1 || rc=$?
             fi
             printf '%s\n' "$rc" > "evidence/attempt-${attempt}.exit"
+            printf 'Attempt %s exit=%s\n' "$attempt" "$rc"
+            cat "$log"
             if [ "$rc" -eq 0 ] && test -s "$log" && grep -Eq '^Ran [1-9][0-9]* tests? in ' "$log" && grep -qx 'OK' "$log"; then
               printf '{"scope":"SYNTHETIC_REGRESSION","formal_races":0,"commit":"%s","attempt":%s}\n' "$GITHUB_SHA" "$attempt" > evidence/scope.json
               accepted=$attempt
