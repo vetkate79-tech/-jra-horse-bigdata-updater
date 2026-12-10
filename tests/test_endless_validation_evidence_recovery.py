@@ -72,3 +72,24 @@ class EvidenceRecoveryTests(unittest.TestCase):
                 self.assertEqual([a["cumulative_new_evaluated_weeks"] for a in state["last_run_attempts"]], [1, 1])
                 self.assertEqual(state["last_run_outcome"], "NO_PROGRESS")
                 self.assertIn("synthetic-id", state["diagnostic_exposure_ids"])
+
+    def test_partial_failure_then_fresh_progress_succeeds(self):
+        from unittest.mock import patch
+        from src import run_endless_validation as runner
+        with tempfile.TemporaryDirectory() as tmp:
+            with patch.object(runner, "STATE", Path(tmp) / "state.json"):
+                def attempt():
+                    state = runner.load_state()
+                    weeks = state.setdefault("evaluated_weeks", [])
+                    rid = "synthetic-%d" % len(weeks)
+                    weeks.append({"week": rid})
+                    state.setdefault("diagnostic_exposure_ids", {})[rid] = True
+                    runner.save(state)
+                    if len(weeks) == 1:
+                        raise OSError("synthetic partial failure")
+                with patch.object(runner, "_main_locked", side_effect=attempt):
+                    self.assertEqual(runner.cli(), 0)
+                state = runner.load_state()
+                self.assertEqual([a["new_evaluated_weeks"] for a in state["last_run_attempts"]], [1, 1])
+                self.assertEqual(state["last_run_outcome"], "PROGRESS")
+                self.assertEqual(len(state["diagnostic_exposure_ids"]), 2)
