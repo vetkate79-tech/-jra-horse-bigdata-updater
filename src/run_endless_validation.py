@@ -241,6 +241,6 @@ def cli():
   state["last_run_new_evaluated_weeks"]=delta
   state["last_run_outcome"]="PROGRESS" if attempt_delta>0 and error is None else "NO_PROGRESS"
   save(state)
-  return 0 if delta>0 and error is None else 2
+  return 0 if attempt_delta>0 and error is None else 2
 
 if __name__=="__main__":raise SystemExit(cli())
