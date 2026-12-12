@@ -1,0 +1,31 @@
+name: Export owner handover
+on:
+  push:
+    branches: ['pdca/endless-continuation-20261127']
+    paths: ['.github/workflows/export-handover.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Export tracked repository and history
+        run: |
+          mkdir -p /tmp/handover
+          git bundle create /tmp/handover/repository.bundle --all
+          git bundle verify /tmp/handover/repository.bundle
+          git archive --format=tar.gz -o /tmp/handover/main.tar.gz origin/main
+          git archive --format=tar.gz -o /tmp/handover/pdca.tar.gz HEAD
+          git show-ref > /tmp/handover/refs.txt
+          cd /tmp/handover
+          sha256sum repository.bundle main.tar.gz pdca.tar.gz refs.txt > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: owner-handover-full-repository
+          path: /tmp/handover/
+          retention-days: 30

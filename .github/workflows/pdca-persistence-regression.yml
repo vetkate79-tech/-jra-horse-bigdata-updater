@@ -1,0 +1,73 @@
+name: PDCA persistence regression
+on:
+  push:
+    branches: ['pdca/endless-continuation-20261127']
+  pull_request:
+    paths:
+      - 'src/run_endless_validation.py'
+      - 'tests/test_endless_validation*.py'
+      - '.github/workflows/pdca-persistence-regression.yml'
+permissions:
+  contents: read
+jobs:
+  regression:
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [normal, missing-first, missing-both, nonzero-first]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run regression and retain evidence
+        shell: bash
+        env:
+          SCENARIO: ${{ matrix.scenario }}
+        run: |
+          set -uo pipefail
+          mkdir -p evidence
+          accepted=0
+          for attempt in 1 2; do
+            log="evidence/attempt-${attempt}.log"
+            test ! -e "$log" || exit 1
+            rc=0
+            if [[ "$SCENARIO" == missing-both || ( "$SCENARIO" == missing-first && "$attempt" == 1 ) ]]; then
+              : > "$log"
+            elif [[ "$SCENARIO" == nonzero-first && "$attempt" == 1 ]]; then
+              printf 'forced failure\n' > "$log"
+              rc=17
+            else
+              timeout 90s python -m unittest discover -s tests -p 'test_endless_validation*.py' -v > "$log" 2>&1 || rc=$?
+            fi
+            printf '%s\n' "$rc" > "evidence/attempt-${attempt}.exit"
+            printf 'Attempt %s exit=%s\n' "$attempt" "$rc"
+            cat "$log"
+            if [ "$rc" -eq 0 ] && test -s "$log" && grep -Eq '^Ran [1-9][0-9]* tests? in ' "$log" && grep -qx 'OK' "$log"; then
+              printf '{"scope":"SYNTHETIC_REGRESSION","formal_races":0,"commit":"%s","attempt":%s}\n' "$GITHUB_SHA" "$attempt" > evidence/scope.json
+              accepted=$attempt
+              grep -E '^Ran [1-9][0-9]* tests? in ' "$log" | tee evidence/test-count.txt
+              break
+            fi
+          done
+          case "$SCENARIO" in
+            normal) test "$accepted" -eq 1 ;;
+            missing-first|nonzero-first) test "$accepted" -eq 2 ;;
+            missing-both) test "$accepted" -eq 0 && test ! -e evidence/scope.json && test -f evidence/attempt-2.exit ;;
+            *) exit 1 ;;
+          esac
+      - name: Upload evidence even on failure
+        id: evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdca-regression-${{ matrix.scenario }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: evidence/
+          if-no-files-found: error
+      - name: Require artifact ID
+        if: always()
+        env:
+          ARTIFACT_ID: ${{ steps.evidence.outputs.artifact-id }}
+        run: test -n "$ARTIFACT_ID"
