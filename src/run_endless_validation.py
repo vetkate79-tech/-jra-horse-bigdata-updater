@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Leakage-safe walk-forward model selection. Continues after every milestone; historical CSV evaluation is diagnostic only."""
-import csv, json, math, os, tempfile
+import csv, json, math, os, tempfile, subprocess
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
@@ -223,12 +223,16 @@ def cli():
   # Retry only a missing-progress outcome, never clear the durable exposure ledger.
   # Each attempt reloads state; already exposed IDs remain ineligible.
   attempts=[]
+  # Optional trusted operator-configured supplier; never reset exposure state.
+  supplier=os.environ.get('PDCA_FRESH_INPUT_EXECUTABLE')
   for attempt in range(1,3):
    attempt_before=len(load_state().get("evaluated_weeks",[]))
    error=None
    try:
+    if attempt>1 and supplier:
+     subprocess.run([supplier,str(SOURCE),str(STATE)],check=True,timeout=120)
     _main_locked()
-   except OSError as exc:
+   except (OSError,subprocess.SubprocessError) as exc:
     # Recover transient I/O failures only; corrupt state and programming errors fail closed.
     error=type(exc).__name__
    state=load_state()
