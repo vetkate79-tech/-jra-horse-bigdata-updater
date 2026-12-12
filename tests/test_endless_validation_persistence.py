@@ -190,5 +190,27 @@ class PersistenceTests(unittest.TestCase):
         self.assertEqual(sum(w["bets"] for w in state["evaluated_weeks"]), 200)
         self.assertEqual(self.run_rows(rows)["race_usage"], state["race_usage"])
 
+
+    def test_cli_supplier_recovers_with_fresh_ids(self):
+        import os
+        from unittest.mock import patch
+        old = [self.row(w, i) for w in range(1, 6) for i in range(5)]
+        self.run_rows(old)
+        fresh = [self.row(w, i) for w in range(6, 11) for i in range(5)]
+        def supply(command, **kwargs):
+            self.assertEqual(command, ["fixture-supplier", str(m.SOURCE), str(m.STATE)])
+            with m.SOURCE.open("w", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=list(old[0]))
+                writer.writeheader()
+                writer.writerows(old + fresh)
+        with patch.dict(os.environ, {"PDCA_FRESH_INPUT_EXECUTABLE": "fixture-supplier"}):
+            with patch.object(m.subprocess, "run", side_effect=supply) as invoked:
+                self.assertEqual(m.cli(), 0)
+                self.assertEqual(invoked.call_count, 1)
+        state = m.load_state()
+        self.assertEqual(len(state["race_usage"]), 50)
+        self.assertEqual(len(state["evaluated_weeks"]), 2)
+        self.assertEqual([a["new_evaluated_weeks"] for a in state["last_run_attempts"]], [0, 1])
+
 if __name__ == "__main__":
     unittest.main()
