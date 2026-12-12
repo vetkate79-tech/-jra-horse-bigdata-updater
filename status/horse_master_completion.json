@@ -1,20 +1,21 @@
 {
   "summary": {
     "horse_count": 7976,
-    "complete_horse_count": 5890,
-    "incomplete_horse_count": 2086,
+    "complete_horse_count": 5885,
+    "incomplete_horse_count": 2091,
     "missing_field_counts": {
       "new_sire": 2079,
       "new_damsire": 2079,
-      "race_history": 7
+      "race_history": 7,
+      "open_evidence": 5
     },
     "category_counts": {
       "GRADED": 218,
-      "OPEN": 614,
+      "OPEN": 619,
       "3WIN": 428,
-      "2WIN": 873,
+      "2WIN": 878,
       "1WIN": 1943,
-      "MAIDEN": 2650,
+      "MAIDEN": 2640,
       "NEW": 1250,
       "UNKNOWN": 0
     },
@@ -4961,6 +4962,13 @@
       ]
     },
     {
+      "horse_id": "pw01dud102022105823/82",
+      "horse_name": "サムシャイン",
+      "missing": [
+        "open_evidence"
+      ]
+    },
+    {
       "horse_id": "pw01dud102024106950/91",
       "horse_name": "サムフィールド",
       "missing": [
@@ -5494,6 +5502,13 @@
       "missing": [
         "new_sire",
         "new_damsire"
+      ]
+    },
+    {
+      "horse_id": "pw01dud102022104745/68",
+      "horse_name": "シャルクハフト",
+      "missing": [
+        "open_evidence"
       ]
     },
     {
@@ -7664,6 +7679,13 @@
       ]
     },
     {
+      "horse_id": "pw01dud102018100830/6B",
+      "horse_name": "ダイシンピスケス",
+      "missing": [
+        "open_evidence"
+      ]
+    },
+    {
       "horse_id": "pw01dud102023109106/AC",
       "horse_name": "ダイチノナポリ",
       "missing": [
@@ -7941,6 +7963,13 @@
       "missing": [
         "new_sire",
         "new_damsire"
+      ]
+    },
+    {
+      "horse_id": "pw01dud102022102280/96",
+      "horse_name": "チュウワクリスエス",
+      "missing": [
+        "open_evidence"
       ]
     },
     {
@@ -15803,6 +15832,13 @@
       "missing": [
         "new_sire",
         "new_damsire"
+      ]
+    },
+    {
+      "horse_id": "pw01dud102022105225/42",
+      "horse_name": "レディーフランシス",
+      "missing": [
+        "open_evidence"
       ]
     },
     {
