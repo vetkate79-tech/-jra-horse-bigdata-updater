@@ -173,10 +173,14 @@ def main():
             racecards_ready+=1
             all_rows.extend(rows);payouts.extend(pays);contexts.append(ctx)
             if strict_err:errors.append({'race':c,'strict_errors':strict_err})
-        except Exception as e:errors.append({'race':c,'fatal':repr(e)})
+        except Exception as e:errors.append({'race':c,'fatal':repr(e),'error_type':type(e).__name__})
     fatal=[e for e in errors if 'fatal' in e]
     if fatal:
-        STATUS.parent.mkdir(exist_ok=True);STATUS.write_text(json.dumps({'status':'FAILED','fatal_errors':fatal,'discovered':len(races),'complete_dates':complete_dates},ensure_ascii=False,indent=2),encoding='utf-8');raise SystemExit('fatal extraction errors')
+        STATUS.parent.mkdir(exist_ok=True);STATUS.write_text(json.dumps({'status':'FAILED','fatal_errors':fatal,'discovered':len(races),'complete_dates':complete_dates},ensure_ascii=False,indent=2),encoding='utf-8')
+        for error in fatal:
+            race = RACE_META.search(error['race'])
+            print(json.dumps({'date': race.group('date') if race else None, 'race': error['race'], 'error_type': error.get('error_type', 'unknown')}, ensure_ascii=False), flush=True)
+        raise SystemExit('fatal extraction errors')
     changed=bool(all_rows)
     totals={}
     if changed:
