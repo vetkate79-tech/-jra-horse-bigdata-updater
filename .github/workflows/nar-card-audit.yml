@@ -67,7 +67,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Capture historical official card (raw integrity only)
-        run: python src/nar_capture_audit_runner.py '佐賀11R' --date 2026-11-21 --output /tmp/nar-push-probe
+        run: python src/nar_capture_audit_runner.py '佐賀1R' --date 2026-09-21 --output /tmp/nar-push-probe
       - uses: actions/upload-artifact@v4
         if: always()
         with:
