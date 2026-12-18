@@ -25,5 +25,30 @@ class RaceRequestTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             resolve("大井11R", "2026-02-30")
 
+
+class OfficialBodyIdentityTests(unittest.TestCase):
+    def setUp(self):
+        from nar_capture_audit_runner import verify_body_identity
+        self.verify = verify_body_identity
+        self.target = resolve("佐賀4R", "2026-12-12")
+        self.heading = "2026年12月12日（土）　佐　賀　第４競走　16:25発走"
+
+    def test_matching_heading(self):
+        raw = ("<h4>" + self.heading + "</h4>").encode()
+        self.assertEqual(self.verify(raw, self.target)["race_no"], 4)
+
+    def test_wrong_identity(self):
+        for heading in (self.heading.replace("第４", "第５"),
+                        self.heading.replace("佐　賀", "高　知"),
+                        self.heading.replace("12日", "13日")):
+            with self.subTest(heading=heading), self.assertRaises(ValueError):
+                self.verify(("<h4>" + heading + "</h4>").encode(), self.target)
+
+    def test_non_heading_and_conflict(self):
+        for html in ("<p>" + self.heading + "</p>",
+                     "<h4>" + self.heading + "</h4><h4>" + self.heading.replace("第４", "第５") + "</h4>"):
+            with self.assertRaises(ValueError):
+                self.verify(html.encode(), self.target)
+
 if __name__ == "__main__":
     unittest.main()
