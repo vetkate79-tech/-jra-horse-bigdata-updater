@@ -1,28 +1,27 @@
 {
   "summary": {
     "horse_count": 8245,
-    "complete_horse_count": 5932,
-    "incomplete_horse_count": 2313,
+    "complete_horse_count": 5972,
+    "incomplete_horse_count": 2273,
     "missing_field_counts": {
-      "new_sire": 2278,
-      "new_damsire": 2278,
-      "open_evidence": 30,
+      "new_sire": 2268,
+      "new_damsire": 2268,
       "race_history": 5
     },
     "category_counts": {
       "GRADED": 219,
       "OPEN": 659,
       "3WIN": 436,
-      "2WIN": 873,
-      "1WIN": 1976,
+      "2WIN": 872,
+      "1WIN": 1977,
       "MAIDEN": 2755,
       "NEW": 1327,
       "UNKNOWN": 0
     },
-    "base_open_count": 748,
+    "base_open_count": 778,
     "base_graded_count": 219,
     "base_unbeaten_count": 0,
-    "active_elite_count": 848,
+    "active_elite_count": 878,
     "structural_issues": [],
     "status": "IN_PROGRESS",
     "definition": "complete within discovered JRA horse master; categories and elite evidence must also pass structural integrity checks; future debut/meeting runners append automatically"
@@ -221,13 +220,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102020102625/21",
-      "horse_name": "アクートゥス",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024105444/69",
       "horse_name": "アゴルディーノ",
       "missing": [
@@ -302,14 +294,6 @@
     {
       "horse_id": "pw01dud102024106612/A4",
       "horse_name": "アストラルライト",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102023101591/49",
-      "horse_name": "アストリル",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -1076,14 +1060,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024105890/B1",
-      "horse_name": "アヴィアトーレ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024102518/69",
       "horse_name": "アヴナント",
       "missing": [
@@ -1524,13 +1500,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102017101423/53",
-      "horse_name": "ウイングレイテスト",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103075/6A",
       "horse_name": "ウイントリスタン",
       "missing": [
@@ -1592,13 +1561,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019100214/7D",
-      "horse_name": "ウインモナーク",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -2537,13 +2499,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102019104756/54",
-      "horse_name": "オニャンコポン",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024102234/2A",
       "horse_name": "オネスティ",
       "missing": [
@@ -3057,14 +3012,6 @@
     {
       "horse_id": "pw01dud102024101440/E1",
       "horse_name": "カレンチェイル",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024105815/70",
-      "horse_name": "カレンハウ",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -4527,13 +4474,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102022101203/80",
-      "horse_name": "ゲレル",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103985/33",
       "horse_name": "ゲンバウマ",
       "missing": [
@@ -4675,13 +4615,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019100741/49",
-      "horse_name": "コスモゴレアドール",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -4874,13 +4807,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019101889/41",
-      "horse_name": "コンバスチョン",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -5284,13 +5210,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102023104470/52",
-      "horse_name": "サキドリトッケン",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024104753/AA",
       "horse_name": "サクシードシチー",
       "missing": [
@@ -5555,13 +5474,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102021104669/97",
-      "horse_name": "サマーアゲイン",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103556/B2",
       "horse_name": "サマーキューピッド",
       "missing": [
@@ -5698,13 +5610,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102019103100/3D",
-      "horse_name": "サルサロッサ",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024105895/F0",
       "horse_name": "サルフォード",
       "missing": [
@@ -5718,13 +5623,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102023107020/0B",
-      "horse_name": "サンアントワーヌ",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -6272,13 +6170,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102020103061/5E",
-      "horse_name": "シュタールヴィント",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024101710/44",
       "horse_name": "シュッセガシラ",
       "missing": [
@@ -6329,14 +6220,6 @@
     {
       "horse_id": "pw01dud102024105919/6D",
       "horse_name": "ショウサンキング",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024106248/C2",
-      "horse_name": "ショウナンカノア",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -6516,20 +6399,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102021105574/26",
-      "horse_name": "シンハナーダ",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102021105599/85",
-      "horse_name": "シンバーシア",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -6826,13 +6695,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102022110112/CB",
-      "horse_name": "ジャスパーディビネ",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -8331,13 +8193,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102023106900/B5",
-      "horse_name": "タイセイボーグ",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024106359/76",
       "horse_name": "タイセイリメンバー",
       "missing": [
@@ -8423,13 +8278,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019100549/7F",
-      "horse_name": "タガノバルコス",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -8641,14 +8489,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024103288/35",
-      "horse_name": "ダイシンドラゴン",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024102462/D6",
       "horse_name": "ダイチマイスター",
       "missing": [
@@ -8667,14 +8507,6 @@
     {
       "horse_id": "pw01dud102024100577/78",
       "horse_name": "ダイメイイラン",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024102354/7B",
-      "horse_name": "ダイメイビッグボス",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -9115,14 +8947,6 @@
     {
       "horse_id": "pw01dud102024106460/AC",
       "horse_name": "ティグリディア",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024103816/05",
-      "horse_name": "ティフォシ",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -9646,13 +9470,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019110102/24",
-      "horse_name": "デュガ",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -10424,13 +10241,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102023106227/A3",
-      "horse_name": "ナムラコスモス",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024100987/4C",
       "horse_name": "ナムラジョン",
       "missing": [
@@ -10500,13 +10310,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102021103092/8D",
-      "horse_name": "ナムラローズマリー",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -11317,13 +11120,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102021105477/4E",
-      "horse_name": "ハーバーライト",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024106320/3B",
       "horse_name": "ハーモニープルーフ",
       "missing": [
@@ -11961,13 +11757,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102021103578/14",
-      "horse_name": "ビーンスターク",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -12739,13 +12528,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102021105581/DD",
-      "horse_name": "フレミングフープ",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024107372/60",
       "horse_name": "フレンチネイル",
       "missing": [
@@ -12831,13 +12613,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019105197/D0",
-      "horse_name": "ブラックシールド",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -13009,14 +12784,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024107032/8D",
-      "horse_name": "ブルージェイ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103464/AB",
       "horse_name": "ブルースプリング",
       "missing": [
@@ -13126,13 +12893,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102020101419/8C",
-      "horse_name": "ブーケファロス",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -13400,13 +13160,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102022102514/85",
-      "horse_name": "ベイビーキッス",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024101703/8D",
       "horse_name": "ベイビープレミア",
       "missing": [
@@ -13585,14 +13338,6 @@
     {
       "horse_id": "pw01dud102024102020/EC",
       "horse_name": "ベルメグスタ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024102682/58",
-      "horse_name": "ベルメサージュ",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -14151,13 +13896,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102021106766/4D",
-      "horse_name": "マイネルオーシャン",
-      "missing": [
-        "open_evidence"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024103578/B8",
       "horse_name": "マイネルカエルラ",
       "missing": [
@@ -14179,13 +13917,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102020105781/B3",
-      "horse_name": "マイネルケレリウス",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -15250,13 +14981,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102019103714/3F",
-      "horse_name": "メイショウソラフネ",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -16441,13 +16165,6 @@
       "missing": [
         "new_sire",
         "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102021105011/78",
-      "horse_name": "ラーンザロープス",
-      "missing": [
-        "open_evidence"
       ]
     },
     {
@@ -17805,14 +17522,6 @@
     {
       "horse_id": "pw01dud102024100693/FD",
       "horse_name": "ロンドンエコー",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024100445/31",
-      "horse_name": "ロンドンガーズ",
       "missing": [
         "new_sire",
         "new_damsire"
