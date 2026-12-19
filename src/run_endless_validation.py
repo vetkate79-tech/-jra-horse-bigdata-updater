@@ -30,6 +30,21 @@ def validate_entry(rows, expected_count):
   numbers.append(n)
  return sorted(numbers)==list(range(1,expected_count+1))
 
+def validate_prerace_input(payload, now):
+ # Strict normalized JSON boundary; not proof of source authenticity.
+ if not isinstance(payload,dict) or set(payload)!={"race_id","captured_at","post_at","expected_count","entries"}:
+  return False
+ try:
+  captured=datetime.fromisoformat(payload["captured_at"])
+  post=datetime.fromisoformat(payload["post_at"])
+  if not captured <= now < post:return False
+ except (TypeError,ValueError):return False
+ if not isinstance(payload["race_id"],str) or not payload["race_id"].strip():return False
+ if not validate_entry(payload["entries"],payload["expected_count"]):return False
+ for row in payload["entries"]:
+  if set(row)!={"horse_number","frame_number","cancelled"} or type(row["cancelled"]) is not bool:return False
+ return any(not row["cancelled"] for row in payload["entries"])
+
 def settlement_valid(r):
  # payout_yen is total returned cash, including explicitly declared refunds.
  # Legacy rows without refund_yen retain the original conservative check.
