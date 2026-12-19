@@ -1,0 +1,20 @@
+{
+  "scope": "DIAGNOSTIC_ONLY",
+  "verified_commit": "fe4a41f74aaf19a4f8e37e2b2615c4a05fdee254",
+  "run_id": 48974199430,
+  "conclusion": "success",
+  "artifact_ids": [
+    16617160192,
+    16616672314,
+    16616244929,
+    16616148721
+  ],
+  "artifact_contents_verified": false,
+  "new_test_commit": "4c840b45a8d39808a45ab0d0c417aa7782359985",
+  "new_test_status": "CI_NOT_YET_VISIBLE",
+  "real_races_processed": 0,
+  "formal_races": 0,
+  "blocker": "Real supplier and independent pre-race seal not verified",
+  "next": "Verify new four-cohort test run; configure trusted real supplier and verify manifest",
+  "production_promotion": false
+}

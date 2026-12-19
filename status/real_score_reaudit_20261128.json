@@ -1,0 +1,52 @@
+{
+  "scope": "ARCHIVED_SCORE_REAUDIT_NOT_NEW_PREDICTION",
+  "source": "docs/data/live_prediction_scores.json",
+  "source_blob": "e6a72b5657e308c42f10c71fb7cf8eaf0b5efef0",
+  "prediction_hash": "2d4ed56ebcc0cb9103b11162d33ea3cf589a879e057d2bbf4d118f0e77a29e0c",
+  "groups": {
+    "ALL": {
+      "races": 24,
+      "axis": 10,
+      "bought": 20,
+      "hits": 1,
+      "axisMissBought": 13
+    },
+    "京都": {
+      "races": 12,
+      "axis": 4,
+      "bought": 10,
+      "hits": 0,
+      "axisMissBought": 7
+    },
+    "CAUTION": {
+      "races": 10,
+      "axis": 3,
+      "bought": 10,
+      "hits": 1,
+      "axisMissBought": 7
+    },
+    "PASS": {
+      "races": 4,
+      "axis": 3,
+      "bought": 0,
+      "hits": 0,
+      "axisMissBought": 0
+    },
+    "BUY": {
+      "races": 10,
+      "axis": 4,
+      "bought": 10,
+      "hits": 0,
+      "axisMissBought": 6
+    },
+    "東京": {
+      "races": 12,
+      "axis": 6,
+      "bought": 10,
+      "hits": 1,
+      "axisMissBought": 6
+    }
+  },
+  "pending": 36,
+  "roi": null
+}
