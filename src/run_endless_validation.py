@@ -18,6 +18,18 @@ def num(x):
   return v if math.isfinite(v) and v>=0 else None
  except (TypeError,ValueError):return None
 
+def validate_entry(rows, expected_count):
+ # Structural gate only: cancellation rows must retain their original numbers.
+ if type(expected_count) is not int or not 1 <= expected_count <= 18 or not isinstance(rows,list) or len(rows)!=expected_count:
+  return False
+ numbers=[]
+ for row in rows:
+  if not isinstance(row,dict):return False
+  n,frame=row.get("horse_number"),row.get("frame_number")
+  if type(n) is not int or type(frame) is not int or not 1<=frame<=8:return False
+  numbers.append(n)
+ return sorted(numbers)==list(range(1,expected_count+1))
+
 def settlement_valid(r):
  # payout_yen is total returned cash, including explicitly declared refunds.
  # Legacy rows without refund_yen retain the original conservative check.
