@@ -1,148 +1,142 @@
 {
   "status": "UPDATED",
-  "checked_at": "2026-12-14T08:06:26.244295+09:00",
+  "checked_at": "2026-12-19T22:34:26.801880+09:00",
   "target_dates": [
-    "20261211",
-    "20261212",
-    "20261213",
-    "20261214"
+    "20261216",
+    "20261217",
+    "20261218",
+    "20261219"
   ],
   "discovered_races": 36,
   "discovered_races_by_date": {
-    "20261213": 36
+    "20261219": 36
   },
   "complete_dates": [
-    "20261213"
+    "20261219"
   ],
   "incomplete": {},
   "racecards_ready": 36,
-  "new_runner_rows": 492,
+  "new_runner_rows": 531,
   "strict_warnings": [
     {
-      "race": "pw01sde1006202605040120261213/02",
+      "race": "pw01sde0106202605050120261219/04",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605040320261213/6C",
+      "race": "pw01sde0106202605050220261219/B9",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605040620261213/8B",
+      "race": "pw01sde0106202605050420261219/23",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605040720261213/40",
+      "race": "pw01sde0106202605050720261219/42",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605040820261213/F5",
+      "race": "pw01sde0106202605050820261219/F7",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605041020261213/9F",
+      "race": "pw01sde0106202605051020261219/A1",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1006202605041120261213/54",
+      "race": "pw01sde0106202605051220261219/0B",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040120261213/1B",
+      "race": "pw01sde0107202604050120261219/1D",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040220261213/D0",
+      "race": "pw01sde0107202604050220261219/D2",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040320261213/85",
+      "race": "pw01sde0107202604050320261219/87",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040520261213/EF",
+      "race": "pw01sde0107202604050520261219/F1",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040620261213/A4",
+      "race": "pw01sde0107202604050720261219/5B",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604040720261213/59",
+      "race": "pw01sde0107202604051020261219/BA",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1007202604041020261213/B8",
+      "race": "pw01sde0107202604051120261219/6F",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1009202605040120261213/E0",
+      "race": "pw01sde0109202605050120261219/E2",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1009202605040220261213/95",
+      "race": "pw01sde0109202605050320261219/4C",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1009202605040320261213/4A",
+      "race": "pw01sde0109202605050620261219/6B",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1009202605040620261213/69",
+      "race": "pw01sde0109202605050820261219/D5",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde1009202605040820261213/D3",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde1009202605041020261213/7D",
+      "race": "pw01sde0109202605050920261219/8A",
       "strict_errors": [
         "track_condition"
       ]
     }
   ],
   "totals": {
-    "result_rows": 8899,
-    "payout_rows": 7872,
-    "context_rows": 660
+    "result_rows": 9430,
+    "payout_rows": 8303,
+    "context_rows": 696
   },
   "discovery_pages": 36
 }

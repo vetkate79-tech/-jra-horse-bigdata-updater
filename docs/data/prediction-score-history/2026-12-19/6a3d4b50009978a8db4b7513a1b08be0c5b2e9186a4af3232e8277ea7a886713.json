@@ -1,0 +1,1393 @@
+{
+  "summary": {
+    "source_prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+    "sealed_predictions_immutable": true,
+    "scored_race_count": 36,
+    "pending_race_count": 36,
+    "axis_1st": 12,
+    "axis_2nd_3rd": 10,
+    "axis_outside_top3": 14,
+    "axis_top3_rate_pct": 61.11,
+    "decision_counts": {
+      "PASS": 9,
+      "BUY": 17,
+      "CAUTION": 10
+    },
+    "trio_bought_races": 27,
+    "trio_hits": 6,
+    "trio_hit_rate_pct": 22.22,
+    "result_fields_used_only_after_seal": true
+  },
+  "pending": [
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 1,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 2,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 3,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 4,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 5,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 6,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 7,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 8,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 9,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 10,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 11,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中京",
+      "race_no": 12,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 1,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 2,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 3,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 4,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 5,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 6,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 7,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 8,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 9,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 10,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 11,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "中山",
+      "race_no": 12,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 1,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 2,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 3,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 4,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 5,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 6,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 7,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 8,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 9,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 10,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 11,
+      "reason": "RESULT_PENDING"
+    },
+    {
+      "date": "2026-12-20",
+      "track": "阪神",
+      "race_no": 12,
+      "reason": "RESULT_PENDING"
+    }
+  ],
+  "races": [
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "14",
+      "axis_horse_name": "バトルディーバ",
+      "axis_finish": 13,
+      "axis_popularity_result_only": 3,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "13",
+          "horse_name": "ナムラクロエ",
+          "finish": 1
+        },
+        {
+          "horse_no": "12",
+          "horse_name": "ナムラアラバイ",
+          "finish": 2
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "ユイノキャッツアイ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 2,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "12",
+      "axis_horse_name": "メイショウセンドウ",
+      "axis_finish": 9,
+      "axis_popularity_result_only": 6,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "2",
+          "horse_name": "ゴンタ",
+          "finish": 1
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "ケイアイアマゾン",
+          "finish": 2
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "アチーヴァー",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 3,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "10",
+      "axis_horse_name": "ジーティーエスピ",
+      "axis_finish": 5,
+      "axis_popularity_result_only": 4,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "12",
+          "horse_name": "エイユーサクラ",
+          "finish": 1
+        },
+        {
+          "horse_no": "13",
+          "horse_name": "マイネルブリオン",
+          "finish": 2
+        },
+        {
+          "horse_no": "15",
+          "horse_name": "アイアンナックル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 4,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "10",
+      "axis_horse_name": "イグナイトフィール",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "10",
+          "horse_name": "イグナイトフィール",
+          "finish": 1
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "バードギール",
+          "finish": 2
+        },
+        {
+          "horse_no": "14",
+          "horse_name": "ナムラキャロル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 5,
+      "race_name": "メイクデビュー中京",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "7",
+      "axis_horse_name": "ミクニブレイブ",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "7",
+          "horse_name": "ミクニブレイブ",
+          "finish": 1
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "カウペンス",
+          "finish": 2
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "シビックミニスター",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 6,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "6",
+      "axis_horse_name": "スロノス",
+      "axis_finish": 8,
+      "axis_popularity_result_only": 4,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "3",
+          "horse_name": "ナイトインチュニス",
+          "finish": 1
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "ポルターガイスト",
+          "finish": 2
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "アルフレッド",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 7,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "8",
+      "axis_horse_name": "ウンナターシャ",
+      "axis_finish": 12,
+      "axis_popularity_result_only": 10,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "6",
+          "horse_name": "カルダモン",
+          "finish": 1
+        },
+        {
+          "horse_no": "12",
+          "horse_name": "グラシアムヘール",
+          "finish": 2
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "エコロストーム",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 8,
+      "race_name": "2026ヤングジョッキーズシリーズファイナルラウンド中京1戦",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "1",
+      "axis_horse_name": "ウインヘリオドール",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 9,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "1",
+          "horse_name": "ウインヘリオドール",
+          "finish": 1
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "レッドレグルス",
+          "finish": 2
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "シュプリームレルム",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 9,
+      "race_name": "スポーツ報知杯クリスマスローズステークス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "7",
+      "axis_horse_name": "ダイシンドラゴン",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 3,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "11",
+          "horse_name": "ジャスパートレノ",
+          "finish": 1
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "ダイシンドラゴン",
+          "finish": 2
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "タイフーンナイン",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 10,
+      "race_name": "2026ヤングジョッキーズシリーズファイナルラウンド中京2戦",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "5",
+      "axis_horse_name": "ピコテンダー",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "5",
+          "horse_name": "ピコテンダー",
+          "finish": 1
+        },
+        {
+          "horse_no": "16",
+          "horse_name": "ダイシンリンク",
+          "finish": 2
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "サンコンクエスト",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 11,
+      "race_name": "尾頭橋ステークス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "1",
+      "axis_horse_name": "アラレタバシル",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "2",
+          "horse_name": "ミスタージーティー",
+          "finish": 1
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "アラレタバシル",
+          "finish": 2
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "タマモキャリコ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中京",
+      "race_no": 12,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "18",
+      "axis_horse_name": "モンシーク",
+      "axis_finish": 4,
+      "axis_popularity_result_only": 4,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "14",
+          "horse_name": "フロンティエール",
+          "finish": 1
+        },
+        {
+          "horse_no": "11",
+          "horse_name": "ベルサ",
+          "finish": 2
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "ホーリーステップ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "14",
+      "axis_horse_name": "ダノンマローネ",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "14",
+          "horse_name": "ダノンマローネ",
+          "finish": 1
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "サンクレセント",
+          "finish": 2
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "カレラ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "1",
+      "axis_horse_name": "セイウンラミエル",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "1",
+          "horse_name": "セイウンラミエル",
+          "finish": 1
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "ベルグラース",
+          "finish": 2
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "チークキス",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "2",
+      "axis_horse_name": "サトノエスパーダ",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "2",
+          "horse_name": "サトノエスパーダ",
+          "finish": 1
+        },
+        {
+          "horse_no": "8",
+          "horse_name": "ホウオウビリーヴ",
+          "finish": 2
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "コスモフィデリタス",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 4,
+      "race_name": "メイクデビュー中山",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "7",
+      "axis_horse_name": "ダンディゾン",
+      "axis_finish": 5,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "4",
+          "horse_name": "ブラックバレル",
+          "finish": 1
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "ミラコローサ",
+          "finish": 2
+        },
+        {
+          "horse_no": "14",
+          "horse_name": "クリュソス",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 5,
+      "race_name": "メイクデビュー中山",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "13",
+      "axis_horse_name": "セントベルナール",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "13",
+          "horse_name": "セントベルナール",
+          "finish": 1
+        },
+        {
+          "horse_no": "10",
+          "horse_name": "カントアンジェリコ",
+          "finish": 2
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "スリーブレイヴ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 6,
+      "race_name": "メイクデビュー中山",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "4",
+      "axis_horse_name": "スプロケット",
+      "axis_finish": 7,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "12",
+          "horse_name": "シスタリーララ",
+          "finish": 1
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "セラフィムボニータ",
+          "finish": 2
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "キタノウインクル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 7,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "5",
+      "axis_horse_name": "レッドマウロア",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "5",
+          "horse_name": "レッドマウロア",
+          "finish": 1
+        },
+        {
+          "horse_no": "8",
+          "horse_name": "インヴィディア",
+          "finish": 2
+        },
+        {
+          "horse_no": "15",
+          "horse_name": "エコロガレル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 8,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "7",
+      "axis_horse_name": "ステラノヴァ",
+      "axis_finish": 8,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "13",
+          "horse_name": "マーガレットクレア",
+          "finish": 1
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "シスター",
+          "finish": 2
+        },
+        {
+          "horse_no": "16",
+          "horse_name": "チケットトゥヘブン",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 9,
+      "race_name": "ひいらぎ賞",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "7",
+      "axis_horse_name": "サトノフルーク",
+      "axis_finish": 3,
+      "axis_popularity_result_only": 3,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "5",
+          "horse_name": "レッドシーカー",
+          "finish": 1
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "アヴィアトーレ",
+          "finish": 2
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "サトノフルーク",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 10,
+      "race_name": "香取特別",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "9",
+      "axis_horse_name": "ホークライト",
+      "axis_finish": 3,
+      "axis_popularity_result_only": 3,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "7",
+          "horse_name": "タケルムサシ",
+          "finish": 1
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "シャローファースト",
+          "finish": 2
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "ホークライト",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 11,
+      "race_name": "第12回 ターコイズステークス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "12",
+      "axis_horse_name": "ジョイフルニュース",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "12",
+          "horse_name": "ジョイフルニュース",
+          "finish": 1
+        },
+        {
+          "horse_no": "15",
+          "horse_name": "ワタシマツワ",
+          "finish": 2
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "エリカエクスプレス",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "中山",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "3",
+      "axis_horse_name": "エコロシード",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "3",
+          "horse_name": "エコロシード",
+          "finish": 1
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "タイセイディアマン",
+          "finish": 2
+        },
+        {
+          "horse_no": "10",
+          "horse_name": "エンプレスフレーム",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 1,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "4",
+      "axis_horse_name": "ムーンパッセ",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "12",
+          "horse_name": "テーオーダーウィン",
+          "finish": 1
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "ムーンパッセ",
+          "finish": 2
+        },
+        {
+          "horse_no": "14",
+          "horse_name": "ヴィルダースヴィル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 2,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "9",
+      "axis_horse_name": "ヴィシュヌ",
+      "axis_finish": 14,
+      "axis_popularity_result_only": 4,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "15",
+          "horse_name": "スターオブザイヤー",
+          "finish": 1
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "マッセート",
+          "finish": 2
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "ジョワイエトワール",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 3,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "1",
+      "axis_horse_name": "メイワモットキラリ",
+      "axis_finish": 3,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "14",
+          "horse_name": "タイセイアレグロ",
+          "finish": 1
+        },
+        {
+          "horse_no": "5",
+          "horse_name": "テクノロージア",
+          "finish": 2
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "メイワモットキラリ",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 4,
+      "race_name": "障害3歳以上オープン",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "3",
+      "axis_horse_name": "アルマーザアミール",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "4",
+          "horse_name": "ロードオールライト",
+          "finish": 1
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "アルマーザアミール",
+          "finish": 2
+        },
+        {
+          "horse_no": "12",
+          "horse_name": "ブラックシールド",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 5,
+      "race_name": "メイクデビュー阪神",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "1",
+      "axis_horse_name": "ラグーナロサ",
+      "axis_finish": 10,
+      "axis_popularity_result_only": 8,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "9",
+          "horse_name": "ミッキーペンダント",
+          "finish": 1
+        },
+        {
+          "horse_no": "14",
+          "horse_name": "エバーフラッシュ",
+          "finish": 2
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "ベルオナチュレル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 6,
+      "race_name": "メイクデビュー阪神",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "CAUTION",
+      "axis_horse_no": "4",
+      "axis_horse_name": "ディナンドリー",
+      "axis_finish": 8,
+      "axis_popularity_result_only": 6,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "9",
+          "horse_name": "スマートピークス",
+          "finish": 1
+        },
+        {
+          "horse_no": "1",
+          "horse_name": "サンパレイユ",
+          "finish": 2
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "リサーガム",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 7,
+      "race_name": "2歳未勝利",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "PASS",
+      "axis_horse_no": "11",
+      "axis_horse_name": "エイカイコールマン",
+      "axis_finish": 6,
+      "axis_popularity_result_only": 3,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "15",
+          "horse_name": "ニューイントリーグ",
+          "finish": 1
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "ゼヴィウス",
+          "finish": 2
+        },
+        {
+          "horse_no": "14",
+          "horse_name": "ラッキースパークル",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 8,
+      "race_name": "3歳以上1勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "4",
+      "axis_horse_name": "アメリカンバー",
+      "axis_finish": 3,
+      "axis_popularity_result_only": 4,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "5",
+          "horse_name": "ココロヅヨサ",
+          "finish": 1
+        },
+        {
+          "horse_no": "9",
+          "horse_name": "クラックショット",
+          "finish": 2
+        },
+        {
+          "horse_no": "4",
+          "horse_name": "アメリカンバー",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 9,
+      "race_name": "ポインセチアステークス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "12",
+      "axis_horse_name": "ユイノリュウギ",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 6,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "8",
+          "horse_name": "エピドゥブレ",
+          "finish": 1
+        },
+        {
+          "horse_no": "12",
+          "horse_name": "ユイノリュウギ",
+          "finish": 2
+        },
+        {
+          "horse_no": "7",
+          "horse_name": "エコロヴァルド",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 10,
+      "race_name": "境港特別",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "3",
+      "axis_horse_name": "メディテラニアン",
+      "axis_finish": 2,
+      "axis_popularity_result_only": 2,
+      "axis_grade": "PLACE",
+      "axis_label": "△ 馬券内",
+      "actual_top3": [
+        {
+          "horse_no": "1",
+          "horse_name": "ニュークレド",
+          "finish": 1
+        },
+        {
+          "horse_no": "3",
+          "horse_name": "メディテラニアン",
+          "finish": 2
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "シホノペルフェット",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 11,
+      "race_name": "タンザナイトステークス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "5",
+      "axis_horse_name": "ジャスパーディビネ",
+      "axis_finish": 1,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "HIT",
+      "axis_label": "◎ 予想的中",
+      "actual_top3": [
+        {
+          "horse_no": "5",
+          "horse_name": "ジャスパーディビネ",
+          "finish": 1
+        },
+        {
+          "horse_no": "16",
+          "horse_name": "アクートゥス",
+          "finish": 2
+        },
+        {
+          "horse_no": "8",
+          "horse_name": "ベイビーキッス",
+          "finish": 3
+        }
+      ],
+      "trio_hit": true
+    },
+    {
+      "date": "2026-12-19",
+      "track": "阪神",
+      "race_no": 12,
+      "race_name": "3歳以上2勝クラス",
+      "prediction_hash_sha256": "6a3d4b50009978a8db4b7513a1b08be0c5b2e9186a4af3232e8277ea7a886713",
+      "decision": "BUY",
+      "axis_horse_no": "13",
+      "axis_horse_name": "マウンテンバローズ",
+      "axis_finish": 4,
+      "axis_popularity_result_only": 1,
+      "axis_grade": "MISS",
+      "axis_label": "× 不的中",
+      "actual_top3": [
+        {
+          "horse_no": "3",
+          "horse_name": "メランコリニスタ",
+          "finish": 1
+        },
+        {
+          "horse_no": "2",
+          "horse_name": "マナボニート",
+          "finish": 2
+        },
+        {
+          "horse_no": "6",
+          "horse_name": "グッドピース",
+          "finish": 3
+        }
+      ],
+      "trio_hit": false
+    }
+  ]
+}
