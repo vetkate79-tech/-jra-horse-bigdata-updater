@@ -1,19 +1,19 @@
 {
   "summary": {
     "horse_count": 8243,
-    "complete_horse_count": 5991,
-    "incomplete_horse_count": 2252,
+    "complete_horse_count": 5995,
+    "incomplete_horse_count": 2248,
     "missing_field_counts": {
-      "new_sire": 2247,
-      "new_damsire": 2247,
+      "new_sire": 2243,
+      "new_damsire": 2243,
       "race_history": 5
     },
     "category_counts": {
       "GRADED": 221,
       "OPEN": 664,
       "3WIN": 436,
-      "2WIN": 904,
-      "1WIN": 1997,
+      "2WIN": 903,
+      "1WIN": 1998,
       "MAIDEN": 2715,
       "NEW": 1306,
       "UNKNOWN": 0
@@ -21,7 +21,7 @@
     "base_open_count": 784,
     "base_graded_count": 221,
     "base_unbeaten_count": 0,
-    "active_elite_count": 4,
+    "active_elite_count": 885,
     "structural_issues": [],
     "status": "IN_PROGRESS",
     "definition": "complete within discovered JRA horse master; categories and elite evidence must also pass structural integrity checks; future debut/meeting runners append automatically"
@@ -2980,14 +2980,6 @@
     {
       "horse_id": "pw01dud102024101440/E1",
       "horse_name": "カレンチェイル",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024105815/70",
-      "horse_name": "カレンハウ",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -8873,14 +8865,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud102024103816/05",
-      "horse_name": "ティフォシ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024100917/DC",
       "horse_name": "ティルト",
       "missing": [
@@ -12674,14 +12658,6 @@
     {
       "horse_id": "pw01dud102024102355/EE",
       "horse_name": "ブルーサンタ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024107032/8D",
-      "horse_name": "ブルージェイ",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -17346,14 +17322,6 @@
     {
       "horse_id": "pw01dud102024100693/FD",
       "horse_name": "ロンドンエコー",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud102024100445/31",
-      "horse_name": "ロンドンガーズ",
       "missing": [
         "new_sire",
         "new_damsire"
