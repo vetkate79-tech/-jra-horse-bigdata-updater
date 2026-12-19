@@ -3,8 +3,8 @@
   "market_layer_only": true,
   "pure_prediction_mutated": false,
   "odds_type": "WIN",
-  "snapshot_slot": "HOURLY",
-  "captured_at": "2026-12-19T08:06:42.710503+09:00",
+  "snapshot_slot": "T30_5MIN",
+  "captured_at": "2026-12-19T11:00:30.671809+09:00",
   "race_count": 36,
   "runner_odds_count": 531,
   "races": [
@@ -17,115 +17,115 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0107202604050120261219%2F61",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024106095/57",
-          "horse_no": "2",
-          "horse_name": "タイセイパーシスト",
-          "win_odds": 3.4,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102024100828/2E",
           "horse_no": "12",
           "horse_name": "ナムラアラバイ",
-          "win_odds": 3.9,
+          "win_odds": 2.3,
+          "market_rank": 1
+        },
+        {
+          "horse_id": "pw01dud102024106095/57",
+          "horse_no": "2",
+          "horse_name": "タイセイパーシスト",
+          "win_odds": 4.0,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024104949/AE",
           "horse_no": "14",
           "horse_name": "バトルディーバ",
-          "win_odds": 5.0,
+          "win_odds": 5.1,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024103015/0A",
           "horse_no": "4",
           "horse_name": "ユイノキャッツアイ",
-          "win_odds": 6.5,
+          "win_odds": 10.3,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024105698/E7",
           "horse_no": "15",
           "horse_name": "フレイムオブキング",
-          "win_odds": 14.1,
+          "win_odds": 18.0,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024103558/98",
           "horse_no": "3",
           "horse_name": "ブリガディア",
-          "win_odds": 15.7,
+          "win_odds": 21.6,
           "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102024101856/67",
+          "horse_no": "5",
+          "horse_name": "ヴィクトールジェイ",
+          "win_odds": 27.4,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024100608/AC",
           "horse_no": "13",
           "horse_name": "ナムラクロエ",
-          "win_odds": 24.8,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024100877/0B",
-          "horse_no": "1",
-          "horse_name": "サザンヴィターレ",
-          "win_odds": 25.7,
+          "win_odds": 27.4,
           "market_rank": 8
         },
         {
-          "horse_id": "pw01dud102024100134/1B",
-          "horse_no": "7",
-          "horse_name": "ルクスマグナ",
-          "win_odds": 36.0,
+          "horse_id": "pw01dud102024104042/D0",
+          "horse_no": "6",
+          "horse_name": "ムーチョブロンコ",
+          "win_odds": 29.1,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024106361/EE",
           "horse_no": "11",
           "horse_name": "ダノンアズール",
-          "win_odds": 37.5,
+          "win_odds": 38.3,
           "market_rank": 10
         },
         {
-          "horse_id": "pw01dud102024104042/D0",
-          "horse_no": "6",
-          "horse_name": "ムーチョブロンコ",
-          "win_odds": 42.6,
+          "horse_id": "pw01dud102024100877/0B",
+          "horse_no": "1",
+          "horse_name": "サザンヴィターレ",
+          "win_odds": 48.4,
           "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102024101856/67",
-          "horse_no": "5",
-          "horse_name": "ヴィクトールジェイ",
-          "win_odds": 56.8,
-          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024101375/1F",
           "horse_no": "16",
           "horse_name": "スイートモンブラン",
-          "win_odds": 67.3,
+          "win_odds": 71.7,
+          "market_rank": 12
+        },
+        {
+          "horse_id": "pw01dud102024100134/1B",
+          "horse_no": "7",
+          "horse_name": "ルクスマグナ",
+          "win_odds": 79.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024104351/00",
           "horse_no": "10",
           "horse_name": "エーオープリマ",
-          "win_odds": 83.2,
+          "win_odds": 206.3,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024100133/A8",
           "horse_no": "9",
           "horse_name": "セイトゥゴールド",
-          "win_odds": 99.8,
+          "win_odds": 244.7,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024102573/8A",
           "horse_no": "8",
           "horse_name": "コロラート",
-          "win_odds": 178.4,
+          "win_odds": 451.5,
           "market_rank": 16
         }
       ]
@@ -142,112 +142,112 @@
           "horse_id": "pw01dud102023105762/AA",
           "horse_no": "9",
           "horse_name": "ケイアイアマゾン",
-          "win_odds": 3.2,
+          "win_odds": 2.5,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023110029/5B",
           "horse_no": "14",
           "horse_name": "ジューンセクレタ",
-          "win_odds": 5.6,
+          "win_odds": 4.4,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102023110079/AB",
           "horse_no": "10",
           "horse_name": "アメリカンスタイル",
-          "win_odds": 6.5,
+          "win_odds": 5.6,
           "market_rank": 3
-        },
-        {
-          "horse_id": "pw01dud102023101756/AA",
-          "horse_no": "12",
-          "horse_name": "メイショウセンドウ",
-          "win_odds": 8.5,
-          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102023103245/10",
           "horse_no": "2",
           "horse_name": "ゴンタ",
-          "win_odds": 9.1,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102023101484/61",
-          "horse_no": "6",
-          "horse_name": "リバーソニック",
-          "win_odds": 11.8,
-          "market_rank": 6
+          "win_odds": 8.6,
+          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102023103750/D6",
           "horse_no": "4",
           "horse_name": "アチーヴァー",
-          "win_odds": 12.9,
+          "win_odds": 9.7,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102023101756/AA",
+          "horse_no": "12",
+          "horse_name": "メイショウセンドウ",
+          "win_odds": 11.9,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102023101484/61",
+          "horse_no": "6",
+          "horse_name": "リバーソニック",
+          "win_odds": 15.3,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102023107009/F6",
           "horse_no": "1",
           "horse_name": "サトノロザリー",
-          "win_odds": 19.6,
+          "win_odds": 48.5,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021106180/95",
           "horse_no": "7",
           "horse_name": "シーリュウシー",
-          "win_odds": 28.1,
+          "win_odds": 57.8,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102023106325/EE",
-          "horse_no": "15",
-          "horse_name": "ホットゥトロット",
-          "win_odds": 34.3,
-          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102021104618/D4",
           "horse_no": "8",
           "horse_name": "タリスマン",
-          "win_odds": 36.1,
+          "win_odds": 64.1,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102023106325/EE",
+          "horse_no": "15",
+          "horse_name": "ホットゥトロット",
+          "win_odds": 110.0,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102023103846/A9",
           "horse_no": "5",
           "horse_name": "トーアエレクトラム",
-          "win_odds": 40.2,
+          "win_odds": 130.3,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102022100195/D6",
           "horse_no": "16",
           "horse_name": "タナハシ",
-          "win_odds": 45.5,
+          "win_odds": 188.3,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102021102793/68",
           "horse_no": "11",
           "horse_name": "トライデント",
-          "win_odds": 57.0,
+          "win_odds": 271.2,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102021110040/58",
           "horse_no": "3",
           "horse_name": "メトロポリターナ",
-          "win_odds": 83.9,
+          "win_odds": 364.8,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102021107012/C9",
           "horse_no": "13",
           "horse_name": "キングプロフィット",
-          "win_odds": 117.4,
+          "win_odds": 389.5,
           "market_rank": 16
         }
       ]
@@ -264,112 +264,112 @@
           "horse_id": "pw01dud102023103517/59",
           "horse_no": "8",
           "horse_name": "ビスケットアソート",
-          "win_odds": 5.5,
+          "win_odds": 4.5,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023101933/93",
           "horse_no": "12",
           "horse_name": "エイユーサクラ",
-          "win_odds": 5.8,
+          "win_odds": 4.5,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102020104913/9C",
-          "horse_no": "7",
-          "horse_name": "グランデスフィーダ",
-          "win_odds": 6.5,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023102989/84",
           "horse_no": "6",
           "horse_name": "タイガーロード",
-          "win_odds": 8.8,
+          "win_odds": 4.9,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102022103991/5F",
+          "horse_no": "10",
+          "horse_name": "ジーティーエスピ",
+          "win_odds": 8.2,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102023105035/7C",
           "horse_no": "2",
           "horse_name": "メイショウハッケイ",
-          "win_odds": 9.0,
+          "win_odds": 12.1,
           "market_rank": 5
         },
         {
-          "horse_id": "pw01dud102023101231/56",
-          "horse_no": "11",
-          "horse_name": "フリッシュ",
-          "win_odds": 12.7,
+          "horse_id": "pw01dud102020104913/9C",
+          "horse_no": "7",
+          "horse_name": "グランデスフィーダ",
+          "win_odds": 13.1,
           "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102022103991/5F",
-          "horse_no": "10",
-          "horse_name": "ジーティーエスピ",
-          "win_odds": 14.7,
+          "horse_id": "pw01dud102023103399/5D",
+          "horse_no": "14",
+          "horse_name": "オンザノアール",
+          "win_odds": 16.6,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102022102681/CD",
           "horse_no": "13",
           "horse_name": "マイネルブリオン",
-          "win_odds": 15.9,
+          "win_odds": 17.7,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102023105677/C8",
           "horse_no": "1",
           "horse_name": "ツァレヴナ",
-          "win_odds": 16.3,
+          "win_odds": 22.8,
           "market_rank": 9
         },
         {
-          "horse_id": "pw01dud102023102872/1E",
-          "horse_no": "9",
-          "horse_name": "ミスターバッドガイ",
-          "win_odds": 17.1,
+          "horse_id": "pw01dud102023101231/56",
+          "horse_no": "11",
+          "horse_name": "フリッシュ",
+          "win_odds": 26.3,
           "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102023102422/0A",
-          "horse_no": "4",
-          "horse_name": "ミラビリオン",
-          "win_odds": 21.4,
-          "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102021104101/AA",
-          "horse_no": "3",
-          "horse_name": "タイセイブロウ",
-          "win_odds": 24.0,
-          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102023100633/11",
           "horse_no": "15",
           "horse_name": "アイアンナックル",
-          "win_odds": 25.4,
-          "market_rank": 13
+          "win_odds": 28.5,
+          "market_rank": 11
         },
         {
-          "horse_id": "pw01dud102023103399/5D",
-          "horse_no": "14",
-          "horse_name": "オンザノアール",
-          "win_odds": 41.6,
-          "market_rank": 14
-        },
-        {
-          "horse_id": "pw01dud102021104806/40",
-          "horse_no": "5",
-          "horse_name": "レオナルドスター",
-          "win_odds": 45.9,
-          "market_rank": 15
+          "horse_id": "pw01dud102023102872/1E",
+          "horse_no": "9",
+          "horse_name": "ミスターバッドガイ",
+          "win_odds": 34.2,
+          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102022102701/7E",
           "horse_no": "16",
           "horse_name": "ワンウェイトゥヘル",
-          "win_odds": 50.1,
+          "win_odds": 42.6,
+          "market_rank": 13
+        },
+        {
+          "horse_id": "pw01dud102023102422/0A",
+          "horse_no": "4",
+          "horse_name": "ミラビリオン",
+          "win_odds": 49.0,
+          "market_rank": 14
+        },
+        {
+          "horse_id": "pw01dud102021104101/AA",
+          "horse_no": "3",
+          "horse_name": "タイセイブロウ",
+          "win_odds": 88.9,
+          "market_rank": 15
+        },
+        {
+          "horse_id": "pw01dud102021104806/40",
+          "horse_no": "5",
+          "horse_name": "レオナルドスター",
+          "win_odds": 105.6,
           "market_rank": 16
         }
       ]
@@ -386,112 +386,112 @@
           "horse_id": "pw01dud102024103586/E2",
           "horse_no": "6",
           "horse_name": "アニエーネ",
-          "win_odds": 3.8,
+          "win_odds": 4.1,
           "market_rank": 1
-        },
-        {
-          "horse_id": "pw01dud102024106180/39",
-          "horse_no": "11",
-          "horse_name": "ダノンキューブ",
-          "win_odds": 5.9,
-          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024105750/40",
           "horse_no": "10",
           "horse_name": "イグナイトフィール",
-          "win_odds": 7.5,
+          "win_odds": 4.4,
+          "market_rank": 2
+        },
+        {
+          "horse_id": "pw01dud102024106180/39",
+          "horse_no": "11",
+          "horse_name": "ダノンキューブ",
+          "win_odds": 7.0,
           "market_rank": 3
-        },
-        {
-          "horse_id": "pw01dud102024106403/A5",
-          "horse_no": "2",
-          "horse_name": "ラッパースヴィル",
-          "win_odds": 11.7,
-          "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102024107008/0F",
-          "horse_no": "8",
-          "horse_name": "モンシャルム",
-          "win_odds": 12.5,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024101531/75",
-          "horse_no": "7",
-          "horse_name": "メイショウポポラス",
-          "win_odds": 14.6,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024107238/A1",
           "horse_no": "15",
           "horse_name": "ウィンザーローズ",
-          "win_odds": 14.8,
-          "market_rank": 7
+          "win_odds": 11.3,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102024106403/A5",
+          "horse_no": "2",
+          "horse_name": "ラッパースヴィル",
+          "win_odds": 13.4,
+          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024101232/55",
           "horse_no": "9",
           "horse_name": "グラスクインビー",
-          "win_odds": 16.9,
-          "market_rank": 8
+          "win_odds": 13.9,
+          "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102024100552/19",
-          "horse_no": "5",
-          "horse_name": "ヴェスタル",
-          "win_odds": 17.6,
-          "market_rank": 9
+          "horse_id": "pw01dud102024107008/0F",
+          "horse_no": "8",
+          "horse_name": "モンシャルム",
+          "win_odds": 14.1,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102024101531/75",
+          "horse_no": "7",
+          "horse_name": "メイショウポポラス",
+          "win_odds": 14.9,
+          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024100827/BB",
           "horse_no": "14",
           "horse_name": "ナムラキャロル",
-          "win_odds": 19.0,
+          "win_odds": 18.7,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024100552/19",
+          "horse_no": "5",
+          "horse_name": "ヴェスタル",
+          "win_odds": 19.2,
           "market_rank": 10
         },
         {
-          "horse_id": "pw01dud102024106525/DC",
-          "horse_no": "3",
-          "horse_name": "エデンヴァレー",
-          "win_odds": 19.4,
+          "horse_id": "pw01dud102024100564/0F",
+          "horse_no": "1",
+          "horse_name": "バードギール",
+          "win_odds": 23.5,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024101025/3C",
           "horse_no": "12",
           "horse_name": "ニクスフィリア",
-          "win_odds": 21.1,
+          "win_odds": 28.4,
           "market_rank": 12
         },
         {
-          "horse_id": "pw01dud102024100564/0F",
-          "horse_no": "1",
-          "horse_name": "バードギール",
-          "win_odds": 26.3,
+          "horse_id": "pw01dud102024106525/DC",
+          "horse_no": "3",
+          "horse_name": "エデンヴァレー",
+          "win_odds": 31.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024105858/09",
           "horse_no": "13",
           "horse_name": "ナミオトノヒビキ",
-          "win_odds": 27.7,
+          "win_odds": 40.8,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024103407/A4",
           "horse_no": "4",
           "horse_name": "タッカーヴィーチェ",
-          "win_odds": 39.1,
+          "win_odds": 50.9,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024106434/48",
           "horse_no": "16",
           "horse_name": "ペルチュザート",
-          "win_odds": 43.4,
+          "win_odds": 69.9,
           "market_rank": 16
         }
       ]
@@ -508,112 +508,112 @@
           "horse_id": "pw01dud102024105745/6F",
           "horse_no": "7",
           "horse_name": "ミクニブレイブ",
-          "win_odds": 1.2,
+          "win_odds": 1.1,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024103534/AC",
           "horse_no": "6",
           "horse_name": "メイショウホクト",
-          "win_odds": 8.1,
+          "win_odds": 14.3,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024108365/98",
-          "horse_no": "14",
-          "horse_name": "グレートディール",
-          "win_odds": 14.5,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024108391/FC",
           "horse_no": "5",
           "horse_name": "カウペンス",
-          "win_odds": 18.0,
+          "win_odds": 15.7,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102024108365/98",
+          "horse_no": "14",
+          "horse_name": "グレートディール",
+          "win_odds": 16.8,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024101386/A2",
           "horse_no": "1",
           "horse_name": "シビックミニスター",
-          "win_odds": 27.1,
+          "win_odds": 27.7,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024101713/9D",
           "horse_no": "9",
           "horse_name": "ノボリジャズダンス",
-          "win_odds": 28.3,
+          "win_odds": 38.7,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024103858/2B",
           "horse_no": "4",
           "horse_name": "エクセルスレーブ",
-          "win_odds": 37.8,
+          "win_odds": 48.0,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024103734/0E",
           "horse_no": "11",
           "horse_name": "ユイノネライウチ",
-          "win_odds": 45.8,
+          "win_odds": 50.8,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024107094/D3",
           "horse_no": "15",
           "horse_name": "マナアウラ",
-          "win_odds": 51.6,
+          "win_odds": 51.8,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102024100261/23",
-          "horse_no": "10",
-          "horse_name": "キタノデンジャラス",
-          "win_odds": 55.0,
-          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024101101/81",
           "horse_no": "12",
           "horse_name": "ジャンブルビー",
           "win_odds": 55.0,
-          "market_rank": 11
+          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024106787/84",
           "horse_no": "13",
           "horse_name": "ゴーゴーノリチャン",
-          "win_odds": 58.8,
-          "market_rank": 12
+          "win_odds": 73.2,
+          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024105203/54",
           "horse_no": "16",
           "horse_name": "アオイノランチ",
-          "win_odds": 60.0,
+          "win_odds": 77.0,
+          "market_rank": 12
+        },
+        {
+          "horse_id": "pw01dud102024100261/23",
+          "horse_no": "10",
+          "horse_name": "キタノデンジャラス",
+          "win_odds": 89.2,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024102635/61",
           "horse_no": "2",
           "horse_name": "オースミルーナ",
-          "win_odds": 67.4,
+          "win_odds": 94.2,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024100870/E6",
           "horse_no": "3",
           "horse_name": "セレナオトワ",
-          "win_odds": 88.5,
+          "win_odds": 106.1,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024102750/73",
           "horse_no": "8",
           "horse_name": "バンブーウォッチ",
-          "win_odds": 91.2,
+          "win_odds": 129.5,
           "market_rank": 16
         }
       ]
@@ -627,129 +627,129 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0107202604050620261219%2FEA",
       "win_odds": [
         {
+          "horse_id": "pw01dud102024106053/31",
+          "horse_no": "15",
+          "horse_name": "ミクニエクリプス",
+          "win_odds": 2.6,
+          "market_rank": 1
+        },
+        {
           "horse_id": "pw01dud102024106575/2C",
           "horse_no": "11",
           "horse_name": "プリームスリール",
-          "win_odds": 5.0,
-          "market_rank": 1
+          "win_odds": 5.9,
+          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024106679/29",
           "horse_no": "6",
           "horse_name": "スロノス",
-          "win_odds": 7.4,
-          "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024105920/72",
-          "horse_no": "1",
-          "horse_name": "ヴェルソドルチェ",
-          "win_odds": 8.3,
+          "win_odds": 7.9,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024107051/3A",
           "horse_no": "17",
           "horse_name": "ポエジア",
-          "win_odds": 8.3,
+          "win_odds": 10.5,
           "market_rank": 4
         },
         {
-          "horse_id": "pw01dud102024106053/31",
-          "horse_no": "15",
-          "horse_name": "ミクニエクリプス",
-          "win_odds": 9.1,
+          "horse_id": "pw01dud102024102887/F9",
+          "horse_no": "3",
+          "horse_name": "ナイトインチュニス",
+          "win_odds": 12.1,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024103615/30",
           "horse_no": "2",
           "horse_name": "ポルターガイスト",
-          "win_odds": 11.2,
+          "win_odds": 14.2,
           "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102024102887/F9",
-          "horse_no": "3",
-          "horse_name": "ナイトインチュニス",
-          "win_odds": 11.2,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024101154/2A",
-          "horse_no": "7",
-          "horse_name": "アルフレッド",
-          "win_odds": 11.5,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024100404/7E",
           "horse_no": "9",
           "horse_name": "パッションノーヴァ",
-          "win_odds": 14.1,
+          "win_odds": 16.6,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102024105920/72",
+          "horse_no": "1",
+          "horse_name": "ヴェルソドルチェ",
+          "win_odds": 18.1,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024101154/2A",
+          "horse_no": "7",
+          "horse_name": "アルフレッド",
+          "win_odds": 19.1,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024106555/0C",
           "horse_no": "4",
           "horse_name": "ピュティアス",
-          "win_odds": 17.3,
+          "win_odds": 25.0,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024104217/41",
           "horse_no": "16",
           "horse_name": "アルバドラータ",
-          "win_odds": 20.9,
+          "win_odds": 37.8,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024101670/73",
           "horse_no": "18",
           "horse_name": "ローザベッラ",
-          "win_odds": 29.1,
+          "win_odds": 44.1,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024105615/0E",
           "horse_no": "8",
           "horse_name": "ワンダーラヴグッド",
-          "win_odds": 32.1,
+          "win_odds": 52.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024103456/81",
           "horse_no": "12",
           "horse_name": "オーロラトレイル",
-          "win_odds": 58.5,
+          "win_odds": 52.6,
           "market_rank": 14
-        },
-        {
-          "horse_id": "pw01dud102024100460/12",
-          "horse_no": "14",
-          "horse_name": "トウシンシーザー",
-          "win_odds": 69.2,
-          "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024102511/44",
           "horse_no": "10",
           "horse_name": "ゾーン",
-          "win_odds": 69.9,
-          "market_rank": 16
+          "win_odds": 90.7,
+          "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024103809/4E",
           "horse_no": "13",
           "horse_name": "ラスリーズプレミア",
-          "win_odds": 94.3,
+          "win_odds": 103.5,
+          "market_rank": 16
+        },
+        {
+          "horse_id": "pw01dud102024100460/12",
+          "horse_no": "14",
+          "horse_name": "トウシンシーザー",
+          "win_odds": 112.7,
           "market_rank": 17
         },
         {
           "horse_id": "pw01dud102024103962/BA",
           "horse_no": "5",
           "horse_name": "マンハッタンモーン",
-          "win_odds": 114.3,
+          "win_odds": 150.2,
           "market_rank": 18
         }
       ]
@@ -763,115 +763,115 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0107202604050720261219%2F9F",
       "win_odds": [
         {
-          "horse_id": "pw01dud102023107051/AE",
-          "horse_no": "6",
-          "horse_name": "カルダモン",
-          "win_odds": 4.4,
+          "horse_id": "pw01dud102023102641/19",
+          "horse_no": "5",
+          "horse_name": "ベルソテイラ",
+          "win_odds": 2.4,
           "market_rank": 1
-        },
-        {
-          "horse_id": "pw01dud102023105370/10",
-          "horse_no": "12",
-          "horse_name": "グラシアムヘール",
-          "win_odds": 5.7,
-          "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102023102405/43",
-          "horse_no": "3",
-          "horse_name": "エコロストーム",
-          "win_odds": 7.1,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023101573/0F",
           "horse_no": "10",
           "horse_name": "ブルーメサンライズ",
           "win_odds": 7.8,
-          "market_rank": 4
+          "market_rank": 2
         },
         {
-          "horse_id": "pw01dud102023103024/1B",
-          "horse_no": "7",
-          "horse_name": "ギンケイ",
-          "win_odds": 8.0,
-          "market_rank": 5
+          "horse_id": "pw01dud102023107051/AE",
+          "horse_no": "6",
+          "horse_name": "カルダモン",
+          "win_odds": 8.7,
+          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023106802/6A",
           "horse_no": "2",
           "horse_name": "サルワールカミーズ",
-          "win_odds": 8.5,
+          "win_odds": 8.9,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102023105370/10",
+          "horse_no": "12",
+          "horse_name": "グラシアムヘール",
+          "win_odds": 9.0,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102023103024/1B",
+          "horse_no": "7",
+          "horse_name": "ギンケイ",
+          "win_odds": 11.2,
           "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102023102641/19",
-          "horse_no": "5",
-          "horse_name": "ベルソテイラ",
-          "win_odds": 13.8,
+          "horse_id": "pw01dud102023102405/43",
+          "horse_no": "3",
+          "horse_name": "エコロストーム",
+          "win_odds": 14.5,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102023103530/54",
           "horse_no": "4",
           "horse_name": "ワイルドミュール",
-          "win_odds": 17.3,
+          "win_odds": 24.6,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102022106185/60",
-          "horse_no": "1",
-          "horse_name": "ラグナトーレ",
-          "win_odds": 20.0,
-          "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102022104089/1D",
-          "horse_no": "9",
-          "horse_name": "サクラパステル",
-          "win_odds": 28.7,
-          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102023103329/ED",
           "horse_no": "8",
           "horse_name": "ウンナターシャ",
-          "win_odds": 30.4,
+          "win_odds": 27.1,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102022106185/60",
+          "horse_no": "1",
+          "horse_name": "ラグナトーレ",
+          "win_odds": 32.8,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102022104089/1D",
+          "horse_no": "9",
+          "horse_name": "サクラパステル",
+          "win_odds": 37.8,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102022104794/45",
           "horse_no": "16",
           "horse_name": "サリーチェ",
-          "win_odds": 36.7,
+          "win_odds": 42.4,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102021102494/48",
           "horse_no": "15",
           "horse_name": "ブーケドグレイス",
-          "win_odds": 43.4,
+          "win_odds": 47.8,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102023100652/BE",
           "horse_no": "11",
           "horse_name": "コイタマチャン",
-          "win_odds": 48.5,
+          "win_odds": 54.7,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102021101725/EF",
           "horse_no": "13",
           "horse_name": "リリーズブルーム",
-          "win_odds": 57.1,
+          "win_odds": 82.4,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102022103193/BD",
           "horse_no": "14",
           "horse_name": "メイショウバスク",
-          "win_odds": 120.6,
+          "win_odds": 145.7,
           "market_rank": 16
         }
       ]
@@ -885,73 +885,73 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0107202604050820261219%2F54",
       "win_odds": [
         {
-          "horse_id": "pw01dud102023106617/57",
-          "horse_no": "4",
-          "horse_name": "レッドレグルス",
-          "win_odds": 3.6,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102023103488/0B",
           "horse_no": "9",
           "horse_name": "シュプリームレルム",
-          "win_odds": 3.9,
+          "win_odds": 4.0,
+          "market_rank": 1
+        },
+        {
+          "horse_id": "pw01dud102023106617/57",
+          "horse_no": "4",
+          "horse_name": "レッドレグルス",
+          "win_odds": 4.4,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102023106490/50",
           "horse_no": "11",
           "horse_name": "ブリガンティン",
-          "win_odds": 8.4,
+          "win_odds": 8.6,
           "market_rank": 3
-        },
-        {
-          "horse_id": "pw01dud102022105122/B8",
-          "horse_no": "12",
-          "horse_name": "ジェゼロ",
-          "win_odds": 10.5,
-          "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102021102708/17",
-          "horse_no": "7",
-          "horse_name": "アドミラルシップ",
-          "win_odds": 12.1,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102023110015/7F",
-          "horse_no": "16",
-          "horse_name": "パーシャングレー",
-          "win_odds": 12.4,
-          "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102022107084/AB",
-          "horse_no": "1",
-          "horse_name": "ウインヘリオドール",
-          "win_odds": 16.4,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102023107045/6A",
-          "horse_no": "14",
-          "horse_name": "ウルフマン",
-          "win_odds": 17.4,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102023101414/F1",
           "horse_no": "3",
           "horse_name": "コレデヨカロウ",
-          "win_odds": 19.7,
-          "market_rank": 9
+          "win_odds": 9.6,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102022105122/B8",
+          "horse_no": "12",
+          "horse_name": "ジェゼロ",
+          "win_odds": 10.2,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102021102708/17",
+          "horse_no": "7",
+          "horse_name": "アドミラルシップ",
+          "win_odds": 11.9,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102023107045/6A",
+          "horse_no": "14",
+          "horse_name": "ウルフマン",
+          "win_odds": 13.4,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102023110015/7F",
+          "horse_no": "16",
+          "horse_name": "パーシャングレー",
+          "win_odds": 16.7,
+          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102023106412/B6",
           "horse_no": "13",
           "horse_name": "ユメシルベ",
-          "win_odds": 21.0,
+          "win_odds": 17.8,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102022107084/AB",
+          "horse_no": "1",
+          "horse_name": "ウインヘリオドール",
+          "win_odds": 18.1,
           "market_rank": 10
         },
         {
@@ -962,38 +962,38 @@
           "market_rank": 11
         },
         {
-          "horse_id": "pw01dud102021101801/34",
-          "horse_no": "2",
-          "horse_name": "ケイツールピア",
-          "win_odds": 42.9,
-          "market_rank": 12
-        },
-        {
           "horse_id": "pw01dud102022105814/E5",
           "horse_no": "5",
           "horse_name": "サイモンノーブル",
-          "win_odds": 46.4,
-          "market_rank": 13
+          "win_odds": 41.0,
+          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102022103235/74",
           "horse_no": "15",
           "horse_name": "カフェブーケット",
-          "win_odds": 62.9,
-          "market_rank": 14
+          "win_odds": 43.9,
+          "market_rank": 13
         },
         {
-          "horse_id": "pw01dud102021101155/F9",
-          "horse_no": "6",
-          "horse_name": "ピエナオルフェ",
-          "win_odds": 72.0,
-          "market_rank": 15
+          "horse_id": "pw01dud102021101801/34",
+          "horse_no": "2",
+          "horse_name": "ケイツールピア",
+          "win_odds": 53.4,
+          "market_rank": 14
         },
         {
           "horse_id": "pw01dud102020104778/D9",
           "horse_no": "8",
           "horse_name": "チャイボーグ",
-          "win_odds": 78.3,
+          "win_odds": 64.2,
+          "market_rank": 15
+        },
+        {
+          "horse_id": "pw01dud102021101155/F9",
+          "horse_no": "6",
+          "horse_name": "ピエナオルフェ",
+          "win_odds": 72.8,
           "market_rank": 16
         }
       ]
@@ -1010,77 +1010,77 @@
           "horse_id": "pw01dud102024108325/58",
           "horse_no": "11",
           "horse_name": "ジャスパートレノ",
-          "win_odds": 2.8,
+          "win_odds": 3.3,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024108226/9A",
           "horse_no": "5",
           "horse_name": "シグレ",
-          "win_odds": 3.1,
+          "win_odds": 3.6,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024103288/35",
           "horse_no": "7",
           "horse_name": "ダイシンドラゴン",
-          "win_odds": 5.5,
+          "win_odds": 4.7,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024102264/5A",
           "horse_no": "9",
           "horse_name": "ベニーバローズ",
-          "win_odds": 7.1,
+          "win_odds": 5.1,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024106248/C2",
           "horse_no": "4",
           "horse_name": "ショウナンカノア",
-          "win_odds": 12.3,
+          "win_odds": 10.2,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024105166/DC",
           "horse_no": "1",
           "horse_name": "タイフーンナイン",
-          "win_odds": 16.0,
+          "win_odds": 16.8,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024103691/E4",
           "horse_no": "3",
           "horse_name": "ミラクルサリチャン",
-          "win_odds": 27.4,
+          "win_odds": 26.6,
           "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024102354/7B",
-          "horse_no": "2",
-          "horse_name": "ダイメイビッグボス",
-          "win_odds": 33.4,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024104860/92",
           "horse_no": "6",
           "horse_name": "コパノアクション",
-          "win_odds": 37.9,
+          "win_odds": 33.1,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024102354/7B",
+          "horse_no": "2",
+          "horse_name": "ダイメイビッグボス",
+          "win_odds": 34.1,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024101174/4A",
           "horse_no": "8",
           "horse_name": "タナコクシテンホウ",
-          "win_odds": 71.2,
+          "win_odds": 66.7,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024102682/58",
           "horse_no": "10",
           "horse_name": "ベルメサージュ",
-          "win_odds": 95.0,
+          "win_odds": 102.4,
           "market_rank": 11
         }
       ]
@@ -1097,112 +1097,112 @@
           "horse_id": "pw01dud102022110132/EB",
           "horse_no": "5",
           "horse_name": "ピコテンダー",
-          "win_odds": 4.0,
+          "win_odds": 4.6,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023102841/7B",
           "horse_no": "15",
           "horse_name": "ショコラキュイ",
-          "win_odds": 6.0,
+          "win_odds": 6.4,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102022106699/31",
           "horse_no": "16",
           "horse_name": "ダイシンリンク",
-          "win_odds": 8.3,
+          "win_odds": 7.8,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102021104205/A7",
           "horse_no": "9",
           "horse_name": "プチブール",
-          "win_odds": 8.4,
+          "win_odds": 8.0,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102022102380/C7",
-          "horse_no": "12",
-          "horse_name": "シュレン",
-          "win_odds": 8.9,
-          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102022103619/E4",
           "horse_no": "14",
           "horse_name": "タマモジャスミン",
-          "win_odds": 9.1,
+          "win_odds": 8.4,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102022102380/C7",
+          "horse_no": "12",
+          "horse_name": "シュレン",
+          "win_odds": 9.9,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102023104372/07",
           "horse_no": "7",
           "horse_name": "セレーノ",
-          "win_odds": 13.7,
+          "win_odds": 13.5,
           "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102022104479/D1",
-          "horse_no": "6",
-          "horse_name": "フェデルミエール",
-          "win_odds": 17.7,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102022102929/98",
           "horse_no": "13",
           "horse_name": "ザハント",
-          "win_odds": 20.7,
+          "win_odds": 17.0,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102022104479/D1",
+          "horse_no": "6",
+          "horse_name": "フェデルミエール",
+          "win_odds": 17.2,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102022104970/BB",
-          "horse_no": "1",
-          "horse_name": "サンコンクエスト",
-          "win_odds": 21.6,
-          "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102022103704/C6",
-          "horse_no": "11",
-          "horse_name": "アスゴッド",
-          "win_odds": 24.4,
-          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102022103609/D4",
           "horse_no": "10",
           "horse_name": "モカラマーズ",
-          "win_odds": 24.6,
+          "win_odds": 19.1,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102022104970/BB",
+          "horse_no": "1",
+          "horse_name": "サンコンクエスト",
+          "win_odds": 22.0,
+          "market_rank": 11
+        },
+        {
+          "horse_id": "pw01dud102022103704/C6",
+          "horse_no": "11",
+          "horse_name": "アスゴッド",
+          "win_odds": 22.7,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102021104464/F6",
           "horse_no": "3",
           "horse_name": "テンクウジョー",
-          "win_odds": 41.3,
+          "win_odds": 41.8,
           "market_rank": 13
         },
         {
-          "horse_id": "pw01dud102019102163/07",
-          "horse_no": "2",
-          "horse_name": "フォーワンセルフ",
-          "win_odds": 54.4,
+          "horse_id": "pw01dud102017106722/1E",
+          "horse_no": "8",
+          "horse_name": "サイモンルモンド",
+          "win_odds": 49.0,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102021106119/30",
           "horse_no": "4",
           "horse_name": "タイセイピューマ",
-          "win_odds": 60.6,
+          "win_odds": 61.3,
           "market_rank": 15
         },
         {
-          "horse_id": "pw01dud102017106722/1E",
-          "horse_no": "8",
-          "horse_name": "サイモンルモンド",
-          "win_odds": 74.0,
+          "horse_id": "pw01dud102019102163/07",
+          "horse_no": "2",
+          "horse_name": "フォーワンセルフ",
+          "win_odds": 61.5,
           "market_rank": 16
         }
       ]
@@ -1219,7 +1219,7 @@
           "horse_id": "pw01dud102023104733/FE",
           "horse_no": "6",
           "horse_name": "タガノアバンドーネ",
-          "win_odds": 2.5,
+          "win_odds": 2.6,
           "market_rank": 1
         },
         {
@@ -1230,73 +1230,73 @@
           "market_rank": 2
         },
         {
-          "horse_id": "pw01dud102021103197/FD",
-          "horse_no": "5",
-          "horse_name": "タマモキャリコ",
-          "win_odds": 9.0,
-          "market_rank": 3
-        },
-        {
           "horse_id": "pw01dud102022102131/88",
           "horse_no": "10",
           "horse_name": "ショウサンジョージ",
-          "win_odds": 9.3,
-          "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102020100771/F8",
-          "horse_no": "8",
-          "horse_name": "ジョータルマエ",
-          "win_odds": 10.7,
-          "market_rank": 5
+          "win_odds": 7.6,
+          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102022106644/A2",
           "horse_no": "7",
           "horse_name": "ロカヒ",
-          "win_odds": 11.8,
-          "market_rank": 6
+          "win_odds": 10.9,
+          "market_rank": 4
         },
         {
-          "horse_id": "pw01dud102022101821/E0",
-          "horse_no": "3",
-          "horse_name": "ロードヴォイジャー",
-          "win_odds": 12.2,
-          "market_rank": 7
+          "horse_id": "pw01dud102021103197/FD",
+          "horse_no": "5",
+          "horse_name": "タマモキャリコ",
+          "win_odds": 11.0,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102020100771/F8",
+          "horse_no": "8",
+          "horse_name": "ジョータルマエ",
+          "win_odds": 12.0,
+          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102021105856/7F",
           "horse_no": "2",
           "horse_name": "ミスタージーティー",
-          "win_odds": 14.4,
+          "win_odds": 12.7,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102022101821/E0",
+          "horse_no": "3",
+          "horse_name": "ロードヴォイジャー",
+          "win_odds": 13.0,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102022105439/80",
           "horse_no": "9",
           "horse_name": "ドラゴン",
-          "win_odds": 17.9,
+          "win_odds": 14.5,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102021106054/00",
           "horse_no": "4",
           "horse_name": "ケーヴァラ",
-          "win_odds": 21.2,
+          "win_odds": 27.3,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102022105738/A0",
           "horse_no": "12",
           "horse_name": "ロフティストーリー",
-          "win_odds": 25.2,
+          "win_odds": 30.5,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102020106635/ED",
           "horse_no": "11",
           "horse_name": "メイショウシナノ",
-          "win_odds": 47.0,
+          "win_odds": 36.4,
           "market_rank": 12
         }
       ]
@@ -1313,126 +1313,126 @@
           "horse_id": "pw01dud102022103473/30",
           "horse_no": "11",
           "horse_name": "ベルサ",
-          "win_odds": 4.9,
+          "win_odds": 4.4,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023104357/26",
           "horse_no": "4",
           "horse_name": "ヤマニンアレシス",
-          "win_odds": 7.3,
+          "win_odds": 7.6,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102022105012/77",
-          "horse_no": "14",
-          "horse_name": "フロンティエール",
-          "win_odds": 9.0,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023105000/0D",
           "horse_no": "18",
           "horse_name": "モンシーク",
-          "win_odds": 9.3,
+          "win_odds": 7.9,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102022105012/77",
+          "horse_no": "14",
+          "horse_name": "フロンティエール",
+          "win_odds": 9.4,
           "market_rank": 4
         },
         {
-          "horse_id": "pw01dud102022105496/87",
-          "horse_no": "15",
-          "horse_name": "ソリスディエス",
-          "win_odds": 10.9,
+          "horse_id": "pw01dud102023102694/C2",
+          "horse_no": "16",
+          "horse_name": "トワニ",
+          "win_odds": 12.7,
           "market_rank": 5
         },
         {
-          "horse_id": "pw01dud102023103733/0F",
-          "horse_no": "6",
-          "horse_name": "ラプランセス",
-          "win_odds": 11.7,
+          "horse_id": "pw01dud102022101445/08",
+          "horse_no": "8",
+          "horse_name": "マテンロウカナロア",
+          "win_odds": 13.2,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102023102145/F0",
           "horse_no": "7",
           "horse_name": "ホーリーステップ",
-          "win_odds": 13.8,
+          "win_odds": 14.0,
           "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102023102694/C2",
-          "horse_no": "16",
-          "horse_name": "トワニ",
-          "win_odds": 13.8,
-          "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102022101445/08",
-          "horse_no": "8",
-          "horse_name": "マテンロウカナロア",
-          "win_odds": 14.9,
-          "market_rank": 9
         },
         {
           "horse_id": "pw01dud102022104817/4F",
           "horse_no": "10",
           "horse_name": "ペールノエル",
+          "win_odds": 14.8,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102023103733/0F",
+          "horse_no": "6",
+          "horse_name": "ラプランセス",
           "win_odds": 15.8,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102022105496/87",
+          "horse_no": "15",
+          "horse_name": "ソリスディエス",
+          "win_odds": 16.2,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102023100894/46",
           "horse_no": "2",
           "horse_name": "ペプチドドリーム",
-          "win_odds": 16.9,
+          "win_odds": 18.8,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102023104442/08",
           "horse_no": "12",
           "horse_name": "カズノダイジョウ",
-          "win_odds": 22.7,
+          "win_odds": 20.0,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102023102494/60",
           "horse_no": "9",
           "horse_name": "スリラーナイト",
-          "win_odds": 26.9,
+          "win_odds": 28.4,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102023105561/D5",
           "horse_no": "13",
           "horse_name": "シャインフォーミー",
-          "win_odds": 29.2,
+          "win_odds": 29.4,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102022103729/25",
           "horse_no": "3",
           "horse_name": "セクシーマージュ",
-          "win_odds": 38.6,
+          "win_odds": 41.4,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102022103155/63",
           "horse_no": "1",
           "horse_name": "タイキオーベロン",
-          "win_odds": 54.2,
+          "win_odds": 43.5,
           "market_rank": 16
         },
         {
           "horse_id": "pw01dud102022104919/66",
           "horse_no": "17",
           "horse_name": "ベイリークロア",
-          "win_odds": 66.5,
+          "win_odds": 67.3,
           "market_rank": 17
         },
         {
           "horse_id": "pw01dud102022101383/31",
           "horse_no": "5",
           "horse_name": "コヴェナント",
-          "win_odds": 116.2,
+          "win_odds": 102.1,
           "market_rank": 18
         }
       ]
@@ -1449,112 +1449,112 @@
           "horse_id": "pw01dud102024104077/3F",
           "horse_no": "14",
           "horse_name": "ダノンマローネ",
-          "win_odds": 1.7,
+          "win_odds": 1.5,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024102477/25",
           "horse_no": "11",
           "horse_name": "サイモンオリエント",
-          "win_odds": 5.3,
+          "win_odds": 4.6,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024103700/12",
           "horse_no": "5",
           "horse_name": "スノーノート",
-          "win_odds": 6.5,
+          "win_odds": 7.0,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024100329/AC",
           "horse_no": "9",
           "horse_name": "サンクレセント",
-          "win_odds": 13.5,
+          "win_odds": 14.0,
           "market_rank": 4
         },
         {
-          "horse_id": "pw01dud102024101496/E3",
-          "horse_no": "2",
-          "horse_name": "イチザハッピー",
-          "win_odds": 20.7,
+          "horse_id": "pw01dud102024101517/07",
+          "horse_no": "6",
+          "horse_name": "カレラ",
+          "win_odds": 14.5,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024102784/6F",
           "horse_no": "15",
           "horse_name": "ヤマニンスペッキオ",
-          "win_odds": 23.8,
+          "win_odds": 32.8,
           "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102024101517/07",
-          "horse_no": "6",
-          "horse_name": "カレラ",
-          "win_odds": 25.0,
+          "horse_id": "pw01dud102024101496/E3",
+          "horse_no": "2",
+          "horse_name": "イチザハッピー",
+          "win_odds": 38.9,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024105779/6B",
           "horse_no": "1",
           "horse_name": "マイトレーヤー",
-          "win_odds": 26.2,
+          "win_odds": 40.1,
           "market_rank": 8
         },
         {
-          "horse_id": "pw01dud102024105250/4B",
-          "horse_no": "12",
-          "horse_name": "ジンクピリチオン",
-          "win_odds": 64.2,
+          "horse_id": "pw01dud102024101672/59",
+          "horse_no": "10",
+          "horse_name": "クロヌドーレ",
+          "win_odds": 90.5,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024100077/83",
           "horse_no": "13",
           "horse_name": "サノノベリー",
-          "win_odds": 66.9,
+          "win_odds": 126.4,
           "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102024105250/4B",
+          "horse_no": "12",
+          "horse_name": "ジンクピリチオン",
+          "win_odds": 195.8,
+          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024105330/5C",
           "horse_no": "16",
           "horse_name": "コーズサム",
-          "win_odds": 79.5,
-          "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102024101672/59",
-          "horse_no": "10",
-          "horse_name": "クロヌドーレ",
-          "win_odds": 82.9,
+          "win_odds": 223.2,
           "market_rank": 12
-        },
-        {
-          "horse_id": "pw01dud102024105198/F2",
-          "horse_no": "7",
-          "horse_name": "ニシノドリーマー",
-          "win_odds": 97.5,
-          "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024100813/DF",
           "horse_no": "4",
           "horse_name": "フランベリー",
-          "win_odds": 104.2,
+          "win_odds": 237.3,
+          "market_rank": 13
+        },
+        {
+          "horse_id": "pw01dud102024105198/F2",
+          "horse_no": "7",
+          "horse_name": "ニシノドリーマー",
+          "win_odds": 359.3,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024103727/57",
           "horse_no": "3",
           "horse_name": "カゼノセイレイ",
-          "win_odds": 137.5,
+          "win_odds": 485.1,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024100399/1C",
           "horse_no": "8",
           "horse_name": "サザンレガシー",
-          "win_odds": 197.0,
+          "win_odds": 518.5,
           "market_rank": 16
         }
       ]
@@ -1571,112 +1571,112 @@
           "horse_id": "pw01dud102024106591/80",
           "horse_no": "9",
           "horse_name": "ベルグラース",
-          "win_odds": 1.5,
+          "win_odds": 1.7,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024105328/E4",
           "horse_no": "1",
           "horse_name": "セイウンラミエル",
-          "win_odds": 4.6,
+          "win_odds": 2.7,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024103406/31",
           "horse_no": "4",
           "horse_name": "ラルコ",
-          "win_odds": 8.4,
+          "win_odds": 7.4,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024106551/40",
           "horse_no": "11",
           "horse_name": "テリオスブギ",
-          "win_odds": 17.6,
+          "win_odds": 14.6,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024104644/DC",
           "horse_no": "3",
           "horse_name": "レムニスケート",
-          "win_odds": 21.4,
+          "win_odds": 27.1,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024107215/28",
           "horse_no": "6",
           "horse_name": "チークキス",
-          "win_odds": 34.8,
+          "win_odds": 48.6,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024105571/71",
           "horse_no": "8",
           "horse_name": "フジセイフウ",
-          "win_odds": 43.2,
+          "win_odds": 109.4,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024101272/95",
           "horse_no": "2",
           "horse_name": "オペレッタテソーロ",
-          "win_odds": 50.3,
+          "win_odds": 145.8,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102024103194/48",
-          "horse_no": "15",
-          "horse_name": "ヘヴンリーワールド",
-          "win_odds": 53.4,
-          "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102024109089/E0",
-          "horse_no": "13",
-          "horse_name": "イタリアンキッス",
-          "win_odds": 59.5,
-          "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102024105439/98",
-          "horse_no": "12",
-          "horse_name": "アマンドショコラ",
-          "win_odds": 62.9,
-          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024106385/DA",
           "horse_no": "5",
           "horse_name": "エルエシック",
-          "win_odds": 88.9,
+          "win_odds": 174.3,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024105439/98",
+          "horse_no": "12",
+          "horse_name": "アマンドショコラ",
+          "win_odds": 195.7,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102024109089/E0",
+          "horse_no": "13",
+          "horse_name": "イタリアンキッス",
+          "win_odds": 223.3,
+          "market_rank": 11
+        },
+        {
+          "horse_id": "pw01dud102024103194/48",
+          "horse_no": "15",
+          "horse_name": "ヘヴンリーワールド",
+          "win_odds": 290.1,
           "market_rank": 12
         },
         {
-          "horse_id": "pw01dud102024102117/32",
-          "horse_no": "10",
-          "horse_name": "ゴールデンダンス",
-          "win_odds": 101.5,
+          "horse_id": "pw01dud102024101765/D3",
+          "horse_no": "16",
+          "horse_name": "スミダコンジャク",
+          "win_odds": 382.4,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024102377/F4",
           "horse_no": "7",
           "horse_name": "クシャナーダ",
-          "win_odds": 109.5,
+          "win_odds": 395.4,
           "market_rank": 14
         },
         {
-          "horse_id": "pw01dud102024101765/D3",
-          "horse_no": "16",
-          "horse_name": "スミダコンジャク",
-          "win_odds": 126.7,
+          "horse_id": "pw01dud102024102117/32",
+          "horse_no": "10",
+          "horse_name": "ゴールデンダンス",
+          "win_odds": 446.6,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024103237/72",
           "horse_no": "14",
           "horse_name": "ルージュロア",
-          "win_odds": 174.7,
+          "win_odds": 626.8,
           "market_rank": 16
         }
       ]
@@ -1693,112 +1693,112 @@
           "horse_id": "pw01dud102024106585/3C",
           "horse_no": "8",
           "horse_name": "ホウオウビリーヴ",
-          "win_odds": 3.1,
+          "win_odds": 2.9,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024103829/6E",
           "horse_no": "14",
           "horse_name": "メイダイ",
-          "win_odds": 4.3,
+          "win_odds": 4.2,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024101268/37",
-          "horse_no": "6",
-          "horse_name": "カペラテソーロ",
-          "win_odds": 6.4,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024102250/7E",
           "horse_no": "2",
           "horse_name": "サトノエスパーダ",
-          "win_odds": 7.9,
-          "market_rank": 4
+          "win_odds": 5.2,
+          "market_rank": 3
         },
         {
-          "horse_id": "pw01dud102024102138/C5",
-          "horse_no": "10",
-          "horse_name": "ガガインフェルノ",
-          "win_odds": 10.0,
-          "market_rank": 5
+          "horse_id": "pw01dud102024101268/37",
+          "horse_no": "6",
+          "horse_name": "カペラテソーロ",
+          "win_odds": 5.7,
+          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024105769/5B",
           "horse_no": "12",
           "horse_name": "プレママドンナ",
-          "win_odds": 11.7,
-          "market_rank": 6
+          "win_odds": 10.9,
+          "market_rank": 5
         },
         {
-          "horse_id": "pw01dud102024106026/5A",
-          "horse_no": "11",
-          "horse_name": "ブレッシングロード",
-          "win_odds": 16.5,
-          "market_rank": 7
+          "horse_id": "pw01dud102024102138/C5",
+          "horse_no": "10",
+          "horse_name": "ガガインフェルノ",
+          "win_odds": 12.0,
+          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024102470/00",
           "horse_no": "3",
           "horse_name": "マイネルヘルリッヒ",
-          "win_odds": 20.6,
+          "win_odds": 30.2,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102024106026/5A",
+          "horse_no": "11",
+          "horse_name": "ブレッシングロード",
+          "win_odds": 30.9,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024105290/8B",
           "horse_no": "9",
           "horse_name": "ロードキャピタル",
-          "win_odds": 32.8,
+          "win_odds": 46.1,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102024101683/DC",
-          "horse_no": "5",
-          "horse_name": "ニシノメガミサマ",
-          "win_odds": 37.9,
-          "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102024103001/2E",
-          "horse_no": "16",
-          "horse_name": "セイウントレジャ",
-          "win_odds": 39.3,
-          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024105763/A9",
           "horse_no": "15",
           "horse_name": "コンフィアル",
           "win_odds": 56.0,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102024103001/2E",
+          "horse_no": "16",
+          "horse_name": "セイウントレジャ",
+          "win_odds": 63.0,
+          "market_rank": 11
+        },
+        {
+          "horse_id": "pw01dud102024101683/DC",
+          "horse_no": "5",
+          "horse_name": "ニシノメガミサマ",
+          "win_odds": 86.8,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024104432/84",
           "horse_no": "13",
           "horse_name": "ラブジェンヌ",
-          "win_odds": 60.5,
+          "win_odds": 142.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024106890/A0",
           "horse_no": "1",
           "horse_name": "コンクレデンツァ",
-          "win_odds": 77.3,
+          "win_odds": 173.7,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024103652/17",
           "horse_no": "7",
           "horse_name": "コスモフィデリタス",
-          "win_odds": 120.0,
+          "win_odds": 330.3,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024103175/9B",
           "horse_no": "4",
           "horse_name": "コックコート",
-          "win_odds": 166.8,
+          "win_odds": 340.6,
           "market_rank": 16
         }
       ]
@@ -1812,115 +1812,115 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605050420261219%2F67",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024106574/B9",
-          "horse_no": "7",
-          "horse_name": "ダンディゾン",
-          "win_odds": 2.9,
+          "horse_id": "pw01dud102024103550/00",
+          "horse_no": "16",
+          "horse_name": "ウイントレゾール",
+          "win_odds": 3.3,
           "market_rank": 1
         },
         {
-          "horse_id": "pw01dud102024106734/DB",
-          "horse_no": "9",
-          "horse_name": "レッドアブソルート",
-          "win_odds": 7.2,
+          "horse_id": "pw01dud102024106574/B9",
+          "horse_no": "7",
+          "horse_name": "ダンディゾン",
+          "win_odds": 4.2,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024103983/4D",
-          "horse_no": "4",
-          "horse_name": "ブラックバレル",
-          "win_odds": 8.7,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024107072/CD",
           "horse_no": "5",
           "horse_name": "マルゴ",
-          "win_odds": 8.9,
+          "win_odds": 7.3,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102024106734/DB",
+          "horse_no": "9",
+          "horse_name": "レッドアブソルート",
+          "win_odds": 8.5,
           "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102024103983/4D",
+          "horse_no": "4",
+          "horse_name": "ブラックバレル",
+          "win_odds": 11.1,
+          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024105172/20",
           "horse_no": "8",
           "horse_name": "サザンミコマレディ",
-          "win_odds": 10.0,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024101956/98",
-          "horse_no": "13",
-          "horse_name": "ワイズシリウス",
-          "win_odds": 12.3,
+          "win_odds": 12.4,
           "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102024103550/00",
-          "horse_no": "16",
-          "horse_name": "ウイントレゾール",
-          "win_odds": 12.5,
-          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024109021/E8",
           "horse_no": "1",
           "horse_name": "メガブーン",
-          "win_odds": 12.9,
-          "market_rank": 8
+          "win_odds": 15.0,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024107066/89",
           "horse_no": "15",
           "horse_name": "ルヴァンアレー",
-          "win_odds": 18.2,
+          "win_odds": 17.1,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024101956/98",
+          "horse_no": "13",
+          "horse_name": "ワイズシリウス",
+          "win_odds": 22.7,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024100501/56",
           "horse_no": "12",
           "horse_name": "エバーサニーサイド",
-          "win_odds": 29.0,
+          "win_odds": 38.8,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024106997/F6",
           "horse_no": "14",
           "horse_name": "クリュソス",
-          "win_odds": 34.8,
+          "win_odds": 47.5,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024102685/B1",
           "horse_no": "2",
           "horse_name": "アマランテ",
-          "win_odds": 38.7,
+          "win_odds": 50.1,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024107190/38",
           "horse_no": "6",
           "horse_name": "ミラコローサ",
-          "win_odds": 48.2,
+          "win_odds": 55.5,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024101043/76",
           "horse_no": "11",
           "horse_name": "タイキモンブラン",
-          "win_odds": 49.6,
+          "win_odds": 56.5,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024101853/0E",
           "horse_no": "3",
           "horse_name": "ジーティートリオン",
-          "win_odds": 59.5,
+          "win_odds": 74.5,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024104144/E7",
           "horse_no": "10",
           "horse_name": "クラール",
-          "win_odds": 100.6,
+          "win_odds": 117.1,
           "market_rank": 16
         }
       ]
@@ -1937,7 +1937,7 @@
           "horse_id": "pw01dud102024106523/F6",
           "horse_no": "10",
           "horse_name": "カントアンジェリコ",
-          "win_odds": 3.0,
+          "win_odds": 2.8,
           "market_rank": 1
         },
         {
@@ -1951,91 +1951,91 @@
           "horse_id": "pw01dud102024101285/FE",
           "horse_no": "2",
           "horse_name": "オベロンテソーロ",
-          "win_odds": 8.1,
+          "win_odds": 8.5,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024100066/00",
           "horse_no": "14",
           "horse_name": "ジェントルブリーズ",
-          "win_odds": 10.9,
+          "win_odds": 10.7,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102024105442/83",
-          "horse_no": "12",
-          "horse_name": "フィールブリスフル",
-          "win_odds": 11.9,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024105734/EC",
-          "horse_no": "4",
-          "horse_name": "ラディアントボンド",
-          "win_odds": 17.8,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024104677/65",
           "horse_no": "7",
           "horse_name": "ワイワイエンペラー",
-          "win_odds": 20.6,
-          "market_rank": 7
+          "win_odds": 13.4,
+          "market_rank": 5
         },
         {
-          "horse_id": "pw01dud102024100397/36",
-          "horse_no": "6",
-          "horse_name": "トーケンジンライム",
-          "win_odds": 26.0,
-          "market_rank": 8
+          "horse_id": "pw01dud102024105442/83",
+          "horse_no": "12",
+          "horse_name": "フィールブリスフル",
+          "win_odds": 15.7,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102024105734/EC",
+          "horse_no": "4",
+          "horse_name": "ラディアントボンド",
+          "win_odds": 19.4,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024105965/F1",
           "horse_no": "9",
           "horse_name": "トロワクロンヌ",
-          "win_odds": 28.5,
+          "win_odds": 23.2,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024101774/70",
+          "horse_no": "3",
+          "horse_name": "スリーブレイヴ",
+          "win_odds": 33.5,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024102215/7D",
           "horse_no": "8",
           "horse_name": "ルーラーインパクト",
-          "win_odds": 34.8,
+          "win_odds": 35.2,
           "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102024100397/36",
+          "horse_no": "6",
+          "horse_name": "トーケンジンライム",
+          "win_odds": 44.8,
+          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024106598/A5",
           "horse_no": "15",
           "horse_name": "タブラリウム",
-          "win_odds": 34.9,
-          "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102024101774/70",
-          "horse_no": "3",
-          "horse_name": "スリーブレイヴ",
-          "win_odds": 36.3,
+          "win_odds": 46.8,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024102589/4C",
           "horse_no": "1",
           "horse_name": "グコウイザン",
-          "win_odds": 47.0,
+          "win_odds": 59.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024106006/3A",
           "horse_no": "5",
           "horse_name": "アナザーサタディ",
-          "win_odds": 49.4,
+          "win_odds": 59.5,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024104379/B8",
           "horse_no": "11",
           "horse_name": "ダブルブル",
-          "win_odds": 64.3,
+          "win_odds": 82.5,
           "market_rank": 15
         }
       ]
@@ -2052,112 +2052,112 @@
           "horse_id": "pw01dud102024106370/8B",
           "horse_no": "4",
           "horse_name": "スプロケット",
-          "win_odds": 2.9,
+          "win_odds": 3.1,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024105108/62",
           "horse_no": "12",
           "horse_name": "シスタリーララ",
-          "win_odds": 4.0,
+          "win_odds": 3.8,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024106335/8A",
           "horse_no": "16",
           "horse_name": "ジョアサクリー",
-          "win_odds": 4.1,
+          "win_odds": 4.0,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024105791/F3",
           "horse_no": "7",
           "horse_name": "セラフィムボニータ",
-          "win_odds": 12.1,
+          "win_odds": 11.2,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024106119/D4",
           "horse_no": "10",
           "horse_name": "ゼフィール",
-          "win_odds": 12.5,
+          "win_odds": 14.9,
           "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024105928/0A",
-          "horse_no": "6",
-          "horse_name": "ソノルミネッセンス",
-          "win_odds": 17.3,
-          "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102024102569/2C",
-          "horse_no": "15",
-          "horse_name": "ブリリアントアイズ",
-          "win_odds": 28.2,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024105105/09",
-          "horse_no": "11",
-          "horse_name": "マグノリアキッス",
-          "win_odds": 31.3,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024101079/58",
           "horse_no": "9",
           "horse_name": "サマーグリーン",
-          "win_odds": 33.6,
-          "market_rank": 9
+          "win_odds": 21.6,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102024105928/0A",
+          "horse_no": "6",
+          "horse_name": "ソノルミネッセンス",
+          "win_odds": 24.7,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024102363/18",
           "horse_no": "8",
           "horse_name": "キョウエイナン",
-          "win_odds": 34.3,
+          "win_odds": 26.0,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024102569/2C",
+          "horse_no": "15",
+          "horse_name": "ブリリアントアイズ",
+          "win_odds": 26.9,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024105105/09",
+          "horse_no": "11",
+          "horse_name": "マグノリアキッス",
+          "win_odds": 35.7,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024105055/28",
           "horse_no": "13",
           "horse_name": "パラダイスイエロー",
-          "win_odds": 57.4,
+          "win_odds": 40.2,
           "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102024106837/65",
-          "horse_no": "5",
-          "horse_name": "ダンスチャフト",
-          "win_odds": 72.8,
-          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024104024/96",
           "horse_no": "2",
           "horse_name": "マーゴットミニョン",
-          "win_odds": 76.1,
-          "market_rank": 13
+          "win_odds": 67.9,
+          "market_rank": 12
         },
         {
-          "horse_id": "pw01dud102024106783/B8",
-          "horse_no": "1",
-          "horse_name": "キタノウインクル",
-          "win_odds": 78.4,
-          "market_rank": 14
+          "horse_id": "pw01dud102024106837/65",
+          "horse_no": "5",
+          "horse_name": "ダンスチャフト",
+          "win_odds": 75.2,
+          "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024102828/0C",
           "horse_no": "3",
           "horse_name": "モドゥットゥイオ",
-          "win_odds": 101.7,
+          "win_odds": 96.4,
+          "market_rank": 14
+        },
+        {
+          "horse_id": "pw01dud102024106783/B8",
+          "horse_no": "1",
+          "horse_name": "キタノウインクル",
+          "win_odds": 101.0,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024104041/5D",
           "horse_no": "14",
           "horse_name": "ジュールウールー",
-          "win_odds": 112.0,
+          "win_odds": 120.0,
           "market_rank": 16
         }
       ]
@@ -2174,112 +2174,112 @@
           "horse_id": "pw01dud102024101427/E6",
           "horse_no": "5",
           "horse_name": "レッドマウロア",
-          "win_odds": 2.0,
+          "win_odds": 1.6,
           "market_rank": 1
-        },
-        {
-          "horse_id": "pw01dud102024106221/7D",
-          "horse_no": "8",
-          "horse_name": "インヴィディア",
-          "win_odds": 6.9,
-          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024101772/8A",
           "horse_no": "6",
           "horse_name": "アイアムスグレモノ",
-          "win_odds": 8.2,
+          "win_odds": 7.6,
+          "market_rank": 2
+        },
+        {
+          "horse_id": "pw01dud102024106221/7D",
+          "horse_no": "8",
+          "horse_name": "インヴィディア",
+          "win_odds": 8.9,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024100249/9B",
           "horse_no": "12",
           "horse_name": "コルシカ",
-          "win_odds": 10.1,
+          "win_odds": 13.5,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024106511/00",
           "horse_no": "16",
           "horse_name": "ケープルグラン",
-          "win_odds": 14.8,
+          "win_odds": 16.4,
           "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024101684/4F",
-          "horse_no": "15",
-          "horse_name": "エコロガレル",
-          "win_odds": 17.7,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024102246/20",
           "horse_no": "3",
           "horse_name": "エプリダルジャン",
-          "win_odds": 17.9,
+          "win_odds": 22.2,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102024101684/4F",
+          "horse_no": "15",
+          "horse_name": "エコロガレル",
+          "win_odds": 24.2,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024102804/20",
           "horse_no": "11",
           "horse_name": "ニューマン",
-          "win_odds": 24.2,
+          "win_odds": 26.2,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024101876/87",
           "horse_no": "14",
           "horse_name": "ナムラダックス",
-          "win_odds": 25.7,
+          "win_odds": 30.5,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102024102042/F2",
-          "horse_no": "1",
-          "horse_name": "ジョンディミーレ",
-          "win_odds": 29.9,
-          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024101068/D5",
           "horse_no": "9",
           "horse_name": "ブロンクス",
-          "win_odds": 30.0,
+          "win_odds": 35.4,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102024102042/F2",
+          "horse_no": "1",
+          "horse_name": "ジョンディミーレ",
+          "win_odds": 48.8,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024100622/1A",
           "horse_no": "10",
           "horse_name": "エスアンヴィユ",
-          "win_odds": 49.4,
+          "win_odds": 57.8,
           "market_rank": 12
-        },
-        {
-          "horse_id": "pw01dud102024103844/4F",
-          "horse_no": "2",
-          "horse_name": "スキエンティア",
-          "win_odds": 56.6,
-          "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024101646/F5",
           "horse_no": "7",
           "horse_name": "マイネルクロカータ",
-          "win_odds": 68.0,
-          "market_rank": 14
+          "win_odds": 74.6,
+          "market_rank": 13
         },
         {
-          "horse_id": "pw01dud102024102085/8B",
-          "horse_no": "4",
-          "horse_name": "モッキンバード",
-          "win_odds": 109.0,
-          "market_rank": 15
+          "horse_id": "pw01dud102024103844/4F",
+          "horse_no": "2",
+          "horse_name": "スキエンティア",
+          "win_odds": 75.5,
+          "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024100060/4E",
           "horse_no": "13",
           "horse_name": "フォルミナンテ",
-          "win_odds": 110.4,
+          "win_odds": 140.8,
+          "market_rank": 15
+        },
+        {
+          "horse_id": "pw01dud102024102085/8B",
+          "horse_no": "4",
+          "horse_name": "モッキンバード",
+          "win_odds": 150.2,
           "market_rank": 16
         }
       ]
@@ -2296,112 +2296,112 @@
           "horse_id": "pw01dud102023103802/9D",
           "horse_no": "6",
           "horse_name": "ブーケドリス",
-          "win_odds": 3.8,
+          "win_odds": 3.4,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023100722/BF",
           "horse_no": "13",
           "horse_name": "マーガレットクレア",
-          "win_odds": 5.3,
+          "win_odds": 5.7,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102022102731/AE",
           "horse_no": "16",
           "horse_name": "チケットトゥヘブン",
-          "win_odds": 5.7,
+          "win_odds": 6.0,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102022103482/CD",
           "horse_no": "7",
           "horse_name": "ステラノヴァ",
-          "win_odds": 8.0,
+          "win_odds": 6.8,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102022104678/C0",
-          "horse_no": "3",
-          "horse_name": "エルムラント",
-          "win_odds": 11.0,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102022106818/A0",
-          "horse_no": "9",
-          "horse_name": "マイネルステラート",
-          "win_odds": 16.3,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102023107006/9D",
           "horse_no": "15",
           "horse_name": "パープルガーネット",
-          "win_odds": 17.7,
-          "market_rank": 7
+          "win_odds": 12.5,
+          "market_rank": 5
         },
         {
-          "horse_id": "pw01dud102022103846/1D",
-          "horse_no": "12",
-          "horse_name": "ショーモッシュ",
-          "win_odds": 19.0,
-          "market_rank": 8
+          "horse_id": "pw01dud102022104678/C0",
+          "horse_no": "3",
+          "horse_name": "エルムラント",
+          "win_odds": 14.0,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102022106818/A0",
+          "horse_no": "9",
+          "horse_name": "マイネルステラート",
+          "win_odds": 17.1,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102022100872/B4",
           "horse_no": "2",
           "horse_name": "シスター",
-          "win_odds": 20.0,
+          "win_odds": 20.6,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102022103846/1D",
+          "horse_no": "12",
+          "horse_name": "ショーモッシュ",
+          "win_odds": 23.1,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102022106669/01",
           "horse_no": "1",
           "horse_name": "パシーヴ",
-          "win_odds": 24.2,
+          "win_odds": 27.2,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102022104663/71",
           "horse_no": "11",
           "horse_name": "フロウアンドライム",
-          "win_odds": 28.4,
+          "win_odds": 28.7,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102022105909/45",
           "horse_no": "10",
           "horse_name": "アースミューズ",
-          "win_odds": 29.7,
+          "win_odds": 31.0,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102023105811/18",
           "horse_no": "4",
           "horse_name": "ハニーオーケストラ",
-          "win_odds": 32.5,
+          "win_odds": 32.1,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102020100074/FA",
           "horse_no": "14",
           "horse_name": "ネクストブレイク",
-          "win_odds": 47.4,
+          "win_odds": 65.0,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102023103320/E2",
           "horse_no": "5",
           "horse_name": "ヴェネチアンキング",
-          "win_odds": 56.0,
+          "win_odds": 71.8,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102022103326/08",
           "horse_no": "8",
           "horse_name": "ガールネクストドア",
-          "win_odds": 86.9,
+          "win_odds": 86.8,
           "market_rank": 16
         }
       ]
@@ -2418,56 +2418,56 @@
           "horse_id": "pw01dud102024106538/45",
           "horse_no": "4",
           "horse_name": "フィリオソラーレ",
-          "win_odds": 1.7,
+          "win_odds": 1.6,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024106473/15",
           "horse_no": "5",
           "horse_name": "レッドシーカー",
-          "win_odds": 4.9,
+          "win_odds": 5.6,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024103538/78",
-          "horse_no": "6",
-          "horse_name": "ラードンチェイス",
-          "win_odds": 7.4,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024108279/43",
           "horse_no": "7",
           "horse_name": "サトノフルーク",
-          "win_odds": 9.1,
-          "market_rank": 4
+          "win_odds": 7.4,
+          "market_rank": 3
         },
         {
-          "horse_id": "pw01dud102024105305/6B",
-          "horse_no": "8",
-          "horse_name": "スパリエーラ",
-          "win_odds": 10.8,
-          "market_rank": 5
+          "horse_id": "pw01dud102024103538/78",
+          "horse_no": "6",
+          "horse_name": "ラードンチェイス",
+          "win_odds": 8.3,
+          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024106404/18",
           "horse_no": "3",
           "horse_name": "トゥザファイナル",
-          "win_odds": 17.2,
+          "win_odds": 13.0,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102024105305/6B",
+          "horse_no": "8",
+          "horse_name": "スパリエーラ",
+          "win_odds": 13.3,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024105890/B1",
           "horse_no": "1",
           "horse_name": "アヴィアトーレ",
-          "win_odds": 19.9,
+          "win_odds": 21.1,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024107053/20",
           "horse_no": "2",
           "horse_name": "モンビスキュイ",
-          "win_odds": 50.9,
+          "win_odds": 52.8,
           "market_rank": 8
         }
       ]
@@ -2481,66 +2481,66 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0106202605051020261219%2FE5",
       "win_odds": [
         {
-          "horse_id": "pw01dud102023107258/35",
-          "horse_no": "1",
-          "horse_name": "シャローファースト",
-          "win_odds": 2.3,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102023105177/D3",
           "horse_no": "7",
           "horse_name": "タケルムサシ",
-          "win_odds": 2.6,
+          "win_odds": 2.5,
+          "market_rank": 1
+        },
+        {
+          "horse_id": "pw01dud102023107258/35",
+          "horse_no": "1",
+          "horse_name": "シャローファースト",
+          "win_odds": 2.7,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102022105258/CB",
           "horse_no": "9",
           "horse_name": "ホークライト",
-          "win_odds": 9.7,
+          "win_odds": 8.0,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102022103518/40",
           "horse_no": "5",
           "horse_name": "リラゲイル",
-          "win_odds": 10.6,
+          "win_odds": 11.4,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102019103728/1B",
           "horse_no": "4",
           "horse_name": "トクシースタローン",
-          "win_odds": 13.9,
+          "win_odds": 13.0,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102022101476/AB",
           "horse_no": "6",
           "horse_name": "ジェーケーボンバー",
-          "win_odds": 18.9,
+          "win_odds": 17.3,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102022102956/6F",
           "horse_no": "2",
           "horse_name": "エンマ",
-          "win_odds": 19.4,
+          "win_odds": 17.4,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102018100961/3F",
           "horse_no": "8",
           "horse_name": "スカイドゥエラー",
-          "win_odds": 23.0,
+          "win_odds": 20.3,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021105321/1B",
           "horse_no": "3",
           "horse_name": "エーデル",
-          "win_odds": 34.2,
+          "win_odds": 24.4,
           "market_rank": 9
         }
       ]
@@ -2557,112 +2557,112 @@
           "horse_id": "pw01dud102022105369/7F",
           "horse_no": "12",
           "horse_name": "ジョイフルニュース",
-          "win_odds": 2.5,
+          "win_odds": 2.2,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102022103205/44",
           "horse_no": "2",
           "horse_name": "エリカエクスプレス",
-          "win_odds": 4.8,
+          "win_odds": 5.2,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102023106810/94",
           "horse_no": "14",
           "horse_name": "マスターソアラ",
-          "win_odds": 10.3,
+          "win_odds": 10.5,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023106900/B5",
           "horse_no": "4",
           "horse_name": "タイセイボーグ",
-          "win_odds": 11.4,
+          "win_odds": 12.6,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102019105806/24",
-          "horse_no": "13",
-          "horse_name": "ドロップオブライト",
-          "win_odds": 13.5,
-          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102021105801/F0",
           "horse_no": "1",
           "horse_name": "ミアネーロ",
           "win_odds": 13.9,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102019105806/24",
+          "horse_no": "13",
+          "horse_name": "ドロップオブライト",
+          "win_odds": 16.2,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102022105157/27",
           "horse_no": "16",
           "horse_name": "ルージュソリテール",
-          "win_odds": 16.9,
+          "win_odds": 17.9,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102022106232/E8",
           "horse_no": "11",
           "horse_name": "ウイントワイライト",
-          "win_odds": 20.8,
+          "win_odds": 20.7,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102021103519/27",
-          "horse_no": "6",
-          "horse_name": "リラボニート",
-          "win_odds": 21.4,
-          "market_rank": 9
         },
         {
           "horse_id": "pw01dud102022105467/CA",
           "horse_no": "10",
           "horse_name": "マピュース",
-          "win_odds": 21.6,
+          "win_odds": 21.9,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102021103519/27",
+          "horse_no": "6",
+          "horse_name": "リラボニート",
+          "win_odds": 29.5,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102020102836/06",
           "horse_no": "8",
           "horse_name": "セフィロ",
-          "win_odds": 32.0,
+          "win_odds": 29.7,
           "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102022101412/7F",
-          "horse_no": "15",
-          "horse_name": "ワタシマツワ",
-          "win_odds": 41.0,
-          "market_rank": 12
-        },
-        {
-          "horse_id": "pw01dud102022105291/E6",
-          "horse_no": "5",
-          "horse_name": "ランフォーヴァウ",
-          "win_odds": 42.2,
-          "market_rank": 13
         },
         {
           "horse_id": "pw01dud102023106227/A3",
           "horse_no": "9",
           "horse_name": "ナムラコスモス",
-          "win_odds": 44.2,
+          "win_odds": 36.8,
+          "market_rank": 12
+        },
+        {
+          "horse_id": "pw01dud102022101412/7F",
+          "horse_no": "15",
+          "horse_name": "ワタシマツワ",
+          "win_odds": 38.4,
+          "market_rank": 13
+        },
+        {
+          "horse_id": "pw01dud102022105291/E6",
+          "horse_no": "5",
+          "horse_name": "ランフォーヴァウ",
+          "win_odds": 45.6,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102023104470/52",
           "horse_no": "7",
           "horse_name": "サキドリトッケン",
-          "win_odds": 75.6,
+          "win_odds": 75.0,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102021104434/C6",
           "horse_no": "3",
           "horse_name": "ワイドラトゥール",
-          "win_odds": 76.1,
+          "win_odds": 80.4,
           "market_rank": 16
         }
       ]
@@ -2679,112 +2679,112 @@
           "horse_id": "pw01dud102023110104/2D",
           "horse_no": "3",
           "horse_name": "エコロシード",
-          "win_odds": 2.2,
+          "win_odds": 2.1,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102022107082/C5",
           "horse_no": "7",
           "horse_name": "タイセイディアマン",
-          "win_odds": 4.2,
+          "win_odds": 5.0,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102021101468/F5",
-          "horse_no": "16",
-          "horse_name": "アリエスキング",
-          "win_odds": 12.3,
-          "market_rank": 3
-        },
-        {
-          "horse_id": "pw01dud102023100095/31",
-          "horse_no": "13",
-          "horse_name": "ビップムーラン",
-          "win_odds": 13.4,
-          "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102022105158/9A",
-          "horse_no": "9",
-          "horse_name": "チャロ",
-          "win_odds": 15.4,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102021106298/6E",
-          "horse_no": "1",
-          "horse_name": "モリノレッドスター",
-          "win_odds": 16.7,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102023103810/C7",
           "horse_no": "5",
           "horse_name": "キャッチアシーフ",
-          "win_odds": 16.8,
+          "win_odds": 11.7,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102021106298/6E",
+          "horse_no": "1",
+          "horse_name": "モリノレッドスター",
+          "win_odds": 12.7,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102021101468/F5",
+          "horse_no": "16",
+          "horse_name": "アリエスキング",
+          "win_odds": 12.9,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102023100095/31",
+          "horse_no": "13",
+          "horse_name": "ビップムーラン",
+          "win_odds": 14.2,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102022105158/9A",
+          "horse_no": "9",
+          "horse_name": "チャロ",
+          "win_odds": 14.3,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102022106261/A5",
           "horse_no": "11",
           "horse_name": "タッカージーティー",
-          "win_odds": 21.7,
+          "win_odds": 22.8,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021103706/20",
           "horse_no": "8",
           "horse_name": "アルジェンタージョ",
-          "win_odds": 27.3,
+          "win_odds": 31.5,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102023103860/17",
-          "horse_no": "15",
-          "horse_name": "フィールマイプラン",
-          "win_odds": 33.1,
-          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102021107173/CD",
           "horse_no": "6",
           "horse_name": "オオナミコナミ",
-          "win_odds": 33.3,
+          "win_odds": 31.6,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102023103860/17",
+          "horse_no": "15",
+          "horse_name": "フィールマイプラン",
+          "win_odds": 33.6,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102022106568/5D",
           "horse_no": "12",
           "horse_name": "ドナカルナバル",
-          "win_odds": 35.3,
+          "win_odds": 38.7,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102021106066/F6",
           "horse_no": "2",
           "horse_name": "メッエフアパラ",
-          "win_odds": 52.1,
+          "win_odds": 52.5,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102022106999/C4",
           "horse_no": "14",
           "horse_name": "ニシノクードクール",
-          "win_odds": 57.2,
+          "win_odds": 78.4,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102022107254/DD",
           "horse_no": "10",
           "horse_name": "エンプレスフレーム",
-          "win_odds": 99.4,
+          "win_odds": 110.1,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102023101542/6C",
           "horse_no": "4",
           "horse_name": "サザンウォリアー",
-          "win_odds": 115.6,
+          "win_odds": 128.9,
           "market_rank": 16
         }
       ]
@@ -2801,112 +2801,112 @@
           "horse_id": "pw01dud102024100726/17",
           "horse_no": "4",
           "horse_name": "ムーンパッセ",
-          "win_odds": 2.1,
+          "win_odds": 1.9,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024100466/C4",
           "horse_no": "1",
           "horse_name": "レイティス",
-          "win_odds": 4.1,
+          "win_odds": 4.3,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024106586/AF",
-          "horse_no": "16",
-          "horse_name": "フィオッコローザ",
-          "win_odds": 7.9,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024106296/2C",
           "horse_no": "12",
           "horse_name": "テーオーダーウィン",
-          "win_odds": 8.1,
+          "win_odds": 5.0,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102024106586/AF",
+          "horse_no": "16",
+          "horse_name": "フィオッコローザ",
+          "win_odds": 8.9,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024103353/F7",
           "horse_no": "6",
           "horse_name": "インユアスカイ",
-          "win_odds": 16.1,
+          "win_odds": 14.4,
           "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024106517/B2",
-          "horse_no": "5",
-          "horse_name": "スティルラブハー",
-          "win_odds": 21.5,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024106421/DF",
           "horse_no": "14",
           "horse_name": "ヴィルダースヴィル",
-          "win_odds": 22.6,
-          "market_rank": 7
+          "win_odds": 27.5,
+          "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102024107227/1E",
-          "horse_no": "10",
-          "horse_name": "ルクシエル",
-          "win_odds": 38.2,
-          "market_rank": 8
+          "horse_id": "pw01dud102024106517/B2",
+          "horse_no": "5",
+          "horse_name": "スティルラブハー",
+          "win_odds": 27.7,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024103847/A8",
           "horse_no": "7",
           "horse_name": "カルネアデス",
-          "win_odds": 42.2,
+          "win_odds": 71.5,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024107227/1E",
+          "horse_no": "10",
+          "horse_name": "ルクシエル",
+          "win_odds": 92.5,
           "market_rank": 9
         },
         {
-          "horse_id": "pw01dud102024100356/83",
-          "horse_no": "13",
-          "horse_name": "ノーブルヴィジョン",
-          "win_odds": 43.6,
+          "horse_id": "pw01dud102024102999/20",
+          "horse_no": "9",
+          "horse_name": "ダイシンレジウス",
+          "win_odds": 103.4,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024105210/0B",
           "horse_no": "15",
           "horse_name": "ユウスカイ",
-          "win_odds": 59.1,
+          "win_odds": 122.4,
           "market_rank": 11
         },
         {
-          "horse_id": "pw01dud102024102999/20",
-          "horse_no": "9",
-          "horse_name": "ダイシンレジウス",
-          "win_odds": 61.6,
+          "horse_id": "pw01dud102024100356/83",
+          "horse_no": "13",
+          "horse_name": "ノーブルヴィジョン",
+          "win_odds": 135.0,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024101298/67",
           "horse_no": "11",
           "horse_name": "ルクスラモン",
-          "win_odds": 66.1,
+          "win_odds": 273.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024102367/E4",
           "horse_no": "2",
           "horse_name": "テンカ",
-          "win_odds": 75.8,
+          "win_odds": 339.8,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024100036/D0",
           "horse_no": "8",
           "horse_name": "エルタワー",
-          "win_odds": 107.2,
+          "win_odds": 350.8,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024104619/EB",
           "horse_no": "3",
           "horse_name": "キングゴールド",
-          "win_odds": 179.0,
+          "win_odds": 664.6,
           "market_rank": 16
         }
       ]
@@ -2920,115 +2920,115 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605050220261219%2FDB",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024108191/9A",
-          "horse_no": "4",
-          "horse_name": "インワンズブラッド",
-          "win_odds": 4.1,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102024105142/F0",
           "horse_no": "13",
           "horse_name": "フライウィズユー",
-          "win_odds": 4.6,
-          "market_rank": 2
+          "win_odds": 3.8,
+          "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024106294/46",
           "horse_no": "14",
           "horse_name": "アレオクール",
-          "win_odds": 7.3,
+          "win_odds": 5.1,
+          "market_rank": 2
+        },
+        {
+          "horse_id": "pw01dud102024101153/B7",
+          "horse_no": "8",
+          "horse_name": "リボンロゼッタ",
+          "win_odds": 5.4,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024100623/8D",
           "horse_no": "9",
           "horse_name": "ヴィシュヌ",
-          "win_odds": 7.7,
+          "win_odds": 5.9,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102024101153/B7",
-          "horse_no": "8",
-          "horse_name": "リボンロゼッタ",
-          "win_odds": 10.9,
-          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024105886/53",
           "horse_no": "6",
           "horse_name": "ジャストワナフライ",
-          "win_odds": 12.5,
+          "win_odds": 11.4,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102024108191/9A",
+          "horse_no": "4",
+          "horse_name": "インワンズブラッド",
+          "win_odds": 12.8,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024102172/53",
           "horse_no": "3",
           "horse_name": "マッセート",
-          "win_odds": 13.0,
+          "win_odds": 13.3,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024104182/41",
           "horse_no": "15",
           "horse_name": "スターオブザイヤー",
-          "win_odds": 14.7,
+          "win_odds": 13.8,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102024104399/D8",
-          "horse_no": "16",
-          "horse_name": "ウインガウェイン",
-          "win_odds": 24.6,
-          "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024102958/6D",
           "horse_no": "10",
           "horse_name": "ロンリーマン",
-          "win_odds": 25.5,
-          "market_rank": 10
+          "win_odds": 24.0,
+          "market_rank": 9
         },
         {
-          "horse_id": "pw01dud102024101989/21",
-          "horse_no": "11",
-          "horse_name": "ヴィヴィアンリーチ",
-          "win_odds": 29.6,
-          "market_rank": 11
+          "horse_id": "pw01dud102024104399/D8",
+          "horse_no": "16",
+          "horse_name": "ウインガウェイン",
+          "win_odds": 48.1,
+          "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024102868/4C",
           "horse_no": "12",
           "horse_name": "プラナベルデ",
-          "win_odds": 39.2,
-          "market_rank": 12
+          "win_odds": 54.8,
+          "market_rank": 11
         },
         {
-          "horse_id": "pw01dud102024108302/DF",
-          "horse_no": "2",
-          "horse_name": "オーシンヒマワリ",
-          "win_odds": 40.2,
-          "market_rank": 13
+          "horse_id": "pw01dud102024101989/21",
+          "horse_no": "11",
+          "horse_name": "ヴィヴィアンリーチ",
+          "win_odds": 56.9,
+          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024103241/D0",
           "horse_no": "5",
           "horse_name": "ジョワイエトワール",
-          "win_odds": 52.9,
+          "win_odds": 71.8,
+          "market_rank": 13
+        },
+        {
+          "horse_id": "pw01dud102024108302/DF",
+          "horse_no": "2",
+          "horse_name": "オーシンヒマワリ",
+          "win_odds": 96.6,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024102541/74",
           "horse_no": "1",
           "horse_name": "ワンダープレマ",
-          "win_odds": 65.0,
+          "win_odds": 139.0,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024104682/36",
           "horse_no": "7",
           "horse_name": "ヴァシロピタ",
-          "win_odds": 65.5,
+          "win_odds": 305.2,
           "market_rank": 16
         }
       ]
@@ -3045,105 +3045,105 @@
           "horse_id": "pw01dud102024104689/5B",
           "horse_no": "14",
           "horse_name": "タイセイアレグロ",
-          "win_odds": 4.5,
+          "win_odds": 2.2,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024106174/F5",
           "horse_no": "1",
           "horse_name": "メイワモットキラリ",
-          "win_odds": 4.6,
+          "win_odds": 3.6,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024105011/1C",
           "horse_no": "4",
           "horse_name": "キタノライコウ",
-          "win_odds": 6.4,
+          "win_odds": 5.8,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024105854/3D",
           "horse_no": "8",
           "horse_name": "リベロスピリット",
-          "win_odds": 8.0,
+          "win_odds": 7.9,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024102708/BB",
           "horse_no": "5",
           "horse_name": "テクノロージア",
-          "win_odds": 10.1,
+          "win_odds": 19.1,
           "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102024103402/65",
-          "horse_no": "3",
-          "horse_name": "ジェントル",
-          "win_odds": 11.4,
-          "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102024102224/1A",
-          "horse_no": "10",
-          "horse_name": "ローザセレステ",
-          "win_odds": 12.8,
-          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024100499/4D",
           "horse_no": "13",
           "horse_name": "アルギエバ",
-          "win_odds": 13.9,
-          "market_rank": 8
+          "win_odds": 19.6,
+          "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102024106656/B0",
-          "horse_no": "12",
-          "horse_name": "ダルマパワー",
-          "win_odds": 19.5,
-          "market_rank": 9
+          "horse_id": "pw01dud102024103402/65",
+          "horse_no": "3",
+          "horse_name": "ジェントル",
+          "win_odds": 37.3,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102024102224/1A",
+          "horse_no": "10",
+          "horse_name": "ローザセレステ",
+          "win_odds": 38.8,
+          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024107201/4C",
           "horse_no": "11",
           "horse_name": "ウィモウェ",
-          "win_odds": 26.2,
+          "win_odds": 43.3,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024106656/B0",
+          "horse_no": "12",
+          "horse_name": "ダルマパワー",
+          "win_odds": 47.0,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024100411/35",
           "horse_no": "2",
           "horse_name": "スナークゴーギャン",
-          "win_odds": 26.7,
+          "win_odds": 106.5,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024104443/07",
           "horse_no": "6",
           "horse_name": "カクエイ",
-          "win_odds": 48.0,
+          "win_odds": 158.9,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024100413/1B",
           "horse_no": "7",
           "horse_name": "シグナルカード",
-          "win_odds": 50.3,
+          "win_odds": 176.5,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024105551/51",
           "horse_no": "9",
           "horse_name": "ベヒル",
-          "win_odds": 52.8,
+          "win_odds": 232.8,
           "market_rank": 14
         },
         {
           "horse_id": "pw01dud102024105499/F8",
           "horse_no": "15",
           "horse_name": "ゴルトシェーン",
-          "win_odds": 94.3,
+          "win_odds": 344.4,
           "market_rank": 15
         }
       ]
@@ -3160,98 +3160,98 @@
           "horse_id": "pw01dud102021105455/48",
           "horse_no": "3",
           "horse_name": "アルマーザアミール",
-          "win_odds": 4.3,
+          "win_odds": 4.5,
           "market_rank": 1
-        },
-        {
-          "horse_id": "pw01dud102021105477/4E",
-          "horse_no": "8",
-          "horse_name": "ハーバーライト",
-          "win_odds": 5.1,
-          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102019100549/7F",
           "horse_no": "13",
           "horse_name": "タガノバルコス",
-          "win_odds": 6.6,
-          "market_rank": 3
+          "win_odds": 4.6,
+          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102021100148/53",
           "horse_no": "4",
           "horse_name": "ロードオールライト",
-          "win_odds": 8.0,
+          "win_odds": 4.8,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102021105477/4E",
+          "horse_no": "8",
+          "horse_name": "ハーバーライト",
+          "win_odds": 8.3,
           "market_rank": 4
         },
         {
-          "horse_id": "pw01dud102022101203/80",
-          "horse_no": "7",
-          "horse_name": "ゲレル",
-          "win_odds": 9.7,
+          "horse_id": "pw01dud102019105197/D0",
+          "horse_no": "12",
+          "horse_name": "ブラックシールド",
+          "win_odds": 10.5,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102022102738/D3",
           "horse_no": "9",
           "horse_name": "エーオーキング",
-          "win_odds": 11.7,
+          "win_odds": 12.1,
           "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102019105197/D0",
-          "horse_no": "12",
-          "horse_name": "ブラックシールド",
-          "win_odds": 13.2,
+          "horse_id": "pw01dud102022101203/80",
+          "horse_no": "7",
+          "horse_name": "ゲレル",
+          "win_odds": 14.0,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102019100741/49",
           "horse_no": "11",
           "horse_name": "コスモゴレアドール",
-          "win_odds": 14.1,
+          "win_odds": 15.9,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021104669/97",
           "horse_no": "1",
           "horse_name": "サマーアゲイン",
-          "win_odds": 15.4,
+          "win_odds": 20.1,
           "market_rank": 9
-        },
-        {
-          "horse_id": "pw01dud102019101889/41",
-          "horse_no": "6",
-          "horse_name": "コンバスチョン",
-          "win_odds": 25.4,
-          "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102019103100/3D",
-          "horse_no": "10",
-          "horse_name": "サルサロッサ",
-          "win_odds": 25.4,
-          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102021105335/F7",
           "horse_no": "14",
           "horse_name": "トーアマリシテン",
-          "win_odds": 25.5,
+          "win_odds": 25.3,
+          "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102019101889/41",
+          "horse_no": "6",
+          "horse_name": "コンバスチョン",
+          "win_odds": 27.7,
+          "market_rank": 11
+        },
+        {
+          "horse_id": "pw01dud102019103100/3D",
+          "horse_no": "10",
+          "horse_name": "サルサロッサ",
+          "win_odds": 47.6,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102021106965/3C",
           "horse_no": "2",
           "horse_name": "アルヴィア",
-          "win_odds": 46.0,
+          "win_odds": 51.0,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102021103578/14",
           "horse_no": "5",
           "horse_name": "ビーンスターク",
-          "win_odds": 76.6,
+          "win_odds": 66.0,
           "market_rank": 14
         }
       ]
@@ -3265,101 +3265,101 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605050520261219%2FFA",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024106038/50",
-          "horse_no": "6",
-          "horse_name": "ベルオナチュレル",
-          "win_odds": 2.1,
+          "horse_id": "pw01dud102024106036/6A",
+          "horse_no": "5",
+          "horse_name": "ミクニエンプレス",
+          "win_odds": 3.3,
           "market_rank": 1
         },
         {
-          "horse_id": "pw01dud102024106691/B1",
-          "horse_no": "3",
-          "horse_name": "カッチーニ",
-          "win_odds": 6.4,
+          "horse_id": "pw01dud102024106038/50",
+          "horse_no": "6",
+          "horse_name": "ベルオナチュレル",
+          "win_odds": 3.7,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024100446/A4",
           "horse_no": "11",
           "horse_name": "ヴァイスクレスト",
-          "win_odds": 7.2,
+          "win_odds": 6.1,
           "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102024106691/B1",
+          "horse_no": "3",
+          "horse_name": "カッチーニ",
+          "win_odds": 8.6,
+          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024101593/BB",
           "horse_no": "13",
           "horse_name": "エイシンリュイール",
-          "win_odds": 13.9,
-          "market_rank": 4
+          "win_odds": 13.7,
+          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024106710/EF",
           "horse_no": "1",
           "horse_name": "ラグーナロサ",
-          "win_odds": 14.9,
-          "market_rank": 5
+          "win_odds": 16.5,
+          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024105778/F8",
           "horse_no": "14",
           "horse_name": "エバーフラッシュ",
-          "win_odds": 16.5,
-          "market_rank": 6
+          "win_odds": 16.6,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024102289/B9",
           "horse_no": "9",
           "horse_name": "ミッキーペンダント",
-          "win_odds": 17.4,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024106036/6A",
-          "horse_no": "5",
-          "horse_name": "ミクニエンプレス",
-          "win_odds": 17.7,
+          "win_odds": 17.8,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102024104718/A9",
-          "horse_no": "8",
-          "horse_name": "ジェニードール",
-          "win_odds": 20.9,
-          "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024104863/EB",
           "horse_no": "10",
           "horse_name": "アイワナビーア",
-          "win_odds": 21.9,
+          "win_odds": 20.3,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024104718/A9",
+          "horse_no": "8",
+          "horse_name": "ジェニードール",
+          "win_odds": 27.6,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024103026/8D",
           "horse_no": "12",
           "horse_name": "ゴッドアマルフィ",
-          "win_odds": 32.4,
+          "win_odds": 44.7,
           "market_rank": 11
         },
         {
-          "horse_id": "pw01dud102024105921/E5",
-          "horse_no": "2",
-          "horse_name": "イミセリノス",
-          "win_odds": 45.7,
+          "horse_id": "pw01dud102024104850/82",
+          "horse_no": "4",
+          "horse_name": "ナムラナニー",
+          "win_odds": 53.0,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024105761/C3",
           "horse_no": "7",
           "horse_name": "エトルリア",
-          "win_odds": 46.1,
+          "win_odds": 53.5,
           "market_rank": 13
         },
         {
-          "horse_id": "pw01dud102024104850/82",
-          "horse_no": "4",
-          "horse_name": "ナムラナニー",
-          "win_odds": 48.3,
+          "horse_id": "pw01dud102024105921/E5",
+          "horse_no": "2",
+          "horse_name": "イミセリノス",
+          "win_odds": 56.4,
           "market_rank": 14
         }
       ]
@@ -3376,84 +3376,84 @@
           "horse_id": "pw01dud102024106764/0B",
           "horse_no": "1",
           "horse_name": "サンパレイユ",
-          "win_odds": 3.0,
+          "win_odds": 2.3,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102024104291/0F",
           "horse_no": "2",
           "horse_name": "リサーガム",
-          "win_odds": 3.4,
+          "win_odds": 4.0,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024103756/14",
           "horse_no": "7",
           "horse_name": "イージーピージー",
-          "win_odds": 6.4,
+          "win_odds": 8.1,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024102338/27",
           "horse_no": "8",
           "horse_name": "エクラシャルム",
-          "win_odds": 8.8,
+          "win_odds": 10.3,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024106353/C4",
           "horse_no": "4",
           "horse_name": "ディナンドリー",
-          "win_odds": 12.0,
+          "win_odds": 15.0,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024101075/8C",
           "horse_no": "9",
           "horse_name": "スマートピークス",
-          "win_odds": 16.7,
+          "win_odds": 16.2,
           "market_rank": 6
-        },
-        {
-          "horse_id": "pw01dud102024102475/3F",
-          "horse_no": "12",
-          "horse_name": "フォールライン",
-          "win_odds": 16.7,
-          "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024104950/B3",
-          "horse_no": "5",
-          "horse_name": "キャディクラシコ",
-          "win_odds": 21.3,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024102174/39",
           "horse_no": "6",
           "horse_name": "タイキブルーイエン",
-          "win_odds": 21.8,
+          "win_odds": 18.0,
+          "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102024102475/3F",
+          "horse_no": "12",
+          "horse_name": "フォールライン",
+          "win_odds": 19.0,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024104950/B3",
+          "horse_no": "5",
+          "horse_name": "キャディクラシコ",
+          "win_odds": 23.4,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024104250/5C",
           "horse_no": "10",
           "horse_name": "パパラッチ",
-          "win_odds": 34.0,
+          "win_odds": 24.4,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024101578/DA",
           "horse_no": "11",
           "horse_name": "ジュビリー",
-          "win_odds": 53.8,
+          "win_odds": 43.2,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024102934/81",
           "horse_no": "3",
           "horse_name": "ウィザードビルド",
-          "win_odds": 54.7,
+          "win_odds": 61.1,
           "market_rank": 12
         }
       ]
@@ -3467,129 +3467,129 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605050720261219%2F64",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024106675/5D",
-          "horse_no": "14",
-          "horse_name": "ラッキースパークル",
-          "win_odds": 2.3,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102024106201/5D",
           "horse_no": "6",
           "horse_name": "ゼヴィウス",
-          "win_odds": 3.6,
+          "win_odds": 2.1,
+          "market_rank": 1
+        },
+        {
+          "horse_id": "pw01dud102024106675/5D",
+          "horse_no": "14",
+          "horse_name": "ラッキースパークル",
+          "win_odds": 3.2,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102024106495/1B",
-          "horse_no": "11",
-          "horse_name": "エイカイコールマン",
-          "win_odds": 7.5,
-          "market_rank": 3
-        },
-        {
-          "horse_id": "pw01dud102024108253/71",
-          "horse_no": "15",
-          "horse_name": "ニューイントリーグ",
-          "win_odds": 9.7,
-          "market_rank": 4
         },
         {
           "horse_id": "pw01dud102024105269/66",
           "horse_no": "17",
           "horse_name": "ロードムーブオン",
-          "win_odds": 11.8,
+          "win_odds": 11.0,
+          "market_rank": 3
+        },
+        {
+          "horse_id": "pw01dud102024106495/1B",
+          "horse_no": "11",
+          "horse_name": "エイカイコールマン",
+          "win_odds": 11.1,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102024108253/71",
+          "horse_no": "15",
+          "horse_name": "ニューイントリーグ",
+          "win_odds": 13.2,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024108020/86",
           "horse_no": "8",
           "horse_name": "ドナズエクリプス",
-          "win_odds": 16.6,
+          "win_odds": 19.5,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102024103459/DA",
           "horse_no": "12",
           "horse_name": "フューチャー",
-          "win_odds": 22.9,
+          "win_odds": 25.3,
           "market_rank": 7
-        },
-        {
-          "horse_id": "pw01dud102024107019/92",
-          "horse_no": "3",
-          "horse_name": "セブンサークル",
-          "win_odds": 48.4,
-          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024106885/CF",
           "horse_no": "13",
           "horse_name": "キュールエポルト",
-          "win_odds": 53.3,
-          "market_rank": 9
+          "win_odds": 53.9,
+          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102024103382/B4",
           "horse_no": "2",
           "horse_name": "タガノフリアン",
-          "win_odds": 55.7,
+          "win_odds": 55.9,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102024107019/92",
+          "horse_no": "3",
+          "horse_name": "セブンサークル",
+          "win_odds": 65.6,
           "market_rank": 10
         },
         {
           "horse_id": "pw01dud102024101058/C5",
           "horse_no": "1",
           "horse_name": "ランドジャイアンツ",
-          "win_odds": 69.6,
+          "win_odds": 66.2,
           "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102024106324/07",
-          "horse_no": "10",
-          "horse_name": "ルクスグレイス",
-          "win_odds": 74.0,
-          "market_rank": 12
         },
         {
           "horse_id": "pw01dud102024103990/04",
           "horse_no": "16",
           "horse_name": "ヒグマドン",
-          "win_odds": 85.8,
+          "win_odds": 70.8,
+          "market_rank": 12
+        },
+        {
+          "horse_id": "pw01dud102024106324/07",
+          "horse_no": "10",
+          "horse_name": "ルクスグレイス",
+          "win_odds": 77.2,
           "market_rank": 13
         },
         {
           "horse_id": "pw01dud102024101780/B4",
           "horse_no": "18",
           "horse_name": "インディゴアワー",
-          "win_odds": 91.6,
+          "win_odds": 104.1,
           "market_rank": 14
-        },
-        {
-          "horse_id": "pw01dud102024101276/61",
-          "horse_no": "7",
-          "horse_name": "サターンテソーロ",
-          "win_odds": 113.4,
-          "market_rank": 15
         },
         {
           "horse_id": "pw01dud102024104700/01",
           "horse_no": "5",
           "horse_name": "ダブルブロッサム",
-          "win_odds": 119.2,
+          "win_odds": 127.7,
+          "market_rank": 15
+        },
+        {
+          "horse_id": "pw01dud102024101276/61",
+          "horse_no": "7",
+          "horse_name": "サターンテソーロ",
+          "win_odds": 134.8,
           "market_rank": 16
         },
         {
           "horse_id": "pw01dud102024102909/90",
           "horse_no": "9",
           "horse_name": "ジーエゴイスト",
-          "win_odds": 148.7,
+          "win_odds": 154.2,
           "market_rank": 17
         },
         {
           "horse_id": "pw01dud102024104196/1D",
           "horse_no": "4",
           "horse_name": "スペクトリオン",
-          "win_odds": 170.7,
+          "win_odds": 200.2,
           "market_rank": 18
         }
       ]
@@ -3606,70 +3606,70 @@
           "horse_id": "pw01dud102023105041/C0",
           "horse_no": "5",
           "horse_name": "ココロヅヨサ",
-          "win_odds": 4.2,
+          "win_odds": 2.3,
           "market_rank": 1
-        },
-        {
-          "horse_id": "pw01dud102023105342/C6",
-          "horse_no": "1",
-          "horse_name": "ゲタリア",
-          "win_odds": 4.4,
-          "market_rank": 2
         },
         {
           "horse_id": "pw01dud102022105006/33",
           "horse_no": "4",
           "horse_name": "アメリカンバー",
-          "win_odds": 5.7,
-          "market_rank": 3
+          "win_odds": 4.9,
+          "market_rank": 2
         },
         {
-          "horse_id": "pw01dud102023106172/83",
-          "horse_no": "9",
-          "horse_name": "クラックショット",
-          "win_odds": 6.4,
-          "market_rank": 4
+          "horse_id": "pw01dud102023105342/C6",
+          "horse_no": "1",
+          "horse_name": "ゲタリア",
+          "win_odds": 6.6,
+          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023102810/D8",
           "horse_no": "10",
           "horse_name": "エチゴドラゴン",
-          "win_odds": 6.4,
+          "win_odds": 8.0,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102023106172/83",
+          "horse_no": "9",
+          "horse_name": "クラックショット",
+          "win_odds": 8.8,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102023105340/E0",
           "horse_no": "7",
           "horse_name": "レッドフレーザー",
-          "win_odds": 7.8,
+          "win_odds": 9.4,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102019104261/30",
           "horse_no": "8",
           "horse_name": "メイショウオグマ",
-          "win_odds": 13.2,
+          "win_odds": 17.9,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102022104649/03",
           "horse_no": "3",
           "horse_name": "インターポーザー",
-          "win_odds": 21.1,
+          "win_odds": 30.7,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021106370/E7",
           "horse_no": "6",
           "horse_name": "チェイスザウィンド",
-          "win_odds": 35.9,
+          "win_odds": 41.7,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102023104395/80",
           "horse_no": "2",
           "horse_name": "レッドホット",
-          "win_odds": 40.8,
+          "win_odds": 44.4,
           "market_rank": 10
         }
       ]
@@ -3683,87 +3683,87 @@
       "source_url": "https://www.jra.go.jp/JRADB/accessD.html?CNAME=pw01dde0109202605050920261219%2FCE",
       "win_odds": [
         {
-          "horse_id": "pw01dud102024106275/99",
-          "horse_no": "8",
-          "horse_name": "エピドゥブレ",
-          "win_odds": 3.2,
-          "market_rank": 1
-        },
-        {
           "horse_id": "pw01dud102024107155/37",
           "horse_no": "1",
           "horse_name": "サンライズレガシー",
-          "win_odds": 4.5,
+          "win_odds": 4.1,
+          "market_rank": 1
+        },
+        {
+          "horse_id": "pw01dud102024106275/99",
+          "horse_no": "8",
+          "horse_name": "エピドゥブレ",
+          "win_odds": 4.1,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102024108214/A4",
           "horse_no": "5",
           "horse_name": "ストライクアロー",
-          "win_odds": 8.0,
+          "win_odds": 6.3,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102024100431/55",
           "horse_no": "12",
           "horse_name": "ユイノリュウギ",
-          "win_odds": 8.2,
+          "win_odds": 8.9,
           "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102024106409/57",
-          "horse_no": "10",
-          "horse_name": "デュランバローズ",
-          "win_odds": 9.9,
-          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024109095/24",
           "horse_no": "11",
           "horse_name": "チュウワアーチ",
-          "win_odds": 10.9,
-          "market_rank": 6
+          "win_odds": 9.8,
+          "market_rank": 5
         },
         {
           "horse_id": "pw01dud102024108321/8C",
           "horse_no": "6",
           "horse_name": "リーチツモドライチ",
-          "win_odds": 13.1,
-          "market_rank": 7
+          "win_odds": 10.7,
+          "market_rank": 6
         },
         {
-          "horse_id": "pw01dud102024103428/37",
-          "horse_no": "9",
-          "horse_name": "ヤマニンガルブ",
-          "win_odds": 13.2,
-          "market_rank": 8
+          "horse_id": "pw01dud102024106409/57",
+          "horse_no": "10",
+          "horse_name": "デュランバローズ",
+          "win_odds": 11.7,
+          "market_rank": 7
         },
         {
           "horse_id": "pw01dud102024102598/E9",
           "horse_no": "4",
           "horse_name": "ワンダーマーベル",
           "win_odds": 15.4,
+          "market_rank": 8
+        },
+        {
+          "horse_id": "pw01dud102024103428/37",
+          "horse_no": "9",
+          "horse_name": "ヤマニンガルブ",
+          "win_odds": 16.7,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102024102951/48",
           "horse_no": "3",
           "horse_name": "ニシノマサムネ",
-          "win_odds": 24.2,
+          "win_odds": 23.5,
           "market_rank": 10
-        },
-        {
-          "horse_id": "pw01dud102024104573/68",
-          "horse_no": "2",
-          "horse_name": "ティエルニート",
-          "win_odds": 59.8,
-          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102024107319/25",
           "horse_no": "7",
           "horse_name": "エコロヴァルド",
-          "win_odds": 67.1,
+          "win_odds": 27.5,
+          "market_rank": 11
+        },
+        {
+          "horse_id": "pw01dud102024104573/68",
+          "horse_no": "2",
+          "horse_name": "ティエルニート",
+          "win_odds": 57.0,
           "market_rank": 12
         }
       ]
@@ -3787,56 +3787,56 @@
           "horse_id": "pw01dud102022105068/79",
           "horse_no": "3",
           "horse_name": "メディテラニアン",
-          "win_odds": 4.4,
+          "win_odds": 4.0,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102023106560/51",
           "horse_no": "9",
           "horse_name": "メイショウナルカミ",
-          "win_odds": 6.4,
+          "win_odds": 7.1,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102022101601/5E",
           "horse_no": "1",
           "horse_name": "ニュークレド",
-          "win_odds": 7.8,
+          "win_odds": 8.4,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102022104627/FD",
           "horse_no": "2",
           "horse_name": "シホノペルフェット",
-          "win_odds": 10.0,
+          "win_odds": 9.4,
           "market_rank": 5
         },
         {
           "horse_id": "pw01dud102021102988/F9",
           "horse_no": "4",
           "horse_name": "スズカミエール",
-          "win_odds": 25.0,
+          "win_odds": 29.7,
           "market_rank": 6
         },
         {
           "horse_id": "pw01dud102021103821/32",
           "horse_no": "6",
           "horse_name": "ハイディージェン",
-          "win_odds": 31.2,
+          "win_odds": 43.4,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102021105285/16",
           "horse_no": "8",
           "horse_name": "ライフセービング",
-          "win_odds": 38.4,
+          "win_odds": 47.3,
           "market_rank": 8
         },
         {
           "horse_id": "pw01dud102021101554/4A",
           "horse_no": "5",
           "horse_name": "アルベリック",
-          "win_odds": 96.8,
+          "win_odds": 98.9,
           "market_rank": 9
         }
       ]
@@ -3853,112 +3853,112 @@
           "horse_id": "pw01dud102022110112/CB",
           "horse_no": "5",
           "horse_name": "ジャスパーディビネ",
-          "win_odds": 2.6,
+          "win_odds": 3.0,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023107020/0B",
           "horse_no": "12",
           "horse_name": "サンアントワーヌ",
-          "win_odds": 6.7,
+          "win_odds": 5.7,
           "market_rank": 2
-        },
-        {
-          "horse_id": "pw01dud102020110090/1C",
-          "horse_no": "3",
-          "horse_name": "ティニア",
-          "win_odds": 10.5,
-          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102022102514/85",
           "horse_no": "8",
           "horse_name": "ベイビーキッス",
-          "win_odds": 11.0,
-          "market_rank": 4
-        },
-        {
-          "horse_id": "pw01dud102020103325/7D",
-          "horse_no": "1",
-          "horse_name": "プロトポロス",
-          "win_odds": 11.5,
-          "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102017101423/53",
-          "horse_no": "9",
-          "horse_name": "ウイングレイテスト",
-          "win_odds": 11.6,
-          "market_rank": 6
+          "win_odds": 9.8,
+          "market_rank": 3
         },
         {
           "horse_id": "pw01dud102021105599/85",
           "horse_no": "14",
           "horse_name": "シンバーシア",
-          "win_odds": 12.8,
+          "win_odds": 11.1,
+          "market_rank": 4
+        },
+        {
+          "horse_id": "pw01dud102020110090/1C",
+          "horse_no": "3",
+          "horse_name": "ティニア",
+          "win_odds": 12.0,
+          "market_rank": 5
+        },
+        {
+          "horse_id": "pw01dud102020103325/7D",
+          "horse_no": "1",
+          "horse_name": "プロトポロス",
+          "win_odds": 13.0,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102017101423/53",
+          "horse_no": "9",
+          "horse_name": "ウイングレイテスト",
+          "win_odds": 13.2,
           "market_rank": 7
         },
         {
           "horse_id": "pw01dud102021103092/8D",
           "horse_no": "13",
           "horse_name": "ナムラローズマリー",
-          "win_odds": 19.7,
+          "win_odds": 17.5,
           "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102020103061/5E",
-          "horse_no": "6",
-          "horse_name": "シュタールヴィント",
-          "win_odds": 24.3,
-          "market_rank": 9
         },
         {
           "horse_id": "pw01dud102021101924/DE",
           "horse_no": "7",
           "horse_name": "フィオライア",
-          "win_odds": 24.8,
+          "win_odds": 19.5,
+          "market_rank": 9
+        },
+        {
+          "horse_id": "pw01dud102020103061/5E",
+          "horse_no": "6",
+          "horse_name": "シュタールヴィント",
+          "win_odds": 27.9,
           "market_rank": 10
         },
         {
-          "horse_id": "pw01dud102020102625/21",
-          "horse_no": "16",
-          "horse_name": "アクートゥス",
-          "win_odds": 28.5,
+          "horse_id": "pw01dud102019103714/3F",
+          "horse_no": "10",
+          "horse_name": "メイショウソラフネ",
+          "win_odds": 28.4,
           "market_rank": 11
         },
         {
           "horse_id": "pw01dud102019100214/7D",
           "horse_no": "11",
           "horse_name": "ウインモナーク",
-          "win_odds": 29.2,
+          "win_odds": 30.2,
           "market_rank": 12
         },
         {
-          "horse_id": "pw01dud102019110102/24",
-          "horse_no": "15",
-          "horse_name": "デュガ",
-          "win_odds": 29.8,
+          "horse_id": "pw01dud102020102625/21",
+          "horse_no": "16",
+          "horse_name": "アクートゥス",
+          "win_odds": 30.8,
           "market_rank": 13
-        },
-        {
-          "horse_id": "pw01dud102019103714/3F",
-          "horse_no": "10",
-          "horse_name": "メイショウソラフネ",
-          "win_odds": 31.0,
-          "market_rank": 14
         },
         {
           "horse_id": "pw01dud102018104633/1E",
           "horse_no": "2",
           "horse_name": "テーオーダヴィンチ",
-          "win_odds": 53.3,
+          "win_odds": 37.0,
+          "market_rank": 14
+        },
+        {
+          "horse_id": "pw01dud102019110102/24",
+          "horse_no": "15",
+          "horse_name": "デュガ",
+          "win_odds": 39.3,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102020101419/8C",
           "horse_no": "4",
           "horse_name": "ブーケファロス",
-          "win_odds": 99.4,
+          "win_odds": 49.5,
           "market_rank": 16
         }
       ]
@@ -3975,112 +3975,112 @@
           "horse_id": "pw01dud102023105210/7F",
           "horse_no": "3",
           "horse_name": "メランコリニスタ",
-          "win_odds": 4.2,
+          "win_odds": 5.7,
           "market_rank": 1
         },
         {
           "horse_id": "pw01dud102023100942/41",
           "horse_no": "13",
           "horse_name": "マウンテンバローズ",
-          "win_odds": 5.6,
+          "win_odds": 5.7,
           "market_rank": 2
         },
         {
           "horse_id": "pw01dud102023100617/BD",
           "horse_no": "2",
           "horse_name": "マナボニート",
-          "win_odds": 6.1,
+          "win_odds": 5.8,
           "market_rank": 3
         },
         {
           "horse_id": "pw01dud102023105300/A0",
           "horse_no": "14",
           "horse_name": "スウィッチインラヴ",
-          "win_odds": 6.6,
+          "win_odds": 7.0,
           "market_rank": 4
         },
         {
           "horse_id": "pw01dud102023110055/BF",
           "horse_no": "6",
           "horse_name": "グッドピース",
-          "win_odds": 9.1,
+          "win_odds": 7.8,
           "market_rank": 5
-        },
-        {
-          "horse_id": "pw01dud102023102661/39",
-          "horse_no": "10",
-          "horse_name": "タナスーペルノーバ",
-          "win_odds": 10.9,
-          "market_rank": 6
         },
         {
           "horse_id": "pw01dud102023107204/19",
           "horse_no": "4",
           "horse_name": "デイトナチャンプ",
-          "win_odds": 13.4,
+          "win_odds": 10.8,
+          "market_rank": 6
+        },
+        {
+          "horse_id": "pw01dud102023102661/39",
+          "horse_no": "10",
+          "horse_name": "タナスーペルノーバ",
+          "win_odds": 11.7,
           "market_rank": 7
+        },
+        {
+          "horse_id": "pw01dud102021105584/36",
+          "horse_no": "12",
+          "horse_name": "ツーネサーン",
+          "win_odds": 22.6,
+          "market_rank": 8
         },
         {
           "horse_id": "pw01dud102022100962/D5",
           "horse_no": "1",
           "horse_name": "クイーンズデイ",
-          "win_odds": 23.0,
-          "market_rank": 8
-        },
-        {
-          "horse_id": "pw01dud102022104501/FA",
-          "horse_no": "16",
-          "horse_name": "パリコレジェンヌ",
-          "win_odds": 27.6,
+          "win_odds": 26.2,
           "market_rank": 9
         },
         {
           "horse_id": "pw01dud102020103632/C7",
           "horse_no": "7",
           "horse_name": "スイミーユニバンス",
-          "win_odds": 28.3,
+          "win_odds": 26.4,
           "market_rank": 10
+        },
+        {
+          "horse_id": "pw01dud102022104501/FA",
+          "horse_no": "16",
+          "horse_name": "パリコレジェンヌ",
+          "win_odds": 27.1,
+          "market_rank": 11
         },
         {
           "horse_id": "pw01dud102023103721/19",
           "horse_no": "11",
           "horse_name": "ルージュサウダージ",
-          "win_odds": 29.3,
-          "market_rank": 11
-        },
-        {
-          "horse_id": "pw01dud102021105584/36",
-          "horse_no": "12",
-          "horse_name": "ツーネサーン",
-          "win_odds": 35.6,
+          "win_odds": 27.5,
           "market_rank": 12
         },
         {
           "horse_id": "pw01dud102022103039/DE",
           "horse_no": "8",
           "horse_name": "スネーフリンガ",
-          "win_odds": 39.8,
+          "win_odds": 29.7,
           "market_rank": 13
-        },
-        {
-          "horse_id": "pw01dud102021105873/46",
-          "horse_no": "15",
-          "horse_name": "シュブロンレーヴル",
-          "win_odds": 50.3,
-          "market_rank": 14
         },
         {
           "horse_id": "pw01dud102023100214/A0",
           "horse_no": "5",
           "horse_name": "シーグルロス",
-          "win_odds": 52.1,
+          "win_odds": 39.6,
+          "market_rank": 14
+        },
+        {
+          "horse_id": "pw01dud102021105873/46",
+          "horse_no": "15",
+          "horse_name": "シュブロンレーヴル",
+          "win_odds": 54.8,
           "market_rank": 15
         },
         {
           "horse_id": "pw01dud102022102594/05",
           "horse_no": "9",
           "horse_name": "ミキノバカラ",
-          "win_odds": 85.3,
+          "win_odds": 67.7,
           "market_rank": 16
         }
       ]
