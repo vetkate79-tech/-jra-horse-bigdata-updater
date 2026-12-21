@@ -50,5 +50,18 @@ class OfficialBodyIdentityTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 self.verify(html.encode(), self.target)
 
+class OfficialHistoryInventoryTests(unittest.TestCase):
+    def test_inventory(self):
+        from nar_capture_audit_runner import extract_history_dates
+        raw = "<td>9 26.12.07　稍重　9頭</td><td>8 26.11.22　重　10頭</td>".encode()
+        result = extract_history_dates(raw, {"date": "2026-12-21"})
+        self.assertEqual(result["dates"], ["2026-12-07", "2026-11-22"])
+
+    def test_reject_nonhistorical_or_invalid(self):
+        from nar_capture_audit_runner import extract_history_dates
+        for day in ("26.12.21", "26.12.22", "26.02.30"):
+            with self.subTest(day=day), self.assertRaises(ValueError):
+                extract_history_dates(f"<td>9 {day}　重　9頭</td>".encode(), {"date": "2026-12-21"})
+
 if __name__ == "__main__":
     unittest.main()
