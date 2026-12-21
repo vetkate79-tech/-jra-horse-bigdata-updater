@@ -27,6 +27,8 @@ def refresh(db, race_id, entries, expected_count, captured_at):
         if old and (old.keys()!=rows.keys() or any(old[n][0]!=rows[n][0] for n in rows)):
             raise ValueError('identity changed')
         merged = [(n,f,c or old.get(n,(f,False))[1]) for n,(f,c) in sorted(rows.items())]
+        if all(c for _, _, c in merged):
+            raise ValueError('no active runners')
         conn.executemany('INSERT INTO cancellations VALUES (?,?,?,?) ON CONFLICT(race,horse) DO UPDATE SET cancelled=excluded.cancelled', [(race_id,n,f,int(c)) for n,f,c in merged])
         conn.commit()
     return [{'horse_number':n,'frame_number':f,'cancelled':c} for n,f,c in merged]
