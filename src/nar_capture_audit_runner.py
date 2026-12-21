@@ -41,6 +41,41 @@ def verify_body_identity(raw, target):
         raise ValueError("official body race identity missing or mismatched")
     return {"date": expected[0], "track": expected[1], "race_no": expected[2]}
 
+def extract_history_dates(raw, target):
+    """Research-only inventory of dated history cells, not ability features."""
+    from datetime import date
+    class Cells(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.cell = None
+            self.cells = []
+        def handle_starttag(self, tag, attrs):
+            if tag == "td":
+                self.cell = []
+            elif tag == "br" and self.cell is not None:
+                self.cell.append(" ")
+        def handle_data(self, data):
+            if self.cell is not None:
+                self.cell.append(data)
+        def handle_endtag(self, tag):
+            if tag == "td" and self.cell is not None:
+                self.cells.append(" ".join(self.cell))
+                self.cell = None
+    parser = Cells()
+    parser.feed(raw.decode("utf-8-sig", errors="strict"))
+    cutoff = date.fromisoformat(target["date"])
+    dates = []
+    for cell in parser.cells:
+        match = re.search(r"(?<![0-9])([0-9]{2})\.([0-9]{2})\.([0-9]{2})\s*[　 ]*[^\s]*\s*[　 ]*[0-9]+頭", cell)
+        if match:
+            y, m, d = map(int, match.groups())
+            day = date(2000 + y, m, d)
+            if day >= cutoff:
+                raise ValueError("nonhistorical date in official history cell")
+            dates.append(day.isoformat())
+    return {"dated_cells": len(dates), "dates": dates,
+            "status": "RESEARCH_CELL_INVENTORY_NOT_RUNNER_HISTORY"}
+
 def execute(request, day, output, opener=None):
     started = time.monotonic()
     kwargs = {} if opener is None else {"opener": opener}
@@ -49,7 +84,8 @@ def execute(request, day, output, opener=None):
     if verified["status"] != "RAW_INTEGRITY_VERIFIED_BODY_UNVERIFIED":
         raise ValueError("unexpected audit status")
     identity = verify_body_identity((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
-    return {**verified, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
+    history_inventory = extract_history_dates((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
+    return {**verified, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
             "prediction_allowed": False, "next_gate": "HISTORY_EXTRACTION"}
 
 if __name__ == "__main__":
