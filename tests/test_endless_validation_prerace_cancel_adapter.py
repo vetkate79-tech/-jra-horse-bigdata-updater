@@ -22,3 +22,18 @@ class PreRaceCancelAdapter(unittest.TestCase):
             self.assertTrue(refresh_prerace(db,fresh,now)["entries"][1]["cancelled"])
             with self.assertRaises(ValueError):
                 refresh_prerace(db,fresh,datetime.fromisoformat(p["post_at"]))
+
+    def test_rejected_merged_field_does_not_poison_storage(self):
+        with TemporaryDirectory() as d:
+            db = Path(d)/"state.db"
+            now = datetime.fromisoformat("2026-12-20T15:00:00+09:00")
+            p = dict(race_id="synthetic-rollback", captured_at="2026-12-20T14:00:00+09:00",
+                     post_at="2026-12-20T16:15:00+09:00", expected_count=2,
+                     entries=[dict(horse_number=1,frame_number=1,cancelled=False),
+                              dict(horse_number=2,frame_number=2,cancelled=True)])
+            refresh_prerace(db,p,now)
+            contradictory = dict(p,entries=[dict(p["entries"][0],cancelled=True),
+                                            dict(p["entries"][1],cancelled=False)])
+            with self.assertRaisesRegex(ValueError,"no active runners"):
+                refresh_prerace(db,contradictory,now)
+            self.assertEqual(refresh_prerace(db,p,now)["entries"],p["entries"])
