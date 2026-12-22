@@ -63,5 +63,36 @@ class OfficialHistoryInventoryTests(unittest.TestCase):
             with self.subTest(day=day), self.assertRaises(ValueError):
                 extract_history_dates(f"<td>9 {day}　重　9頭</td>".encode(), {"date": "2026-12-21"})
 
+
+class RunnerInventoryTests(unittest.TestCase):
+    def setUp(self):
+        from nar_capture_audit_runner import extract_runner_inventory
+        self.parse = extract_runner_inventory
+        self.target = {"date": "2026-09-21"}
+
+    def row(self, number, dates):
+        cells = ["1", str(number), "Horse" + str(number), "jockey", "odds", "stats"]
+        cells += ["6 " + d + " 重 10頭" if d else "" for d in dates]
+        return "<tr>" + "".join("<td>" + c + "</td>" for c in cells) + "</tr>"
+
+    def test_distinct_runner_four_and_five(self):
+        a = ["26.09.06", "26.08.16", "26.07.20", "26.06.27", "26.06.07"]
+        b = a[:4] + [""]
+        result = self.parse((self.row(1, a) + self.row(2, b)).encode(), self.target)
+        self.assertEqual([len(r["dates"]) for r in result["runners"]], [5, 4])
+        self.assertEqual(result["runners"][1]["missing_slots"], [5])
+        self.assertFalse(result["prediction_allowed"])
+
+    def test_duplicate_runner_and_date(self):
+        a = ["26.09.06", "", "", "", ""]
+        for html in (self.row(1, a) * 2, self.row(1, [a[0], a[0], "", "", ""])):
+            with self.subTest(html=html), self.assertRaises(ValueError):
+                self.parse(html.encode(), self.target)
+
+    def test_unassigned_history(self):
+        html = self.row(1, ["26.09.06", "", "", "", ""]) + "<td>6 26.08.16 重 10頭</td>"
+        with self.assertRaises(ValueError):
+            self.parse(html.encode(), self.target)
+
 if __name__ == "__main__":
     unittest.main()
