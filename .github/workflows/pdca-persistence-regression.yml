@@ -5,6 +5,8 @@ on:
   pull_request:
     paths:
       - 'src/run_endless_validation.py'
+      - 'src/pdca_cancel_gate.py'
+      - 'src/pdca_prerace_cancel_adapter.py'
       - 'tests/test_endless_validation*.py'
       - '.github/workflows/pdca-persistence-regression.yml'
 permissions:
