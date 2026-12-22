@@ -80,28 +80,31 @@ def extract_history_dates(raw, target):
 def extract_runner_inventory(raw, target):
     """Research-only grouping; reject ambiguous rows rather than infer identity."""
     class Rows(HTMLParser):
+        # Nested statistics tables must not overwrite the outer horse row.
         def __init__(self):
             super().__init__()
             self.rows = []
-            self.row = None
-            self.cell = None
+            self.stack = []
         def handle_starttag(self, tag, attrs):
             if tag == "tr":
-                self.row = []
-            elif tag == "td" and self.row is not None:
-                self.cell = []
-            elif tag == "br" and self.cell is not None:
-                self.cell.append(" ")
+                self.stack.append([[], None])
+            elif tag == "td" and self.stack:
+                self.stack[-1][1] = []
+            elif tag == "br" and self.stack and self.stack[-1][1] is not None:
+                self.stack[-1][1].append(" ")
         def handle_data(self, data):
-            if self.cell is not None:
-                self.cell.append(data)
+            if self.stack and self.stack[-1][1] is not None:
+                self.stack[-1][1].append(data)
         def handle_endtag(self, tag):
-            if tag == "td" and self.cell is not None:
-                self.row.append(" ".join(self.cell).strip())
-                self.cell = None
-            elif tag == "tr" and self.row is not None:
-                self.rows.append(self.row)
-                self.row = None
+            if not self.stack:
+                return
+            row, cell = self.stack[-1]
+            if tag == "td" and cell is not None:
+                row.append(" ".join(cell).strip())
+                self.stack[-1][1] = None
+            elif tag == "tr":
+                self.stack.pop()
+                self.rows.append(row)
     from html import escape
     parser = Rows()
     parser.feed(raw.decode("utf-8-sig", errors="strict"))
