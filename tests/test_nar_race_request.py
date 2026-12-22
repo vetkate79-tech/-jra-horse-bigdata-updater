@@ -106,5 +106,18 @@ class RunnerInventoryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.parse(html.encode(), self.target)
 
+
+    def test_history_header_allowlist(self):
+        from nar_capture_audit_runner import parse_history_header
+        day = "2026-09-06"
+        result = parse_history_header("9 26.09.06 重 10頭 佐賀 右1300 8番", day)
+        self.assertEqual((result["finish"], result["distance_m"], result["status"]), (9, 1300, "FINISHED"))
+        self.assertEqual(parse_history_header("取消 26.09.06 重 10頭 佐賀 右1300 8番", day)["status"], "取消")
+        self.assertEqual(parse_history_header("9 26.09.06 重 10頭", day)["status"], "UNRESOLVED_HEADER")
+        self.assertEqual(parse_history_header("9 26.09.06 重 10頭 佐賀 右1300 8番 2人気", day)["status"], "UNRESOLVED_HEADER")
+        with self.assertRaises(ValueError):
+            parse_history_header("11 26.09.06 重 10頭 佐賀 右1300 8番", day)
+
+
 if __name__ == "__main__":
     unittest.main()
