@@ -76,6 +76,64 @@ def extract_history_dates(raw, target):
     return {"dated_cells": len(dates), "dates": dates,
             "status": "RESEARCH_CELL_INVENTORY_NOT_RUNNER_HISTORY"}
 
+
+def extract_runner_inventory(raw, target):
+    """Research-only grouping; reject ambiguous rows rather than infer identity."""
+    class Rows(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.rows = []
+            self.row = None
+            self.cell = None
+        def handle_starttag(self, tag, attrs):
+            if tag == "tr":
+                self.row = []
+            elif tag == "td" and self.row is not None:
+                self.cell = []
+            elif tag == "br" and self.cell is not None:
+                self.cell.append(" ")
+        def handle_data(self, data):
+            if self.cell is not None:
+                self.cell.append(data)
+        def handle_endtag(self, tag):
+            if tag == "td" and self.cell is not None:
+                self.row.append(" ".join(self.cell).strip())
+                self.cell = None
+            elif tag == "tr" and self.row is not None:
+                self.rows.append(self.row)
+                self.row = None
+    from html import escape
+    parser = Rows()
+    parser.feed(raw.decode("utf-8-sig", errors="strict"))
+    runners = []
+    for row in parser.rows:
+        if len(row) != 11 or not all(re.fullmatch(r"[0-9]{1,2}", x) for x in row[:2]):
+            continue
+        frame, number = map(int, row[:2])
+        if not 1 <= frame <= 8 or not 1 <= number <= 18 or not row[2]:
+            raise ValueError("invalid runner identity")
+        if any(r["number"] == number for r in runners):
+            raise ValueError("duplicate runner number")
+        dates = []
+        missing_slots = []
+        for slot, cell in enumerate(row[6:], 1):
+            found = extract_history_dates(("<td>" + escape(cell) + "</td>").encode(), target)["dates"]
+            if not found:
+                missing_slots.append(slot)
+            else:
+                dates.extend(found)
+        if len(dates) != len(set(dates)):
+            raise ValueError("duplicate runner history date")
+        runners.append({"number": number, "name": row[2], "dates": dates,
+                        "missing_slots": missing_slots})
+    all_dates = extract_history_dates(raw, target)["dates"]
+    from collections import Counter
+    if not runners or Counter(all_dates) != Counter(d for r in runners for d in r["dates"]):
+        raise ValueError("unassigned official history cells or missing runner rows")
+    return {"runners": runners, "status": "RESEARCH_RUNNER_DATE_INVENTORY",
+            "prediction_allowed": False}
+
+
 def execute(request, day, output, opener=None):
     started = time.monotonic()
     kwargs = {} if opener is None else {"opener": opener}
@@ -85,7 +143,8 @@ def execute(request, day, output, opener=None):
         raise ValueError("unexpected audit status")
     identity = verify_body_identity((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
     history_inventory = extract_history_dates((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
-    return {**verified, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
+    runner_inventory = extract_runner_inventory((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
+    return {**verified, "runner_inventory": runner_inventory, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
             "prediction_allowed": False, "next_gate": "HISTORY_EXTRACTION"}
 
 if __name__ == "__main__":
