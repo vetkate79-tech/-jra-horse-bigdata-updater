@@ -89,6 +89,18 @@ class RunnerInventoryTests(unittest.TestCase):
             with self.subTest(html=html), self.assertRaises(ValueError):
                 self.parse(html.encode(), self.target)
 
+    def test_nested_statistics_table_preserves_runner(self):
+        dates = ["26.09.06", "26.08.16", "26.07.20", "26.06.06", ""]
+        html = self.row(5, dates).replace(
+            "<td>stats</td>",
+            '<td rowspan="5"><table><tr><td>全</td><td>0-</td></tr>'
+            '<tr><td>距</td><td>3</td></tr></table></td>')
+        result = self.parse(html.encode(), self.target)
+        self.assertEqual(result["runners"][0]["number"], 5)
+        self.assertEqual(len(result["runners"][0]["dates"]), 4)
+        self.assertEqual(result["runners"][0]["missing_slots"], [5])
+        self.assertFalse(result["prediction_allowed"])
+
     def test_unassigned_history(self):
         html = self.row(1, ["26.09.06", "", "", "", ""]) + "<td>6 26.08.16 重 10頭</td>"
         with self.assertRaises(ValueError):
