@@ -77,6 +77,29 @@ def extract_history_dates(raw, target):
             "status": "RESEARCH_CELL_INVENTORY_NOT_RUNNER_HISTORY"}
 
 
+
+def parse_history_header(cell, day):
+    """Only allowlisted historical header fields; no odds or popularity."""
+    pattern = r"^\s*([0-9]{1,2}|取消|除外|中止|失格)\s+[0-9]{2}\.[0-9]{2}\.[0-9]{2}\s+(良|稍重|重|不良)\s+([0-9]+)頭\s+([一-龯]+)\s*(?:ナ)?\s*(右|左|芝|直)\s*([0-9]+)\s*[ｍm]?\s+([0-9]+)番\s*$"
+    match = re.fullmatch(pattern, cell)
+    if not match:
+        return {"date": day, "status": "UNRESOLVED_HEADER"}
+    rank, going, field, venue, direction, distance, number = match.groups()
+    field, distance, number = map(int, (field, distance, number))
+    if not 1 <= number <= 18 or not 1 <= field <= 18 or distance <= 0:
+        raise ValueError("invalid historical header")
+    if rank.isascii() and rank.isdigit():
+        rank = int(rank)
+        if not 1 <= rank <= field:
+            raise ValueError("invalid historical finish")
+        status = "FINISHED"
+    else:
+        status, rank = rank, None
+    return {"date": day, "status": status, "finish": rank, "going": going,
+            "field_size": field, "venue": venue, "direction": direction,
+            "distance_m": distance, "horse_number": number}
+
+
 def extract_runner_inventory(raw, target):
     """Research-only grouping; reject ambiguous rows rather than infer identity."""
     class Rows(HTMLParser):
@@ -119,16 +142,20 @@ def extract_runner_inventory(raw, target):
             raise ValueError("duplicate runner number")
         dates = []
         missing_slots = []
+        history_headers = []
         for slot, cell in enumerate(row[6:], 1):
             found = extract_history_dates(("<td>" + escape(cell) + "</td>").encode(), target)["dates"]
             if not found:
                 missing_slots.append(slot)
             else:
+                if len(found) != 1:
+                    raise ValueError("multiple dates in history slot")
                 dates.extend(found)
+                history_headers.append(parse_history_header(cell, found[0]))
         if len(dates) != len(set(dates)):
             raise ValueError("duplicate runner history date")
         runners.append({"number": number, "name": row[2], "dates": dates,
-                        "missing_slots": missing_slots})
+                        "missing_slots": missing_slots, "history_headers": history_headers})
     all_dates = extract_history_dates(raw, target)["dates"]
     from collections import Counter
     if not runners or Counter(all_dates) != Counter(d for r in runners for d in r["dates"]):
