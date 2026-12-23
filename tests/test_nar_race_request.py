@@ -101,6 +101,21 @@ class RunnerInventoryTests(unittest.TestCase):
         self.assertEqual(result["runners"][0]["missing_slots"], [5])
         self.assertFalse(result["prediction_allowed"])
 
+    def test_timing_stays_with_runner_and_slot(self):
+        def group(number, timing):
+            row = self.row(number, ["26.09.06", "", "", "", ""]).replace(
+                "6 26.09.06 重 10頭", "6 26.09.06 重 10頭 佐賀 右1300 8番")
+            return row + "<tr><td>" + timing + "</td>" + "<td></td>" * 4 + "</tr>"
+        a = group(1, "1:28.1 3-5-6-4 41.5")
+        b = group(2, "1:29.2 1-2 42.0")
+        result = self.parse((a + b).encode(), self.target)
+        self.assertEqual([r["history_headers"][0]["timing"]["time_tenths"]
+                          for r in result["runners"]], [881, 892])
+        self.assertEqual(result["runners"][0]["missing_timing_slots"], [])
+        self.assertFalse(result["prediction_allowed"])
+        with self.assertRaises(ValueError):
+            self.parse(group(1, "1:28.1 11-2 41.5").encode(), self.target)
+
     def test_unassigned_history(self):
         html = self.row(1, ["26.09.06", "", "", "", ""]) + "<td>6 26.08.16 重 10頭</td>"
         with self.assertRaises(ValueError):
