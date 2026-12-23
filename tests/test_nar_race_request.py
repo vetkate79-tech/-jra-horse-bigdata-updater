@@ -116,6 +116,16 @@ class RunnerInventoryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.parse(group(1, "1:28.1 11-2 41.5").encode(), self.target)
 
+    def test_timing_with_metadata_columns(self):
+        for prefix in ("<td>dam</td><td>owner</td>",
+                       "<td>dam</td><td>owner</td><td></td>"):
+            row = self.row(1, ["26.09.06", "", "", "", ""]).replace(
+                "6 26.09.06 重 10頭", "6 26.09.06 重 10頭 佐賀 右1300 2番")
+            html = row + "<tr>" + prefix + "<td>1:28.1 3-5-6-4 41.5</td>" + "<td></td>" * 4 + "</tr>"
+            result = self.parse(html.encode(), self.target)
+            self.assertEqual(result["runners"][0]["history_headers"][0]["timing"]["time_tenths"], 881)
+            self.assertFalse(result["prediction_allowed"])
+
     def test_unassigned_history(self):
         html = self.row(1, ["26.09.06", "", "", "", ""]) + "<td>6 26.08.16 重 10頭</td>"
         with self.assertRaises(ValueError):
