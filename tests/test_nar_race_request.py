@@ -126,6 +126,13 @@ class RunnerInventoryTests(unittest.TestCase):
             self.assertEqual(result["runners"][0]["history_headers"][0]["timing"]["time_tenths"], 881)
             self.assertFalse(result["prediction_allowed"])
 
+    def test_multiple_dates_inside_one_slot_rejected(self):
+        for second in ("26.08.16", "26.09.06", "26.09.21", "26.02.30"):
+            html = self.row(1, ["26.09.06", "", "", "", ""]).replace(
+                "6 26.09.06 重 10頭", "6 26.09.06 重 10頭 8 " + second + " 良 9頭")
+            with self.subTest(second=second), self.assertRaises(ValueError):
+                self.parse(html.encode(), self.target)
+
     def test_unassigned_history(self):
         html = self.row(1, ["26.09.06", "", "", "", ""]) + "<td>6 26.08.16 重 10頭</td>"
         with self.assertRaises(ValueError):
