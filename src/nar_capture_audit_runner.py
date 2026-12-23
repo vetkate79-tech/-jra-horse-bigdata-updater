@@ -169,6 +169,35 @@ def extract_runner_inventory(raw, target):
             raise ValueError("duplicate runner history date")
         runners.append({"number": number, "name": row[2], "dates": dates,
                         "missing_slots": missing_slots, "history_headers": history_headers})
+    # Timing rows must be attached by explicit horse-row group and slot.
+    # A five-cell row alone is insufficient: other metadata rows share that shape.
+    active = None
+    for row in parser.rows:
+        if len(row) == 11 and all(re.fullmatch(r"[0-9]{1,2}", x) for x in row[:2]):
+            active = next((r for r in runners if r["number"] == int(row[1])), None)
+            continue
+        if active is None or len(row) != 5:
+            continue
+        timings = [parse_history_timing(cell) for cell in row]
+        if not any(timings):
+            continue
+        headers = {h["slot"]: h for h in active["history_headers"]}
+        for slot, timing in enumerate(timings, 1):
+            if timing is None:
+                continue
+            header = headers.get(slot)
+            if header is None or header["status"] != "FINISHED":
+                raise ValueError("timing without finished history header")
+            if "timing" in header:
+                raise ValueError("duplicate history timing row")
+            if any(not 1 <= c <= header["field_size"] for c in timing["corners"]):
+                raise ValueError("invalid historical corner position")
+            header["timing"] = timing
+    for runner in runners:
+        runner["missing_timing_slots"] = [
+            h["slot"] for h in runner["history_headers"]
+            if h["status"] == "FINISHED" and "timing" not in h
+        ]
     all_dates = extract_history_dates(raw, target)["dates"]
     from collections import Counter
     if not runners or Counter(all_dates) != Counter(d for r in runners for d in r["dates"]):
