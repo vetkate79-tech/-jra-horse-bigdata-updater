@@ -119,5 +119,15 @@ class RunnerInventoryTests(unittest.TestCase):
             parse_history_header("11 26.09.06 重 10頭 佐賀 右1300 8番", day)
 
 
+class HistoryTimingTests(unittest.TestCase):
+    def test_timing_allowlist(self):
+        from nar_capture_audit_runner import parse_history_timing
+        self.assertEqual(parse_history_timing("1:28.1　3-5-6-4　41.5"),
+                         {"time_tenths": 881, "corners": [3,5,6,4], "final_3f_tenths": 415})
+        self.assertEqual(parse_history_timing("0:56.3 1-1 38.6")["time_tenths"], 563)
+        for cell in ("1:60.1 1-1 38.6", "1:28.1 3-5-6-4 41.5 2人気", "", "取消"):
+            self.assertIsNone(parse_history_timing(cell))
+
+
 if __name__ == "__main__":
     unittest.main()
