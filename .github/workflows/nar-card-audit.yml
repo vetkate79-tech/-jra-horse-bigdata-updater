@@ -68,6 +68,15 @@ jobs:
           python-version: '3.11'
       - name: Capture historical official card (raw integrity only)
         run: python src/nar_capture_audit_runner.py '佐賀1R' --date 2026-09-21 --output /tmp/nar-push-probe
+      - name: Capture independent historical Kochi card (research only)
+        run: python src/nar_capture_audit_runner.py '高知11R' --date 2026-07-19 --output /tmp/nar-kochi-push-probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-kochi-push-raw-probe
+          path: /tmp/nar-kochi-push-probe
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
