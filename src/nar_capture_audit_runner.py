@@ -66,8 +66,8 @@ def extract_history_dates(raw, target):
     cutoff = date.fromisoformat(target["date"])
     dates = []
     for cell in parser.cells:
-        match = re.search(r"(?<![0-9])([0-9]{2})\.([0-9]{2})\.([0-9]{2})\s*[　 ]*[^\s]*\s*[　 ]*[0-9]+頭", cell)
-        if match:
+        matches = list(re.finditer(r"(?<![0-9])([0-9]{2})\.([0-9]{2})\.([0-9]{2})\s*[　 ]*[^\s]*\s*[　 ]*[0-9]+頭", cell))
+        for match in matches:
             y, m, d = map(int, match.groups())
             day = date(2000 + y, m, d)
             if day >= cutoff:
