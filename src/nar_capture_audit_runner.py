@@ -138,7 +138,8 @@ def extract_runner_inventory(raw, target):
                 self.stack[-1][1] = None
             elif tag == "tr":
                 self.stack.pop()
-                self.rows.append(row)
+                if not self.stack:
+                    self.rows.append(row)
     from html import escape
     parser = Rows()
     parser.feed(raw.decode("utf-8-sig", errors="strict"))
@@ -176,9 +177,9 @@ def extract_runner_inventory(raw, target):
         if len(row) == 11 and all(re.fullmatch(r"[0-9]{1,2}", x) for x in row[:2]):
             active = next((r for r in runners if r["number"] == int(row[1])), None)
             continue
-        if active is None or len(row) != 5:
+        if active is None or len(row) not in (5, 7, 8):
             continue
-        timings = [parse_history_timing(cell) for cell in row]
+        timings = [parse_history_timing(cell) for cell in row[-5:]]
         if not any(timings):
             continue
         headers = {h["slot"]: h for h in active["history_headers"]}
