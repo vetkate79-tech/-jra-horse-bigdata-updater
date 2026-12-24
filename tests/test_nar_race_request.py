@@ -161,5 +161,25 @@ class HistoryTimingTests(unittest.TestCase):
             self.assertIsNone(parse_history_timing(cell))
 
 
+
+class AuditEvidenceTests(unittest.TestCase):
+    def test_persisted_report_is_research_only(self):
+        import json
+        import tempfile
+        from unittest.mock import patch
+        from nar_capture_audit_runner import execute
+        target = resolve("佐賀4R", "2026-12-12")
+        raw = ("<h4>2026年12月12日（土）佐賀第4競走</h4>" +
+               RunnerInventoryTests().row(1, ["26.09.06", "", "", "", ""])).encode()
+        with tempfile.TemporaryDirectory() as directory:
+            Path(directory, "digest.html").write_bytes(raw)
+            with patch("nar_capture_audit_runner.capture", return_value={"sha256": "digest", "request": target}), patch("nar_capture_audit_runner.audit", return_value={"status": "RAW_INTEGRITY_VERIFIED_BODY_UNVERIFIED"}):
+                report = execute("佐賀4R", "2026-12-12", directory)
+            saved = json.loads(Path(directory, "digest.audit.json").read_text(encoding="utf-8"))
+            self.assertEqual(saved, report)
+            self.assertFalse(saved["prediction_allowed"])
+            self.assertFalse(saved["runner_inventory"]["prediction_allowed"])
+
+
 if __name__ == "__main__":
     unittest.main()
