@@ -217,8 +217,11 @@ def execute(request, day, output, opener=None):
     identity = verify_body_identity((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
     history_inventory = extract_history_dates((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
     runner_inventory = extract_runner_inventory((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
-    return {**verified, "runner_inventory": runner_inventory, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
+    report = {**verified, "runner_inventory": runner_inventory, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
             "prediction_allowed": False, "next_gate": "HISTORY_EXTRACTION"}
+    (Path(output) / (manifest["sha256"] + ".audit.json")).write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    return report
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
