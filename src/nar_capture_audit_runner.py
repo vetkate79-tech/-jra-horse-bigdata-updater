@@ -214,9 +214,13 @@ def execute(request, day, output, opener=None):
     verified = audit(Path(output) / (manifest["sha256"] + ".json"))
     if verified["status"] != "RAW_INTEGRITY_VERIFIED_BODY_UNVERIFIED":
         raise ValueError("unexpected audit status")
-    identity = verify_body_identity((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
-    history_inventory = extract_history_dates((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
-    runner_inventory = extract_runner_inventory((Path(output) / (manifest["sha256"] + ".html")).read_bytes(), manifest["request"])
+    import hashlib
+    raw = (Path(output) / (manifest["sha256"] + ".html")).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != manifest["sha256"]:
+        raise ValueError("raw card changed after audit")
+    identity = verify_body_identity(raw, manifest["request"])
+    history_inventory = extract_history_dates(raw, manifest["request"])
+    runner_inventory = extract_runner_inventory(raw, manifest["request"])
     report = {**verified, "runner_inventory": runner_inventory, "history_inventory": history_inventory, "body_identity": identity, "elapsed_seconds": time.monotonic()-started,
             "prediction_allowed": False, "next_gate": "HISTORY_EXTRACTION"}
     (Path(output) / (manifest["sha256"] + ".audit.json")).write_text(
