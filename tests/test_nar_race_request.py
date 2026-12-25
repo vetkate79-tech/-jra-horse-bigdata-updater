@@ -205,5 +205,19 @@ class OfficialCaptureRedirectTests(unittest.TestCase):
             self.assertEqual(list(Path(directory).iterdir()), [])
             response.read.assert_not_called()
 
+    def test_blank_duplicate_redirect_parameter_rejected(self):
+        import tempfile
+        from unittest.mock import MagicMock
+        from nar_capture_official_card import capture
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.status = 200
+        response.geturl.return_value = resolve("佐賀4R", "2026-12-12")["card_url"] + "&k_raceNo="
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(ValueError, "redirect identity mismatch"):
+                capture("佐賀4R", "2026-12-12", directory, opener=lambda *a, **kw: response)
+            self.assertEqual(list(Path(directory).iterdir()), [])
+            response.read.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()
