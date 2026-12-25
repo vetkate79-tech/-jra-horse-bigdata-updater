@@ -187,5 +187,23 @@ class AuditEvidenceTests(unittest.TestCase):
                     execute("佐賀4R", "2026-12-12", directory)
 
 
+
+class OfficialCaptureRedirectTests(unittest.TestCase):
+    def test_redirect_to_other_race_is_rejected_before_storage(self):
+        import tempfile
+        from unittest.mock import MagicMock
+        from nar_capture_official_card import capture
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.status = 200
+        response.geturl.return_value = resolve("佐賀5R", "2026-12-12")["card_url"]
+        response.headers.get_content_type.return_value = "text/html"
+        response.read.return_value = b"<html>wrong race</html>"
+        with tempfile.TemporaryDirectory() as directory:
+            with self.assertRaisesRegex(ValueError, "redirect identity mismatch"):
+                capture("佐賀4R", "2026-12-12", directory, opener=lambda *a, **kw: response)
+            self.assertEqual(list(Path(directory).iterdir()), [])
+            response.read.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()
