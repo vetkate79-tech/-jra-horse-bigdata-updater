@@ -80,7 +80,7 @@ def extract_history_dates(raw, target):
 
 def parse_history_header(cell, day):
     """Only allowlisted historical header fields; no odds or popularity."""
-    pattern = r"^\s*([0-9]{1,2}|取消|除外|中止|失格)\s+[0-9]{2}\.[0-9]{2}\.[0-9]{2}\s+(良|稍重|重|不良)\s+([0-9]+)頭\s+([一-龯]+)\s*(?:ナ)?\s*(右|左|芝|直)\s*([0-9]+)\s*[ｍm]?\s+([0-9]+)番\s*$"
+    pattern = r"^\s*([0-9]{1,2}|取消|除外|中止|失格)\s+[0-9]{2}\.[0-9]{2}\.[0-9]{2}\s+(良|稍重|重|不良)\s+([0-9]+)頭\s+(Ｊ?[一-龯]+)\s*(?:ナ)?\s*(芝左|芝右|右|左|芝|直)\s*([0-9]+)\s*[ｍm]?\s+([0-9]+)番\s*$"
     match = re.fullmatch(pattern, cell)
     if not match:
         return {"date": day, "status": "UNRESOLVED_HEADER"}
