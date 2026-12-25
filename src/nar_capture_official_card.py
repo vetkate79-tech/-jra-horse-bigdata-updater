@@ -20,7 +20,7 @@ def capture(request, day, output, opener=urlopen):
         if response.status != 200 or urlsplit(response.geturl()).hostname != "www.keiba.go.jp":
             raise ValueError("unexpected response")
         actual, expected = urlsplit(response.geturl()), urlsplit(target["card_url"])
-        if (actual.scheme, actual.netloc, actual.path, parse_qs(actual.query)) != (expected.scheme, expected.netloc, expected.path, parse_qs(expected.query)):
+        if (actual.scheme, actual.netloc, actual.path, parse_qs(actual.query, keep_blank_values=True, strict_parsing=True)) != (expected.scheme, expected.netloc, expected.path, parse_qs(expected.query, keep_blank_values=True, strict_parsing=True)):
             raise ValueError("redirect identity mismatch")
         if response.headers.get_content_type() != "text/html":
             raise ValueError("unexpected content type")
