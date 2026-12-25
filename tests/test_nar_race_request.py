@@ -219,5 +219,28 @@ class OfficialCaptureRedirectTests(unittest.TestCase):
             self.assertEqual(list(Path(directory).iterdir()), [])
             response.read.assert_not_called()
 
+class AuditRedirectTests(unittest.TestCase):
+    def test_manifest_blank_duplicate_rejected(self):
+        import tempfile
+        import json
+        import hashlib
+        from nar_audit_capture import audit
+        target = resolve("佐賀4R", "2026-12-12")
+        raw = b"<html>card</html>"
+        digest = hashlib.sha256(raw).hexdigest()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory, digest + ".json")
+            path.with_suffix(".html").write_bytes(raw)
+            manifest = {"status": "RAW_CAPTURE_UNVERIFIED", "request": target,
+                        "final_url": target["card_url"], "sha256": digest,
+                        "bytes": len(raw), "captured_at": "2026-12-12T01:00:00+00:00"}
+            path.write_text(json.dumps(manifest), encoding="utf-8")
+            self.assertEqual(audit(path)["sha256"], digest)
+            manifest["final_url"] += "&k_raceNo="
+            path.write_text(json.dumps(manifest), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "redirect identity mismatch"):
+                audit(path)
+
+
 if __name__ == "__main__":
     unittest.main()
