@@ -139,6 +139,17 @@ class RunnerInventoryTests(unittest.TestCase):
             self.parse(html.encode(), self.target)
 
 
+    def test_jra_history_headers_from_urawa_card(self):
+        from nar_capture_audit_runner import parse_history_header
+        for cell, venue, direction in (
+            ("14 26.07.05 不良 14頭 Ｊ小倉 右1000 3番", "Ｊ小倉", "右"),
+            ("9 26.08.02 良 18頭 Ｊ新潟 芝左1800 13番", "Ｊ新潟", "芝左"),
+        ):
+            with self.subTest(cell=cell):
+                h = parse_history_header(cell, "2026-07-05")
+                self.assertEqual((h["status"], h["venue"], h["direction"]),
+                                 ("FINISHED", venue, direction))
+
     def test_history_header_allowlist(self):
         from nar_capture_audit_runner import parse_history_header
         day = "2026-09-06"
