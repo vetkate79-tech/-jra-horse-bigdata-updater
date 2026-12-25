@@ -6,7 +6,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 from nar_race_request import resolve
 
 MAX_BYTES = 8 * 1024 * 1024
@@ -19,6 +19,9 @@ def capture(request, day, output, opener=urlopen):
     with opener(Request(target["card_url"], headers={"User-Agent":"NARResearch/1.0"}), timeout=20) as response:
         if response.status != 200 or urlsplit(response.geturl()).hostname != "www.keiba.go.jp":
             raise ValueError("unexpected response")
+        actual, expected = urlsplit(response.geturl()), urlsplit(target["card_url"])
+        if (actual.scheme, actual.netloc, actual.path, parse_qs(actual.query)) != (expected.scheme, expected.netloc, expected.path, parse_qs(expected.query)):
+            raise ValueError("redirect identity mismatch")
         if response.headers.get_content_type() != "text/html":
             raise ValueError("unexpected content type")
         raw = response.read(MAX_BYTES + 1)
