@@ -16,7 +16,7 @@ def audit(manifest_path):
     if t != expected or t["model"] != "nar_flat":
         raise ValueError("request mismatch")
     actual, wanted = urlsplit(m["final_url"]), urlsplit(expected["card_url"])
-    if (actual.scheme, actual.netloc, actual.path, parse_qs(actual.query)) != (wanted.scheme, wanted.netloc, wanted.path, parse_qs(wanted.query)):
+    if (actual.scheme, actual.netloc, actual.path, parse_qs(actual.query, keep_blank_values=True)) != (wanted.scheme, wanted.netloc, wanted.path, parse_qs(wanted.query, keep_blank_values=True)):
         raise ValueError("redirect identity mismatch")
     digest = m["sha256"]
     if len(digest) != 64 or any(c not in "0123456789abcdef" for c in digest) or path.stem != digest:
