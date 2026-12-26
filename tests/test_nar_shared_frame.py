@@ -33,3 +33,9 @@ class SharedFrameTest(unittest.TestCase):
         malformed = '<tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr>'
         with self.assertRaisesRegex(ValueError, "malformed explicit horse row"):
             extract_runner_inventory(("<table>" + heading + malformed + "</table>").encode(), {"date": "2026-12-25"})
+
+    def test_official_heading_spanning_two_rows(self):
+        heading = '<tr><td class="courseNum" rowspan="2">枠番</td><td class="horseNum" rowspan="2">馬番</td><td></td><td></td><td class="odds_weight"></td><td class="result rBorder"></td><td></td></tr>'
+        malformed = '<tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr>'
+        with self.assertRaisesRegex(ValueError, "malformed explicit horse row: columns=3"):
+            extract_runner_inventory(("<table>" + heading + malformed + "</table>").encode(), {"date": "2026-12-25"})
