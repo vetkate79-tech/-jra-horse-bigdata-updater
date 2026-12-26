@@ -148,7 +148,7 @@ def extract_runner_inventory(raw, target):
                             and len(attrs) == 7
                             and "courseNum" in attrs[0].get("class", "").split()
                             and "horseNum" in attrs[1].get("class", "").split()
-                            and not any("rowspan" in a for a in attrs[:2])):
+                            and all(a.get("rowspan", "1") == "1" for a in attrs[:2])):
                         return
                     if attrs and "courseNum" in attrs[0].get("class", "").split():
                         span = int(attrs[0].get("rowspan", "1"))
