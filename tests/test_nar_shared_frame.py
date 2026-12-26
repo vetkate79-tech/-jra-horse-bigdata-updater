@@ -11,7 +11,8 @@ class SharedFrameTest(unittest.TestCase):
             prefix = ['<td class="courseNum" rowspan="10">6</td>'] if first else []
             return row(prefix + ['<td class="horseNum" rowspan="5">'+str(n)+'</td>'] +
                 list(map(td, ["Horse"+str(n), "J", "", "", "1 26.12.01 良 12頭 浦和 左1400 1番", "", "", "", ""]))) + row(list(map(td, ["a","b","1:32.2 1-1-1-1 39.1","","","",""])))
-        raw = ("<table>"+horse(6, True)+horse(7, False)+"</table>").encode()
+        heading = row(['<td class="courseNum">枠番</td>', '<td class="horseNum">馬番</td>'] + list(map(td, ["馬名", "騎手", "オッズ", "成績", "過去走"])))
+        raw = ("<table>"+heading+horse(6, True)+horse(7, False)+"</table>").encode()
         result = extract_runner_inventory(raw, {"date":"2026-12-25"})
         self.assertEqual([r["number"] for r in result["runners"]], [6,7])
         self.assertTrue(all(r["history_headers"][0]["timing"]["time_tenths"] == 922 for r in result["runners"]))
@@ -26,3 +27,9 @@ class SharedFrameTest(unittest.TestCase):
         raw = b'<table><tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr></table>'
         with self.assertRaisesRegex(ValueError, "malformed explicit horse row"):
             extract_runner_inventory(raw, {"date": "2026-12-25"})
+
+    def test_official_heading_does_not_mask_malformed_runner(self):
+        heading = '<tr><td class="courseNum">枠番</td><td class="horseNum">馬番</td>' + "<td></td>" * 5 + "</tr>"
+        malformed = '<tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr>'
+        with self.assertRaisesRegex(ValueError, "malformed explicit horse row"):
+            extract_runner_inventory(("<table>" + heading + malformed + "</table>").encode(), {"date": "2026-12-25"})
