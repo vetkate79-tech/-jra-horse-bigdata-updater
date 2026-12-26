@@ -75,6 +75,15 @@ jobs:
         run: python src/nar_capture_audit_runner.py '高知11R' --date 2026-07-19 --output /tmp/nar-kochi-push-probe
       - name: Capture independent Urawa card with published withdrawal (research only)
         run: python src/nar_capture_audit_runner.py '浦和2R' --date 2026-12-25 --output /tmp/nar-urawa-push-probe
+      - name: Capture independent Mizusawa card with published withdrawal (research only)
+        run: python src/nar_capture_audit_runner.py '水沢2R' --date 2026-12-26 --output /tmp/nar-mizusawa-push-probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-mizusawa-push-raw-probe
+          path: /tmp/nar-mizusawa-push-probe
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
