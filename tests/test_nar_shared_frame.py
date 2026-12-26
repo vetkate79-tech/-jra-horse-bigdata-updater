@@ -1,0 +1,23 @@
+import unittest
+from src.nar_capture_audit_runner import extract_runner_inventory
+
+class SharedFrameTest(unittest.TestCase):
+    def test_shared_frame(self):
+        def row(cells):
+            return "<tr>" + "".join(cells) + "</tr>"
+        def td(s):
+            return "<td>" + s + "</td>"
+        def horse(n, first):
+            prefix = ['<td class="courseNum" rowspan="10">6</td>'] if first else []
+            return row(prefix + ['<td class="horseNum" rowspan="5">'+str(n)+'</td>'] +
+                list(map(td, ["Horse"+str(n), "J", "", "", "1 26.12.01 良 12頭 浦和 左1400 1番", "", "", "", ""]))) + row(list(map(td, ["a","b","1:32.2 1-1-1-1 39.1","","","",""])))
+        raw = ("<table>"+horse(6, True)+horse(7, False)+"</table>").encode()
+        result = extract_runner_inventory(raw, {"date":"2026-12-25"})
+        self.assertEqual([r["number"] for r in result["runners"]], [6,7])
+        self.assertTrue(all(r["history_headers"][0]["timing"]["time_tenths"] == 922 for r in result["runners"]))
+        self.assertFalse(result["prediction_allowed"])
+
+    def test_truncated_shared_frame(self):
+        raw = b'<table><tr><td class="courseNum" rowspan="10">6</td><td class="horseNum" rowspan="5">6</td><td>Horse6</td><td>J</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>'
+        with self.assertRaisesRegex(ValueError, "incomplete shared frame rowspan"):
+            extract_runner_inventory(raw, {"date": "2026-12-25"})
