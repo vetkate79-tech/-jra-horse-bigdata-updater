@@ -21,3 +21,8 @@ class SharedFrameTest(unittest.TestCase):
         raw = b'<table><tr><td class="courseNum" rowspan="10">6</td><td class="horseNum" rowspan="5">6</td><td>Horse6</td><td>J</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>'
         with self.assertRaisesRegex(ValueError, "incomplete shared frame rowspan"):
             extract_runner_inventory(raw, {"date": "2026-12-25"})
+
+    def test_malformed_explicit_horse_without_history(self):
+        raw = b'<table><tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr></table>'
+        with self.assertRaisesRegex(ValueError, "malformed explicit horse row"):
+            extract_runner_inventory(raw, {"date": "2026-12-25"})
