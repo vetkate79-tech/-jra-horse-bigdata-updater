@@ -158,6 +158,8 @@ def extract_runner_inventory(raw, target):
     from html import escape
     parser = Rows()
     parser.feed(raw.decode("utf-8-sig", errors="strict"))
+    if parser.frame_remaining:
+        raise ValueError("incomplete shared frame rowspan")
     runners = []
     for row in parser.rows:
         if len(row) != 11 or not all(re.fullmatch(r"[0-9]{1,2}", x) for x in row[:2]):
