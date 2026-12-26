@@ -154,6 +154,9 @@ def extract_runner_inventory(raw, target):
                             raise ValueError("horse row without shared frame")
                         row.insert(0, self.frame)
                         self.frame_remaining -= 1
+                    if attrs and any("horseNum" in cell.get("class", "").split() for cell in attrs):
+                        if len(row) != 11 or not all(re.fullmatch(r"[0-9]{1,2}", x) for x in row[:2]):
+                            raise ValueError("malformed explicit horse row")
                     self.rows.append(row)
     from html import escape
     parser = Rows()
