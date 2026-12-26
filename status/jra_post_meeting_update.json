@@ -1,11 +1,11 @@
 {
   "status": "UPDATED",
-  "checked_at": "2026-12-26T23:26:55.868412+09:00",
+  "checked_at": "2026-12-27T01:31:08.331804+09:00",
   "target_dates": [
-    "20261223",
     "20261224",
     "20261225",
-    "20261226"
+    "20261226",
+    "20261227"
   ],
   "discovered_races": 24,
   "discovered_races_by_date": {
@@ -19,76 +19,76 @@
   "new_runner_rows": 363,
   "strict_warnings": [
     {
-      "race": "pw01sde0106202605070120261226/0D",
+      "race": "pw01sde1006202605070120261226/EC",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0106202605070220261226/C2",
+      "race": "pw01sde1006202605070220261226/A1",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0106202605070320261226/77",
+      "race": "pw01sde1006202605070320261226/56",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0106202605070620261226/96",
+      "race": "pw01sde1006202605070620261226/75",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0106202605070820261226/00",
+      "race": "pw01sde1006202605070820261226/DF",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605070120261226/EB",
+      "race": "pw01sde1009202605070120261226/CA",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605070320261226/55",
+      "race": "pw01sde1009202605070320261226/34",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605070620261226/74",
+      "race": "pw01sde1009202605070620261226/53",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605070720261226/29",
+      "race": "pw01sde1009202605070720261226/08",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605070920261226/93",
+      "race": "pw01sde1009202605070920261226/72",
       "strict_errors": [
         "track_condition"
       ]
     },
     {
-      "race": "pw01sde0109202605071020261226/88",
+      "race": "pw01sde1009202605071020261226/67",
       "strict_errors": [
         "track_condition"
       ]
     }
   ],
   "totals": {
-    "result_rows": 9793,
-    "payout_rows": 8593,
-    "context_rows": 720
+    "result_rows": 10156,
+    "payout_rows": 8883,
+    "context_rows": 744
   },
-  "discovery_pages": 132
+  "discovery_pages": 156
 }
