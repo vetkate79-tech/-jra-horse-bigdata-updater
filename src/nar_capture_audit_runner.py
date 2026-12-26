@@ -143,6 +143,13 @@ def extract_runner_inventory(raw, target):
             elif tag == "tr":
                 self.stack.pop()
                 if not self.stack:
+                    # Official column headings reuse runner CSS classes; never treat them as entries.
+                    if (len(row) == 7 and row[:2] == ["枠番", "馬番"]
+                            and len(attrs) == 7
+                            and "courseNum" in attrs[0].get("class", "").split()
+                            and "horseNum" in attrs[1].get("class", "").split()
+                            and not any("rowspan" in a for a in attrs[:2])):
+                        return
                     if attrs and "courseNum" in attrs[0].get("class", "").split():
                         span = int(attrs[0].get("rowspan", "1"))
                         if span < 5 or span % 5 or self.frame_remaining:
