@@ -16,3 +16,8 @@ class SharedFrameTest(unittest.TestCase):
         self.assertEqual([r["number"] for r in result["runners"]], [6,7])
         self.assertTrue(all(r["history_headers"][0]["timing"]["time_tenths"] == 922 for r in result["runners"]))
         self.assertFalse(result["prediction_allowed"])
+
+    def test_truncated_shared_frame(self):
+        raw = b'<table><tr><td class="courseNum" rowspan="10">6</td><td class="horseNum" rowspan="5">6</td><td>Horse6</td><td>J</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>'
+        with self.assertRaisesRegex(ValueError, "incomplete shared frame rowspan"):
+            extract_runner_inventory(raw, {"date": "2026-12-25"})
