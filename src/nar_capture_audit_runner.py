@@ -119,11 +119,15 @@ def extract_runner_inventory(raw, target):
             super().__init__()
             self.rows = []
             self.stack = []
+            self.frame = None
+            self.frame_remaining = 0
+            self.cell_attrs = []
         def handle_starttag(self, tag, attrs):
             if tag == "tr":
-                self.stack.append([[], None])
+                self.stack.append([[], None, []])
             elif tag == "td" and self.stack:
                 self.stack[-1][1] = []
+                self.stack[-1][2].append(dict(attrs))
             elif tag == "br" and self.stack and self.stack[-1][1] is not None:
                 self.stack[-1][1].append(" ")
         def handle_data(self, data):
@@ -132,13 +136,24 @@ def extract_runner_inventory(raw, target):
         def handle_endtag(self, tag):
             if not self.stack:
                 return
-            row, cell = self.stack[-1]
+            row, cell, attrs = self.stack[-1]
             if tag == "td" and cell is not None:
                 row.append(" ".join(cell).strip())
                 self.stack[-1][1] = None
             elif tag == "tr":
                 self.stack.pop()
                 if not self.stack:
+                    if attrs and "courseNum" in attrs[0].get("class", "").split():
+                        span = int(attrs[0].get("rowspan", "1"))
+                        if span < 5 or span % 5 or self.frame_remaining:
+                            raise ValueError("invalid frame rowspan")
+                        self.frame = row[0]
+                        self.frame_remaining = span // 5 - 1
+                    elif attrs and "horseNum" in attrs[0].get("class", "").split():
+                        if not self.frame_remaining or len(row) != 10:
+                            raise ValueError("horse row without shared frame")
+                        row.insert(0, self.frame)
+                        self.frame_remaining -= 1
                     self.rows.append(row)
     from html import escape
     parser = Rows()
