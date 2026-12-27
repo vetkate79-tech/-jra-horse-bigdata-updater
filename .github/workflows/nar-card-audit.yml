@@ -72,20 +72,28 @@ jobs:
       - name: Capture historical official card (raw integrity only)
         run: python src/nar_capture_audit_runner.py '佐賀1R' --date 2026-09-21 --output /tmp/nar-push-probe
       - name: Capture independent historical Kochi card (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '高知11R' --date 2026-07-19 --output /tmp/nar-kochi-push-probe
       - name: Capture independent Urawa card with published withdrawal (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '浦和2R' --date 2026-12-25 --output /tmp/nar-urawa-push-probe
       - name: Capture independent Mizusawa card with published withdrawal (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '水沢2R' --date 2026-12-26 --output /tmp/nar-mizusawa-push-probe
       - name: Capture independent Kanazawa card (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '金沢1R' --date 2026-12-27 --output /tmp/nar-kanazawa-push-probe
       - name: Capture independent Oi historical card (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '大井1R' --date 2026-12-25 --output /tmp/nar-oi-push-probe
       - name: Capture independent Nagoya historical card (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '名古屋2R' --date 2026-11-27 --output /tmp/nar-nagoya-push-probe
       - name: Capture independent Sonoda historical card (research only)
+        if: always() && !cancelled()
         run: python src/nar_capture_audit_runner.py '園田1R' --date 2026-12-11 --output /tmp/nar-sonoda-push-probe
       - name: Capture independent Funabashi historical card (research only)
+        if: always() && !cancelled()
         run: |
           python src/nar_capture_audit_runner.py '船橋12R' --date 2026-12-11 --output /tmp/nar-funabashi-push-probe
           python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-funabashi-push-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert len(r["runner_inventory"]["runners"])==14; assert r["prediction_allowed"] is False'
