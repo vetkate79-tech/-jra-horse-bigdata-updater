@@ -226,6 +226,9 @@ def extract_runner_inventory(raw, target):
             h["slot"] for h in runner["history_headers"]
             if h["status"] == "FINISHED" and "timing" not in h
         ]
+    # Reject missing numbered rows rather than silently reducing the field.
+    if sorted(r["number"] for r in runners) != list(range(1, len(runners) + 1)):
+        raise ValueError("noncontiguous official runner numbers")
     all_dates = extract_history_dates(raw, target)["dates"]
     from collections import Counter
     if not runners or Counter(all_dates) != Counter(d for r in runners for d in r["dates"]):
