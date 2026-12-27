@@ -91,12 +91,12 @@ class RunnerInventoryTests(unittest.TestCase):
 
     def test_nested_statistics_table_preserves_runner(self):
         dates = ["26.09.06", "26.08.16", "26.07.20", "26.06.06", ""]
-        html = self.row(5, dates).replace(
+        html = self.row(1, dates).replace(
             "<td>stats</td>",
             '<td rowspan="5"><table><tr><td>全</td><td>0-</td></tr>'
             '<tr><td>距</td><td>3</td></tr></table></td>')
         result = self.parse(html.encode(), self.target)
-        self.assertEqual(result["runners"][0]["number"], 5)
+        self.assertEqual(result["runners"][0]["number"], 1)
         self.assertEqual(len(result["runners"][0]["dates"]), 4)
         self.assertEqual(result["runners"][0]["missing_slots"], [5])
         self.assertFalse(result["prediction_allowed"])
