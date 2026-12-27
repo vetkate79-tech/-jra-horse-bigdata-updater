@@ -12,9 +12,9 @@ class SharedFrameTest(unittest.TestCase):
             return row(prefix + ['<td class="horseNum" rowspan="5">'+str(n)+'</td>'] +
                 list(map(td, ["Horse"+str(n), "J", "", "", "1 26.12.01 良 12頭 浦和 左1400 1番", "", "", "", ""]))) + row(list(map(td, ["a","b","1:32.2 1-1-1-1 39.1","","","",""])))
         heading = row(['<td class="courseNum" rowspan="1">枠番</td>', '<td class="horseNum" rowspan="1">馬番</td>'] + list(map(td, ["馬名", "騎手", "オッズ", "成績", "過去走"])))
-        raw = ("<table>"+heading+horse(6, True)+horse(7, False)+"</table>").encode()
+        raw = ("<table>"+heading+horse(1, True)+horse(2, False)+"</table>").encode()
         result = extract_runner_inventory(raw, {"date":"2026-12-25"})
-        self.assertEqual([r["number"] for r in result["runners"]], [6,7])
+        self.assertEqual([r["number"] for r in result["runners"]], [1,2])
         self.assertTrue(all(r["history_headers"][0]["timing"]["time_tenths"] == 922 for r in result["runners"]))
         self.assertFalse(result["prediction_allowed"])
 
@@ -39,3 +39,10 @@ class SharedFrameTest(unittest.TestCase):
         malformed = '<tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse1</td></tr>'
         with self.assertRaisesRegex(ValueError, "malformed explicit horse row: columns=3"):
             extract_runner_inventory(("<table>" + heading + malformed + "</table>").encode(), {"date": "2026-12-25"})
+
+    def test_missing_numbered_runner(self):
+        def horse(n):
+            return '<tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">'+str(n)+'</td><td>Horse</td>' + '<td></td>'*8 + '</tr>'
+        raw = ('<table>'+horse(1)+horse(3)+'</table>').encode()
+        with self.assertRaisesRegex(ValueError, "noncontiguous official runner numbers"):
+            extract_runner_inventory(raw, {"date":"2026-12-25"})
