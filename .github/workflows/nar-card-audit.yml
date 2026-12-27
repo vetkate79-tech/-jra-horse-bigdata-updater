@@ -97,6 +97,18 @@ jobs:
         run: |
           python src/nar_capture_audit_runner.py '船橋12R' --date 2026-12-11 --output /tmp/nar-funabashi-push-probe
           python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-funabashi-push-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert len(r["runner_inventory"]["runners"])==14; assert r["prediction_allowed"] is False'
+      - name: Capture Kasamatsu official card (research only)
+        if: always() && !cancelled()
+        run: |
+          python src/nar_capture_audit_runner.py '笠松1R' --date 2026-12-28 --output /tmp/nar-kasamatsu-probe
+          python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-kasamatsu-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert len(r["runner_inventory"]["runners"])==8; assert r["prediction_allowed"] is False'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-kasamatsu-raw-probe
+          path: /tmp/nar-kasamatsu-probe
+          if-no-files-found: warn
+          retention-days: 14
       - name: Capture recent independent Saga card (research only)
         if: always() && !cancelled()
         run: |
