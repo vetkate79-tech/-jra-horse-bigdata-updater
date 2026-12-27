@@ -109,6 +109,18 @@ jobs:
           path: /tmp/nar-kasamatsu-probe
           if-no-files-found: warn
           retention-days: 14
+      - name: Capture Kawasaki official card (research only)
+        if: always() && !cancelled()
+        run: |
+          python src/nar_capture_audit_runner.py '川崎12R' --date 2026-12-15 --output /tmp/nar-kawasaki-probe
+          python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-kawasaki-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert len(r["runner_inventory"]["runners"])==14; assert r["prediction_allowed"] is False'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-kawasaki-raw-probe
+          path: /tmp/nar-kawasaki-probe
+          if-no-files-found: warn
+          retention-days: 14
       - name: Capture recent independent Saga card (research only)
         if: always() && !cancelled()
         run: |
