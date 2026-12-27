@@ -83,6 +83,15 @@ jobs:
         run: python src/nar_capture_audit_runner.py '大井1R' --date 2026-12-25 --output /tmp/nar-oi-push-probe
       - name: Capture independent Nagoya historical card (research only)
         run: python src/nar_capture_audit_runner.py '名古屋2R' --date 2026-11-27 --output /tmp/nar-nagoya-push-probe
+      - name: Capture independent Sonoda historical card (research only)
+        run: python src/nar_capture_audit_runner.py '園田1R' --date 2026-12-11 --output /tmp/nar-sonoda-push-probe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-sonoda-push-raw-probe
+          path: /tmp/nar-sonoda-push-probe
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
