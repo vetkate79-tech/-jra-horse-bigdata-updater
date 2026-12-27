@@ -1,11 +1,11 @@
 {
   "status": "UPDATED",
-  "checked_at": "2026-12-27T23:47:23.405453+09:00",
+  "checked_at": "2026-12-28T02:01:34.241138+09:00",
   "target_dates": [
-    "20261224",
     "20261225",
     "20261226",
-    "20261227"
+    "20261227",
+    "20261228"
   ],
   "discovered_races": 48,
   "discovered_races_by_date": {
@@ -20,78 +20,6 @@
   "racecards_ready": 48,
   "new_runner_rows": 708,
   "strict_warnings": [
-    {
-      "race": "pw01sde0106202605080120261227/3D",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605080220261227/F2",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605080420261227/5C",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605080520261227/11",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605080720261227/7B",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605080820261227/30",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0106202605081020261227/DA",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0109202605080120261227/1B",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0109202605080220261227/D0",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0109202605080420261227/3A",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0109202605080720261227/59",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
-    {
-      "race": "pw01sde0109202605081120261227/6D",
-      "strict_errors": [
-        "track_condition"
-      ]
-    },
     {
       "race": "pw01sde1006202605070120261226/EC",
       "strict_errors": [
@@ -118,6 +46,48 @@
     },
     {
       "race": "pw01sde1006202605070820261226/DF",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080120261227/1C",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080220261227/D1",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080420261227/3B",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080520261227/F0",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080720261227/5A",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605080820261227/0F",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1006202605081020261227/B9",
       "strict_errors": [
         "track_condition"
       ]
@@ -157,12 +127,42 @@
       "strict_errors": [
         "track_condition"
       ]
+    },
+    {
+      "race": "pw01sde1009202605080120261227/FA",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1009202605080220261227/AF",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1009202605080420261227/19",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1009202605080720261227/38",
+      "strict_errors": [
+        "track_condition"
+      ]
+    },
+    {
+      "race": "pw01sde1009202605081120261227/4C",
+      "strict_errors": [
+        "track_condition"
+      ]
     }
   ],
   "totals": {
-    "result_rows": 10501,
-    "payout_rows": 9171,
-    "context_rows": 768
+    "result_rows": 10846,
+    "payout_rows": 9459,
+    "context_rows": 792
   },
   "discovery_pages": 158
 }
