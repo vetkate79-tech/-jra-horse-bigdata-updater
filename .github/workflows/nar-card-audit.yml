@@ -85,6 +85,17 @@ jobs:
         run: python src/nar_capture_audit_runner.py '名古屋2R' --date 2026-11-27 --output /tmp/nar-nagoya-push-probe
       - name: Capture independent Sonoda historical card (research only)
         run: python src/nar_capture_audit_runner.py '園田1R' --date 2026-12-11 --output /tmp/nar-sonoda-push-probe
+      - name: Capture independent Funabashi historical card (research only)
+        run: |
+          python src/nar_capture_audit_runner.py '船橋12R' --date 2026-12-11 --output /tmp/nar-funabashi-push-probe
+          python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-funabashi-push-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert len(r["runner_inventory"]["runners"])==14; assert r["prediction_allowed"] is False'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-funabashi-push-raw-probe
+          path: /tmp/nar-funabashi-push-probe
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
