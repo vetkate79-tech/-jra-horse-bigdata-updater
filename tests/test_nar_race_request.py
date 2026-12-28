@@ -182,6 +182,13 @@ class RunnerInventoryTests(unittest.TestCase):
 
 
 class HistoryTimingTests(unittest.TestCase):
+    def test_explicit_unmeasured_final_section(self):
+        from nar_capture_audit_runner import parse_history_timing
+        self.assertEqual(parse_history_timing("3:21.4 3-5-6-4 非計測"),
+                         {"time_tenths": 2014, "corners": [3,5,6,4], "final_3f_tenths": None})
+        self.assertIsNone(parse_history_timing("3:21.4 3-5-6-4 非計測 2人気"))
+        self.assertIsNone(parse_history_timing("3:21.4 3-5-6-4"))
+
     def test_timing_allowlist(self):
         from nar_capture_audit_runner import parse_history_timing
         self.assertEqual(parse_history_timing("1:28.1　3-5-6-4　41.5"),
