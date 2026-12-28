@@ -102,13 +102,13 @@ def parse_history_header(cell, day):
 
 def parse_history_timing(cell):
     """Strict allowlist for the official timing row; no market fields."""
-    match = re.fullmatch(r"\s*([0-9]{1,2}):([0-5][0-9])\.([0-9])\s+([0-9]+(?:-[0-9]+)*)\s+([0-9]{2}\.[0-9])\s*", cell)
+    match = re.fullmatch(r"\s*([0-9]{1,2}):([0-5][0-9])\.([0-9])\s+([0-9]+(?:-[0-9]+)*)\s+([0-9]{2}\.[0-9]|非計測)\s*", cell)
     if not match:
         return None
     minute, second, tenth, corners, final = match.groups()
     return {"time_tenths": (int(minute)*60+int(second))*10+int(tenth),
             "corners": [int(x) for x in corners.split("-")],
-            "final_3f_tenths": int(final.replace(".", ""))}
+            "final_3f_tenths": None if final == "非計測" else int(final.replace(".", ""))}
 
 
 def extract_runner_inventory(raw, target):
