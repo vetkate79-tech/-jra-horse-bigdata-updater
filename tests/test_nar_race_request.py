@@ -158,6 +158,17 @@ class RunnerInventoryTests(unittest.TestCase):
             self.assertIsNone(h["finish"])
             self.assertNotIn("timing", h)
 
+    def test_official_cancelled_race_zero_field(self):
+        from nar_capture_audit_runner import parse_history_header
+        # Sonoda 2026-12-11 race 1, runner 2, slot 4 (retrospective).
+        h = parse_history_header("取止 26.06.26 不良 0頭 園田 右1400 12番", "2026-06-26")
+        self.assertEqual((h["status"], h["field_size"], h["finish"]), ("取止", 0, None))
+        self.assertNotIn("timing", h)
+        for cell in ("1 26.06.26 不良 0頭 園田 右1400 12番",
+                     "取止 26.06.26 不良 10頭 園田 右1400 12番"):
+            with self.assertRaises(ValueError):
+                parse_history_header(cell, "2026-06-26")
+
     def test_history_header_allowlist(self):
         from nar_capture_audit_runner import parse_history_header
         day = "2026-09-06"
