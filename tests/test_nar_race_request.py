@@ -150,6 +150,14 @@ class RunnerInventoryTests(unittest.TestCase):
                 self.assertEqual((h["status"], h["venue"], h["direction"]),
                                  ("FINISHED", venue, direction))
 
+    def test_explicit_historical_abandonment_is_not_finish(self):
+        from nar_capture_audit_runner import parse_history_header
+        for label in ("中止", "競走中止"):
+            h = parse_history_header(label + " 25.08.23 稍重 16頭 Ｊ札幌 芝右2000 3番", "2025-08-23")
+            self.assertEqual(h["status"], "中止")
+            self.assertIsNone(h["finish"])
+            self.assertNotIn("timing", h)
+
     def test_history_header_allowlist(self):
         from nar_capture_audit_runner import parse_history_header
         day = "2026-09-06"
