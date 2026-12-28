@@ -133,6 +133,18 @@ jobs:
           path: /tmp/nar-morioka-probe
           if-no-files-found: warn
           retention-days: 14
+      - name: Capture Monbetsu official card (research only)
+        if: always() && !cancelled()
+        run: |
+          python src/nar_capture_audit_runner.py '門別1R' --date 2026-09-02 --output /tmp/nar-monbetsu-probe
+          python -c 'import json,pathlib; p=list(pathlib.Path("/tmp/nar-monbetsu-probe").glob("*.audit.json")); assert len(p)==1; r=json.loads(p[0].read_text()); assert sorted(h["number"] for h in r["runner_inventory"]["runners"])==list(range(1,13)); assert r["prediction_allowed"] is False'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nar-monbetsu-raw-probe
+          path: /tmp/nar-monbetsu-probe
+          if-no-files-found: warn
+          retention-days: 14
       - name: Capture recent independent Saga card (research only)
         if: always() && !cancelled()
         run: |
