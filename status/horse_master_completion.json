@@ -1,27 +1,27 @@
 {
   "summary": {
     "horse_count": 8409,
-    "complete_horse_count": 6045,
-    "incomplete_horse_count": 2364,
+    "complete_horse_count": 6049,
+    "incomplete_horse_count": 2360,
     "missing_field_counts": {
-      "new_sire": 2359,
-      "new_damsire": 2359,
+      "new_sire": 2355,
+      "new_damsire": 2355,
       "race_history": 5
     },
     "category_counts": {
-      "GRADED": 222,
-      "OPEN": 686,
+      "GRADED": 247,
+      "OPEN": 673,
       "3WIN": 447,
       "2WIN": 917,
       "1WIN": 2029,
       "MAIDEN": 2748,
-      "NEW": 1360,
+      "NEW": 1348,
       "UNKNOWN": 0
     },
     "base_open_count": 818,
     "base_graded_count": 247,
     "base_unbeaten_count": 0,
-    "active_elite_count": 5,
+    "active_elite_count": 920,
     "structural_issues": [],
     "status": "IN_PROGRESS",
     "definition": "complete within discovered JRA horse master; categories and elite evidence must also pass structural integrity checks; future debut/meeting runners append automatically"
@@ -2070,14 +2070,6 @@
     {
       "horse_id": "pw01dud002024104752/37",
       "horse_name": "エコロレディ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud002024107319/25",
-      "horse_name": "エコロヴァルド",
       "missing": [
         "new_sire",
         "new_damsire"
@@ -9305,14 +9297,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud002024104573/68",
-      "horse_name": "ティエルニート",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud102024102842/7A",
       "horse_name": "ティキタカ",
       "missing": [
@@ -16216,14 +16200,6 @@
       ]
     },
     {
-      "horse_id": "pw01dud002024100431/55",
-      "horse_name": "ユイノリュウギ",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
       "horse_id": "pw01dud002024101320/90",
       "horse_name": "ユウキサン",
       "missing": [
@@ -17146,14 +17122,6 @@
     {
       "horse_id": "pw01dud002024102165/9C",
       "horse_name": "リーズメイリー",
-      "missing": [
-        "new_sire",
-        "new_damsire"
-      ]
-    },
-    {
-      "horse_id": "pw01dud002024108321/8C",
-      "horse_name": "リーチツモドライチ",
       "missing": [
         "new_sire",
         "new_damsire"
