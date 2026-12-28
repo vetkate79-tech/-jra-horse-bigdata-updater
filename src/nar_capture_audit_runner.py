@@ -80,13 +80,13 @@ def extract_history_dates(raw, target):
 
 def parse_history_header(cell, day):
     """Only allowlisted historical header fields; no odds or popularity."""
-    pattern = r"^\s*([0-9]{1,2}|取消|除外|競走中止|中止|失格)\s+[0-9]{2}\.[0-9]{2}\.[0-9]{2}\s+(良|稍重|重|不良)\s+([0-9]+)頭\s+(Ｊ?[一-龯]+)\s*(?:ナ)?\s*(芝左|芝右|右|左|芝|直)\s*([0-9]+)\s*[ｍm]?\s+([0-9]+)番\s*$"
+    pattern = r"^\s*([0-9]{1,2}|取消|除外|競走中止|中止|失格|取止)\s+[0-9]{2}\.[0-9]{2}\.[0-9]{2}\s+(良|稍重|重|不良)\s+([0-9]+)頭\s+(Ｊ?[一-龯]+)\s*(?:ナ)?\s*(芝左|芝右|右|左|芝|直)\s*([0-9]+)\s*[ｍm]?\s+([0-9]+)番\s*$"
     match = re.fullmatch(pattern, cell)
     if not match:
         return {"date": day, "status": "UNRESOLVED_HEADER"}
     rank, going, field, venue, direction, distance, number = match.groups()
     field, distance, number = map(int, (field, distance, number))
-    if not 1 <= number <= 18 or not 1 <= field <= 18 or distance <= 0:
+    if not 1 <= number <= 18 or not (field == 0 if rank == "取止" else 1 <= field <= 18) or distance <= 0:
         raise ValueError("invalid historical header")
     if rank.isascii() and rank.isdigit():
         rank = int(rank)
