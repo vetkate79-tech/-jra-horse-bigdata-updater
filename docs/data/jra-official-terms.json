@@ -5,7 +5,7 @@
   "source_urls": [
     "https://www.jra.go.jp/kouza/yougo/"
   ],
-  "count": 457,
+  "count": 458,
   "terms": [
     {
       "term": "3連単",
@@ -2787,7 +2787,7 @@
       "categories": [
         "レースの種類、条件など"
       ],
-      "summary": "競走条件（クラス）を区分するための賞金を指します。中央競馬のレースの場合、レースで第1着（重賞競走は2着まで）となったときに、出走したレースの競走条件に応じて下表の金額が算入される。",
+      "summary": "競走条件（クラス）を区分するための賞金を指します。中央競馬のレースの場合、レースで第1着（重賞競走およびリステッド競走は2着まで）となったときに、出走したレースの競走条件に応じて下表の金額が算入される。",
       "aliases": [],
       "source_name": "JRA公式 競馬用語辞典",
       "source_url": "https://www.jra.go.jp/kouza/yougo/si_list.html",
@@ -4798,6 +4798,20 @@
       "aliases": [],
       "source_name": "JRA公式 競馬用語辞典",
       "source_url": "https://www.jra.go.jp/kouza/yougo/ka_list.html",
+      "source_authority": "JRA",
+      "source_kind": "domestic"
+    },
+    {
+      "term": "節番号",
+      "reading": "せつばんごう",
+      "category": "その他",
+      "categories": [
+        "その他"
+      ],
+      "summary": "年間を通じた競馬開催の区切りを示す管理上の通し番号。原則として土曜日から翌週金曜日までの7日間を「1節」としてカウントする。",
+      "aliases": [],
+      "source_name": "JRA公式 競馬用語辞典",
+      "source_url": "https://www.jra.go.jp/kouza/yougo/se_list.html",
       "source_authority": "JRA",
       "source_kind": "domestic"
     },
