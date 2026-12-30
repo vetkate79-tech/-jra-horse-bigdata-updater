@@ -181,11 +181,15 @@ def extract_runner_inventory(raw, target):
             raise ValueError("duplicate runner number")
         dates = []
         missing_slots = []
+        unresolved_slots = []
         history_headers = []
         for slot, cell in enumerate(row[6:], 1):
             found = extract_history_dates(("<td>" + escape(cell) + "</td>").encode(), target)["dates"]
             if not found:
                 missing_slots.append(slot)
+                # Nonempty unparsed cells are not evidence of a short career.
+                if cell.strip():
+                    unresolved_slots.append(slot)
             else:
                 if len(found) != 1:
                     raise ValueError("multiple dates in history slot")
@@ -196,7 +200,9 @@ def extract_runner_inventory(raw, target):
         if len(dates) != len(set(dates)):
             raise ValueError("duplicate runner history date")
         runners.append({"number": number, "name": row[2], "dates": dates,
-                        "missing_slots": missing_slots, "history_headers": history_headers})
+                        "missing_slots": missing_slots, "unresolved_nonempty_slots": unresolved_slots,
+                        "blank_slots": [s for s in missing_slots if s not in unresolved_slots],
+                        "history_headers": history_headers})
     # Timing rows must be attached by explicit horse-row group and slot.
     # A five-cell row alone is insufficient: other metadata rows share that shape.
     active = None
