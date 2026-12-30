@@ -124,6 +124,16 @@ class RunnerInventoryTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.parse(group(1, "1:28.1 11-2 41.5").encode(), self.target)
 
+    def test_unmeasured_section_flags_discipline_without_inference(self):
+        row = self.row(1, ["26.09.06", "", "", "", ""]).replace(
+            "6 26.09.06 重 10頭", "6 26.09.06 重 10頭 Ｊ中京 左3000 8番")
+        raw = row + "<tr><td>3:20.7 7-7-9-9 非計測</td>" + "<td></td>" * 4 + "</tr>"
+        result = self.parse(raw.encode(), self.target)
+        runner = result["runners"][0]
+        self.assertEqual(runner["flat_discipline_unverified_slots"], [1])
+        self.assertEqual(runner["missing_timing_slots"], [])
+        self.assertFalse(result["prediction_allowed"])
+
     def test_timing_with_metadata_columns(self):
         for prefix in ("<td>dam</td><td>owner</td>",
                        "<td>dam</td><td>owner</td><td></td>"):
