@@ -83,6 +83,14 @@ class RunnerInventoryTests(unittest.TestCase):
         self.assertEqual(result["runners"][1]["missing_slots"], [5])
         self.assertFalse(result["prediction_allowed"])
 
+    def test_blank_and_unparsed_slots_are_distinct(self):
+        html = self.row(1, ["26.09.06", "", "", "", ""]).replace(
+            "<td></td>", "<td>unrecognized history</td>", 1)
+        runner = self.parse(html.encode(), self.target)["runners"][0]
+        self.assertEqual(runner["missing_slots"], [2, 3, 4, 5])
+        self.assertEqual(runner["unresolved_nonempty_slots"], [2])
+        self.assertEqual(runner["blank_slots"], [3, 4, 5])
+
     def test_duplicate_runner_and_date(self):
         a = ["26.09.06", "", "", "", ""]
         for html in (self.row(1, a) * 2, self.row(1, [a[0], a[0], "", "", ""])):
