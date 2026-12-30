@@ -228,6 +228,12 @@ def extract_runner_inventory(raw, target):
                 raise ValueError("invalid historical corner position")
             header["timing"] = timing
     for runner in runners:
+        # Unmeasured final section is not proof of a jump race; keep it out of
+        # flat ability inputs until discipline is independently established.
+        runner["flat_discipline_unverified_slots"] = [
+            h["slot"] for h in runner["history_headers"]
+            if h.get("timing", {}).get("final_3f_tenths", 0) is None
+        ]
         runner["missing_timing_slots"] = [
             h["slot"] for h in runner["history_headers"]
             if h["status"] == "FINISHED" and "timing" not in h
