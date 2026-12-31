@@ -86,6 +86,9 @@ def execute(source, expected_track=None, expected_race_no=None, expected_date=No
             if key in seen:
                 raise ValueError(f"{name}: duplicate prior start")
             seen.add(key)
+            # Never transfer explicitly non-flat or unverified discipline into ability features.
+            if start.get("discipline") != "flat":
+                raise ValueError(f"{name}: verified flat prior start required")
             finish = start.get("finish_position")
             if type(finish) is not int or finish < 1:
                 raise ValueError(f"{name}: excluded or unfinished prior start")
