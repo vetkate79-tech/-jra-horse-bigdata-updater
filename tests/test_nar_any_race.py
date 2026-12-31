@@ -15,7 +15,7 @@ class GenericNARRoutingTests(unittest.TestCase):
                            {"horse_name": f"horse{i}", "horse_id": f"id{i}", "horse_no": i + 1,
                             "recent_starts": [{"race_date": f"2026-11-{day:02d}",
                                                "race_id": f"race{day}",
-                                               "finish_position": 1}
+                                               "finish_position": 1, "discipline": "flat"}
                                               for day in range(1, 6)]}
                            for i in range(3)]}
 
@@ -119,6 +119,15 @@ class GenericNARRoutingTests(unittest.TestCase):
         self.source["runners"][0]["recent_starts"][0]["race_date"] = "2026-11-1"
         with self.assertRaisesRegex(ValueError, "noncanonical prior start date"):
             generic.execute(self.source)
+
+    def test_nonflat_or_unverified_history_blocks_before_scoring(self):
+        for discipline in (None, "jump", "unknown", "banei"):
+            with self.subTest(discipline=discipline):
+                self.source["runners"][0]["recent_starts"][0]["discipline"] = discipline
+                with patch.object(generic, "build") as build:
+                    with self.assertRaisesRegex(ValueError, "verified flat prior start"):
+                        generic.execute(self.source)
+                    build.assert_not_called()
 
     def test_verified_flat_race_calls_existing_pipeline(self):
         with patch.object(generic, "build", return_value={"source_type": "NAR"}) as build, \
