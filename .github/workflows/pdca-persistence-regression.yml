@@ -28,9 +28,13 @@ jobs:
         shell: bash
         env:
           SCENARIO: ${{ matrix.scenario }}
+          SOURCE_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           set -uo pipefail
           mkdir -p evidence
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA" || exit 1
+          [[ "$SOURCE_HEAD" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          printf '{"head_sha":"%s","checkout_sha":"%s","run_id":"%s","run_attempt":"%s","scenario":"%s"}\n' "$SOURCE_HEAD" "$GITHUB_SHA" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$SCENARIO" > evidence/provenance.json
           accepted=0
           for attempt in 1 2; do
             log="evidence/attempt-${attempt}.log"
