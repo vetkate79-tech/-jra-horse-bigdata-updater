@@ -199,7 +199,7 @@ def extract_runner_inventory(raw, target):
                 history_headers.append(header)
         if len(dates) != len(set(dates)):
             raise ValueError("duplicate runner history date")
-        runners.append({"number": number, "name": row[2], "dates": dates,
+        runners.append({"number": number, "frame_no": frame, "name": row[2], "dates": dates,
                         "missing_slots": missing_slots, "unresolved_nonempty_slots": unresolved_slots,
                         "blank_slots": [s for s in missing_slots if s not in unresolved_slots],
                         "history_headers": history_headers})
@@ -232,7 +232,9 @@ def extract_runner_inventory(raw, target):
         # flat ability inputs until discipline is independently established.
         runner["flat_discipline_unverified_slots"] = [
             h["slot"] for h in runner["history_headers"]
-            if h.get("timing", {}).get("final_3f_tenths", 0) is None
+            if h["status"] == "FINISHED" and (
+                "timing" not in h or h["timing"].get("final_3f_tenths") is None
+            )
         ]
         runner["missing_timing_slots"] = [
             h["slot"] for h in runner["history_headers"]
