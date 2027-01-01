@@ -15,6 +15,7 @@ class SharedFrameTest(unittest.TestCase):
         raw = ("<table>"+heading+horse(1, True)+horse(2, False)+"</table>").encode()
         result = extract_runner_inventory(raw, {"date":"2026-12-25"})
         self.assertEqual([r["number"] for r in result["runners"]], [1,2])
+        self.assertEqual([r["frame_no"] for r in result["runners"]], [6,6])
         self.assertTrue(all(r["history_headers"][0]["timing"]["time_tenths"] == 922 for r in result["runners"]))
         self.assertFalse(result["prediction_allowed"])
 
@@ -46,3 +47,9 @@ class SharedFrameTest(unittest.TestCase):
         raw = ('<table>'+horse(1)+horse(3)+'</table>').encode()
         with self.assertRaisesRegex(ValueError, "noncontiguous official runner numbers"):
             extract_runner_inventory(raw, {"date":"2026-12-25"})
+
+    def test_finished_without_timing_is_unverified(self):
+        raw = ('<table><tr><td class="courseNum" rowspan="5">1</td><td class="horseNum" rowspan="5">1</td><td>Horse</td>' + '<td></td>'*3 + '<td>1 26.12.01 良 12頭 浦和 左1400 1番</td>' + '<td></td>'*4 + '</tr></table>').encode()
+        runner = extract_runner_inventory(raw, {"date":"2026-12-25"})["runners"][0]
+        self.assertEqual(runner["missing_timing_slots"], [1])
+        self.assertEqual(runner["flat_discipline_unverified_slots"], [1])
