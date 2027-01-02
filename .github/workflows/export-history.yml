@@ -1,0 +1,84 @@
+name: Export historical evidence
+on:
+  push:
+    branches: ['pdca/endless-continuation-20261127']
+    paths: ['.github/workflows/export-history.yml']
+permissions:
+  contents: read
+  actions: read
+  issues: read
+  pull-requests: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0,1,2,3,4,5,6,7]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      SHARD: ${{ matrix.shard }}
+    steps:
+      - name: Export history
+        shell: bash
+        run: |
+          mkdir -p evidence
+          python - <<'PY'
+          import os,json,urllib.request,urllib.error,time,concurrent.futures,pathlib
+          root=pathlib.Path('evidence')
+          base='https://api.github.com/repos/'+os.environ['REPO']
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'}
+          shard=int(os.environ['SHARD'])
+          def get(url):
+              for attempt in range(4):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=90) as r: return r.read(),r.headers.get('Link','')
+                  except urllib.error.HTTPError as e:
+                      if e.code in (404,410): raise
+                      if attempt==3: raise
+                      time.sleep(5*(attempt+1))
+                  except Exception:
+                      if attempt==3: raise
+                      time.sleep(5*(attempt+1))
+          def pages(path,key=None):
+              url=base+path+('?' if '?' not in path else '&')+'per_page=100'
+              while url:
+                  raw,link=get(url); obj=json.loads(raw)
+                  yield from (obj[key] if key else obj)
+                  url=next((s.split(';')[0].strip()[1:-1] for s in link.split(',') if 'rel="next"' in s),None)
+          def save(path,data):
+              p=root/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+          def record(path):
+              try: save(path+'.json',json.dumps(list(pages('/'+path)),ensure_ascii=False).encode())
+              except Exception as e: save(path+'.error.txt',str(e).encode())
+          runs=list(pages('/actions/runs','workflow_runs'))
+          artifacts=list(pages('/actions/artifacts','artifacts'))
+          save('runs-index.json',json.dumps(runs).encode())
+          save('artifacts-index.json',json.dumps(artifacts).encode())
+          def download(item,kind):
+              i=item['id']; path=f'{kind}/{i}'
+              try:
+                  raw,_=get(base+(f'/actions/runs/{i}/logs' if kind=='logs' else f'/actions/artifacts/{i}/zip'))
+                  save(path+'.zip',raw)
+              except Exception as e: save(path+'.error.txt',str(e).encode())
+          with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+              list(pool.map(lambda x:download(x,'logs'),[x for x in runs if x['id']%8==shard]))
+              list(pool.map(lambda x:download(x,'artifacts'),[x for x in artifacts if x['id']%8==shard]))
+          if shard==0:
+              for p in ['issues','issues/comments','pulls?state=all','pulls/comments']: record(p)
+              for p in pages('/pulls?state=all'):
+                  for suffix in ['reviews','comments','commits','files']: record(f"pulls/{p['number']}/{suffix}")
+          PY
+      - name: Package in small parts
+        run: |
+          tar -czf evidence.tar.gz evidence
+          mkdir parts
+          sha256sum evidence.tar.gz > parts/SHA256SUMS
+          split -b 8m -d -a 5 evidence.tar.gz parts/history-${SHARD}.part
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-evidence-${{ matrix.shard }}
+          path: parts/
+          retention-days: 30

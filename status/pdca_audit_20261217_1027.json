@@ -1,0 +1,35 @@
+{
+  "scope": "DIAGNOSTIC_ONLY",
+  "audited_head": "db919c945da35802b821e0d251f81795cfdc1cc2",
+  "run_id": 49479470014,
+  "artifact_ids": [
+    16852005302,
+    16851455319,
+    16851165816,
+    16850426408
+  ],
+  "job_conclusions": [
+    "success",
+    "success",
+    "success",
+    "success"
+  ],
+  "artifact_contents_verified": false,
+  "real_races_processed": 0,
+  "formal_races": 0,
+  "blocker": "Runner requires outcome-bearing CSV; no independent pre-race seal or trusted real supplier verified.",
+  "prospective_candidate": {
+    "date": "2026-12-19",
+    "venues": [
+      "Nakayama",
+      "Hanshin",
+      "Chukyo"
+    ],
+    "scheduled_races": 36,
+    "source": "https://jra.jp/keiba/calendar2026/2026/12/1219.html",
+    "entry_publication": "Normally Thursday 16:00 JST",
+    "eligible": false
+  },
+  "next": "Implement separate pre-race input and settlement pipeline; verify new CI run; do not consume candidate IDs until actual exposure or reservation.",
+  "production_promotion": false
+}
